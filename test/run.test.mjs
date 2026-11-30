@@ -323,3 +323,17 @@ test("optOut: false wyłącza linijkę o wypisaniu, optOutPrefixes włącza ją 
   const offer = buildMessage({ step: "m1", lead: lead("PSY1", "y@y.test", { lang: "pl" }), account, accountKey: "anna", root });
   assert.ok(offer.text.includes("wypisz") && offer.headers["List-Unsubscribe"]);
 });
+
+test("hasło podglądu daje rolę viewer, hasło właściciela – owner", async () => {
+  const { checkPassword, VIEWER_ACTIONS } = await import("../src/api.mjs");
+  process.env.PANEL_PASSWORD = "wlasciciel-123";
+  process.env.PANEL_VIEW_PASSWORD = "podglad-456";
+  assert.equal(checkPassword("wlasciciel-123").role, "owner");
+  assert.equal(checkPassword(" podglad-456 ").role, "viewer");
+  assert.equal(checkPassword("zle").ok, false);
+  delete process.env.PANEL_VIEW_PASSWORD;
+  assert.equal(checkPassword("podglad-456").ok, false);
+  assert.equal(checkPassword("").ok, false);
+  assert.ok(!VIEWER_ACTIONS.includes("enable") && !VIEWER_ACTIONS.includes("test"));
+  delete process.env.PANEL_PASSWORD;
+});

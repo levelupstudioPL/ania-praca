@@ -11,12 +11,19 @@ import { FREEMAIL } from "./inbound.mjs";
 
 const sha = (s) => crypto.createHash("sha256").update(String(s)).digest();
 
+/** Akcje dostępne dla konta podglądu: wyłącznie hamulce (zatrzymanie automatu/konta, pominięcie leada). */
+export const VIEWER_ACTIONS = ["disable", "pause", "skip"];
+
 export function checkPassword(given) {
   const expected = realMail.env("PANEL_PASSWORD");
   if (!expected) return { ok: false, status: 503, error: "Ustaw zmienną PANEL_PASSWORD w Netlify i wdróż ponownie." };
   // Spacje i entery na końcach (częste przy wklejaniu) nie są częścią hasła.
-  const ok = crypto.timingSafeEqual(sha(String(given || "").trim()), sha(String(expected).trim()));
-  return ok ? { ok: true } : { ok: false, status: 401, error: "Błędne hasło." };
+  const g = sha(String(given || "").trim());
+  if (crypto.timingSafeEqual(g, sha(String(expected).trim()))) return { ok: true, role: "owner" };
+  // Drugie hasło (PANEL_VIEW_PASSWORD): podgląd kolejki i statusów + hamulce, bez ustawień i wysyłki.
+  const view = String(realMail.env("PANEL_VIEW_PASSWORD") || "").trim();
+  if (view && crypto.timingSafeEqual(g, sha(view))) return { ok: true, role: "viewer" };
+  return { ok: false, status: 401, error: "Błędne hasło." };
 }
 
 /** Klucz wewnętrzny do uruchamiania funkcji w tle – pochodna hasła panelu. */

@@ -1,4 +1,4 @@
-# mailer-praca
+# ania-praca
 
 Instancja automatu mailer-cold dla Anny Temczuk: maile w sprawie pracy (Senior UX Designer), współpracy projektowej i consultingu. Działa w całości w chmurze (Netlify), bez włączonego komputera.
 
@@ -45,13 +45,14 @@ Project configuration → Environment variables, zakres **Functions**. Po zmiani
 | Zmienna | Wartość |
 |---|---|
 | `PANEL_PASSWORD` | Hasło do panelu, długie i losowe |
+| `PANEL_VIEW_PASSWORD` | Drugie hasło, dla Anny: podgląd kolejki, treści i odpowiedzi; może zatrzymać automat, wstrzymać konto i pominąć leada, nic więcej |
 | `MAIL_ANNA_PASS` | **Hasło aplikacji** Gmaila (16 znaków), nie hasło do konta |
 
 Gmail nie przyjmuje zwykłego hasła przez SMTP/IMAP. Hasło aplikacji tworzy się na https://myaccount.google.com/apppasswords po włączeniu weryfikacji dwuetapowej. Serwery Gmaila są już w `config/accounts.json`.
 
 ### 3. CV
 
-Plik `attachments/Anna_Temczuk_CV.pdf`. Bez niego maile ścieżki `UX` nie wyjdą i pokażą się w panelu jako błąd.
+Dwie wersje w `attachments/`: `Anna_Temczuk_CV_Product_XR.pdf` (ścieżka `UX`) i `Anna_Temczuk_CV_Games.pdf` (ścieżka `GM`).
 
 ### 4. Test
 
@@ -81,14 +82,14 @@ Plik `queue/<numer>_<marka>_<data>.json`. Przykład w `examples/fala.przyklad.js
 }
 ```
 
-- `id` musi być unikalne w całej kolejce. Prefiks wybiera ścieżkę: `UX` (etat), `PR` (projekty), `PSY` (consulting) – wszystkie idą z konta `anna`. Pole `account` w fali albo leadzie ma pierwszeństwo.
+- `id` musi być unikalne w całej kolejce. Prefiks wybiera ścieżkę: `UX` (etat produktowy), `GM` (gaming), `PR` (projekty), `PSY` (consulting) – wszystkie idą z konta `anna`. Pole `account` w fali albo leadzie ma pierwszeństwo.
 - Treść to czysty tekst zakończony „Pozdrawiam,". Stopkę i linijkę o wypisaniu dokleja automat.
 - `source` (adres strony z opublikowanym e-mailem) jest opcjonalne dla automatu, ale generator zawsze je wpisuje.
 - `segment` i `variant` (`A`/`B`) opisują segment leada i wariant prośby; panel liczy z nich skuteczność w sekcji „Skuteczność".
 - `basis` (jedno zdanie: konkret o firmie, na którym oparto treść) nie jest wysyłane; panel pokazuje je w podglądzie leada.
 - `fu1` i `fu2` są opcjonalne. `lang` (`pl`/`en`/`de`) wybiera wersję linijki o wypisaniu i stopkę `signatures/<konto>.<lang>.html`, jeśli istnieje.
 - `sendFrom` (data) w fali opóźnia wysyłkę; bez niego fala wychodzi w dniu z pola `date`.
-- `attachment` w leadzie albo `attachments` w konfiguracji konta (tu: `"UX": "attachments/Anna_Temczuk_CV.pdf"`) dołącza plik do pierwszego maila. Bez pliku w repo lead nie wyjdzie i pojawi się w panelu jako błąd.
+- `attachment` w leadzie albo `attachments` w konfiguracji konta (tu: `UX` → CV Product/XR, `GM` → CV Games) dołącza plik do pierwszego maila. Bez pliku w repo lead nie wyjdzie i pojawi się w panelu jako błąd.
 - Błąd w pliku (zły adres, brak tematu, nieznany prefiks) zatrzymuje wdrożenie – `npm run validate` wypisuje, co poprawić. Poprzednia wersja działa dalej.
 
 **Nie zmieniaj nazwy pliku fali ani `id` leadów po wdrożeniu** – stan wysyłki jest po nich zapisany i zmiana oznacza ponowną wysyłkę.

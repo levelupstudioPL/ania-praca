@@ -1,7 +1,7 @@
 // API panelu pod /api/*. Dostęp wyłącznie z hasłem panelu.
 import type { Config } from "@netlify/functions";
 import { blobStore } from "../../src/store.mjs";
-import { checkPassword, overview, listLeads, previewLead, action, stats } from "../../src/api.mjs";
+import { checkPassword, VIEWER_ACTIONS, overview, listLeads, previewLead, action, stats } from "../../src/api.mjs";
 import { trigger } from "../../src/trigger.mjs";
 import { publicHealth } from "../../src/health.mjs";
 
@@ -26,7 +26,7 @@ export default async (req: Request) => {
   const route = url.pathname.replace(/^\/api\/?/, "");
   const store = blobStore();
   try {
-    if (req.method === "GET" && route === "overview") return json(await overview(store));
+    if (req.method === "GET" && route === "overview") return json({ ...(await overview(store)), role: auth.role });
     if (req.method === "GET" && route === "stats") return json(await stats(store));
     if (req.method === "GET" && route === "leads") {
       return json(await listLeads(store, { account: url.searchParams.get("account") || "", status: url.searchParams.get("status") || "", q: url.searchParams.get("q") || "" }));
@@ -36,7 +36,9 @@ export default async (req: Request) => {
       return p ? json(p) : json({ ok: false, error: "nie ma takiego leada" }, 404);
     }
     if (req.method === "POST" && route === "action") {
-      const res = await action(store, await req.json(), { trigger });
+      const body = await req.json();
+      if (auth.role !== "owner" && !VIEWER_ACTIONS.includes(body?.type)) return json({ ok: false, error: "Konto podglądu: ta akcja wymaga hasła właściciela panelu." }, 403);
+      const res = await action(store, body, { trigger });
       return json(res, res.ok ? 200 : 400);
     }
     return json({ ok: false, error: "nie ma takiej ścieżki" }, 404);

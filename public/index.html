@@ -40,7 +40,7 @@
 <body>
 <div id="login" class="card" hidden>
   <h3>Panel wysyłki</h3>
-  <div class="mute">Podaj hasło panelu (zmienna PANEL_PASSWORD w Netlify).</div>
+  <div class="mute">Podaj hasło panelu.</div>
   <form id="loginForm"><input type="password" id="pw" autocomplete="current-password" placeholder="Hasło" required><button class="primary">Wejdź</button></form>
   <div id="loginErr" class="msg" hidden></div>
 </div>
@@ -56,6 +56,7 @@
   <button id="refresh">Odśwież</button>
 </header>
 <main>
+  <div id="viewerNote" class="msg info" hidden>Tryb podglądu: widzisz kolejkę, treści maili i odpowiedzi. Możesz zatrzymać automat, wstrzymać konto albo pominąć leada. Pozostałe ustawienia zmienia właściciel panelu.</div>
   <div id="flash"></div>
   <div id="queueErrors"></div>
 
@@ -181,6 +182,10 @@ const previewBtn = (r) => el("button", { class: "small", onclick: () => openPrev
 
 function render() {
   const d = data, s = d.settings;
+  const viewer = d.role === "viewer";
+  $("viewerNote").hidden = !viewer;
+  for (const id of ["runNow", "inboxNow"]) $(id).hidden = viewer;
+  $("toggle").hidden = viewer && !s.enabled;
   $("state").textContent = s.enabled ? "Automat włączony" : "Automat wyłączony";
   $("state").className = "pill " + (s.enabled ? "ok" : "warn");
   $("toggle").textContent = s.enabled ? "Wyłącz automat" : "Włącz automat";

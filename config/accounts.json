@@ -8,6 +8,7 @@
       "email": "anna.temczuk.design@gmail.com",
       "prefixes": [
         "UX",
+        "GM",
         "PR",
         "PSY"
       ],
@@ -23,7 +24,8 @@
         "PSY"
       ],
       "attachments": {
-        "UX": "attachments/Anna_Temczuk_CV.pdf"
+        "UX": "attachments/Anna_Temczuk_CV_Product_XR.pdf",
+        "GM": "attachments/Anna_Temczuk_CV_Games.pdf"
       },
       "note": "Prywatny Gmail: wymaga hasła aplikacji (weryfikacja dwuetapowa). Limit celowo niski – 8 nowych maili dziennie. Linijka o wypisaniu tylko w ścieżce PSY (oferta usług)."
     }
