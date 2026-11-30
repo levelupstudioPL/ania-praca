@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-30",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PR1",
+      "email": "chris@pagepro.co",
+      "name": "Chris Lojniewski",
+      "company": "Pagepro",
+      "segment": "projekt UX",
+      "source": "https://pagepro.co/about",
+      "basis": "Pagepro pisze na stronie About: „For design, backend and DevOps we bring in partners we have worked with before, and we say so at the start” – projektowanie zlecają partnerom.",
+      "subject": "A design partner for Pagepro's replatforming projects",
+      "body": "Hi Chris,\n\nOn Pagepro's About page you write that for design you bring in partners you have worked with before, and that you say so at the start. I am writing to ask whether that circle is open to one more designer.\n\nI am a UX/UI designer working in Figma on design systems, component libraries, developer handoff and design QA. For Walksee / RoadScor I made wireframes, high-fidelity prototypes and a UI kit together with product and engineering, and for Impersonato AI I designed the product dashboard and the public site.\n\nDo you commission UX work, such as audits, wireframes or a design system, per project? If so, could we have a short call? My portfolio: behance.net/ahna_aine\n\nBest regards,",
+      "fu1": "Hi Chris,\n\nI saw GPnotebook among Pagepro's clients. My current work at Fobos is on workflows for clinicians, so I am used to designing for clinical users. If a project like that needs UX support, I would be glad to talk.\n\nBest regards,",
+      "verified": true
+    },
+    {
+      "id": "PR2",
+      "email": "m.wensauer@brainjo.de",
+      "name": "Markus Wensauer",
+      "company": "brainjo",
+      "segment": "projekt UX",
+      "source": "https://www.htgf.de/en/brainjo-seed-funding/",
+      "basis": "brainjo (Regensburg) pozyskał 20.04.2026 rundę seed 2 mln EUR pod przewodnictwem HTGF na badanie kliniczne i dopuszczenie pierwszej DiGA opartej na VR; terapia VR dla dzieci z ADHD plus aplikacja dla rodziców.",
+      "subject": "UX for brainjo's parent app and VR therapy – a question",
+      "body": "Dear Markus,\n\nI found your contact in the HTGF announcement of brainjo's seed round, which is to finance the clinical study and approval of your VR-based DiGA. On your site I also read about the parent app, with weekly tasks and a view of how therapy is going.\n\nI work on a similar product. At Fobos, a VR mental health platform, I design clinician workflows, session management and the selection of VR scenarios, and I support the coordination of clinical research. My degree is in psychology.\n\nDo you have UX design in-house, or do you commission it per project, for example wireframes or a design system for the app? If the second, could we talk briefly? Portfolio: behance.net/ahna_aine\n\nBest regards,",
+      "fu1": "Dear Markus,\n\nA short addition: brainjo's therapy is described as 24 sessions in five modules. Session management and onboarding for therapists are what I work on at Fobos. Would a short call be useful?\n\nBest regards,",
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-30",
+  "lang": "pl",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PSY1",
+      "email": "daria.kopec@mhhelpline.com",
+      "name": "Daria Kopeć",
+      "company": "Mental Health Helpline",
+      "segment": "platformy",
+      "source": "https://mhhelpline.com/o-nas/",
+      "basis": "Mental Health Helpline (Kraków) prowadzi konsultacje psychologiczne online, bazę wiedzy z artykułami i cykl podcastów „Mental Health Helpline w Radio Kraków”; hasło: „Udzielamy wirtualnej pomocy, jednak nie jesteśmy wirtualni”.",
+      "subject": "Strona i komunikacja Mental Health Helpline – jedno pytanie",
+      "body": "Dzień dobry Pani Dario,\n\nna stronie Mental Health Helpline zatrzymało mnie zdanie „Udzielamy wirtualnej pomocy, jednak nie jesteśmy wirtualni”, a obok niego baza wiedzy i cykl podcastów z Radiem Kraków. Widać, że komunikacja jest u Państwa prowadzona konsekwentnie.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej (SWPS). W Fobos, platformie zdrowia psychicznego, pracuję na co dzień z terapeutami i klinicystami, a poza tym projektuję strony i identyfikacje wizualne. Podmiotom z branży psychologicznej oferuję wsparcie w trzech obszarach: strona, marka i komunikacja.\n\nMam jedno pytanie: czy stroną i oprawą wizualną zajmuje się dziś wyłącznie Pani zespół, czy korzystają Państwo także z zewnętrznego wsparcia?\n\nMoje portfolio: behance.net/ahna_aine\n\nPozdrawiam,",
+      "fu1": "Dzień dobry Pani Dario,\n\ndopiszę jedno: w ofercie dla firm mają Państwo kilka osobnych pakietów, m.in. Pakiet Menedżerski i Interwencje. Czy materiały i podstrony dla klientów firmowych przygotowują Państwo samodzielnie? Jeśli przyda się wsparcie projektowe, chętnie porozmawiam.\n\nPozdrawiam,",
+      "verified": true
+    }
+  ]
+}

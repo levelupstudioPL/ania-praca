@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-30",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "GM1",
+      "email": "egillsig@solidclouds.com",
+      "name": "Egill Örn Sigurjónsson",
+      "company": "Solid Clouds",
+      "segment": "gaming IS",
+      "source": "https://mfn.se/a/solid-clouds/solid-clouds-hf-virkjar-afanga-1",
+      "basis": "Solid Clouds wprowadził w Starborne: Frontiers tryb Alliance Assault jako betę (faza przygotowań 24 h i faza ataku 24 h) i prosi graczy o uwagi m.in. o rozmieszczeniu flot i kolejności ataków (dev update 26.08.2026).",
+      "subject": "Alliance Assault and game UX/UI – a question from Reykjavík",
+      "body": "Hi Egill,\n\nI found your address in a Solid Clouds announcement, so forgive a note that is not about investor relations. I read the Alliance Assault dev update: a beta with a preparation phase and an attack phase, and a request for player feedback on fleet placement and attack order.\n\nIterating an interface on player feedback is what I did on Copa City, a football management game, as UX/UI Designer and UX Researcher: player UI, navigation, onboarding, tutorials, HUD and tooltips, revised after player research and playtests.\n\nI am based in Reykjavík. Is there UX/UI work on Starborne: Frontiers, as a role or a project, that I could talk about with you or your Game Director? My CV is attached.\n\nBest regards,",
+      "fu1": "Hi Egill,\n\nI noticed patch 3.21 had its own UI, Visual & Audio section alongside the Alliance Assault beta. Besides Copa City, I worked on EVE Online at CCP Games in marketing and visual design, and on Islands of Winds. Who should I ask about UI work?\n\nBest regards,",
+      "verified": true
+    },
+    {
+      "id": "GM2",
+      "email": "soren@trophy-games.com",
+      "name": "Søren Gleie",
+      "company": "Trophy Games",
+      "segment": "gaming zdalnie",
+      "source": "https://www.placera.se/pressmeddelanden/trophy-games-development-trophy-games-reports-record-year-for-2025-with-40-revenue-growth-20260310",
+      "basis": "Trophy Games w komunikacie z 10.03.2026: „Big 3” (Airline Manager, Truck Manager, Farm Manager) i inwestycje w kolejne tytuły Train Manager 2 i Space Manager.",
+      "subject": "UX/UI for Train Manager 2 and Space Manager?",
+      "body": "Dear Søren,\n\nIn your annual announcement in March you wrote that Trophy Games is investing in Train Manager 2 and Space Manager, next to Airline Manager, Truck Manager and Farm Manager. My most recent game work was on a management title.\n\nOn Copa City, a football management game, I was UX/UI Designer and UX Researcher. I designed the player UI, navigation, onboarding, tutorials, HUD and tooltips, and iterated on them after player research and playtests.\n\nI work remotely from Reykjavík and Warsaw. Do you have, or plan, a UX/UI role or project work on the new titles, and do you work with designers outside Copenhagen? If someone else is the right contact, I would appreciate a name. My CV is attached.\n\nBest regards,",
+      "fu1": "Dear Søren,\n\nOne more thought: I also read about the co-development agreement with Tivola Games for the horse management title. Onboarding and tutorials for a new management game are what I worked on most at Copa City. Is UX/UI for that project handled inside Trophy Games?\n\nBest regards,",
+      "verified": true
+    }
+  ]
+}
