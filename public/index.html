@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mailer – panel wysyłki</title>
+<style>
+  :root { --bg:#f6f5f1; --card:#fff; --ink:#1b1b1a; --mute:#6b6a66; --line:#e2e0d8; --ok:#1f7a4d; --warn:#a15c00; --bad:#b3261e; --accent:#1d4ed8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
+  header { display:flex; flex-wrap:wrap; gap:12px; align-items:center; padding:14px 20px; background:var(--card); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:5; }
+  header h1 { font-size:16px; margin:0 12px 0 0; }
+  main { max-width:1180px; margin:0 auto; padding:20px; }
+  h2 { font-size:14px; text-transform:uppercase; letter-spacing:.04em; color:var(--mute); margin:28px 0 10px; }
+  .pill { display:inline-block; padding:2px 9px; border-radius:99px; font-size:12px; font-weight:600; background:#eee; }
+  .pill.ok { background:#dff3e8; color:var(--ok); } .pill.warn { background:#fdeacc; color:var(--warn); } .pill.bad { background:#fbdcd9; color:var(--bad); }
+  button { font:inherit; padding:6px 12px; border:1px solid var(--line); border-radius:6px; background:var(--card); cursor:pointer; }
+  button:hover { border-color:#b9b6ab; } button.primary { background:var(--accent); color:#fff; border-color:var(--accent); } button.danger { color:var(--bad); }
+  button.small { padding:2px 8px; font-size:12px; } button:disabled { opacity:.5; cursor:default; }
+  input, select { font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:#fff; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:12px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; }
+  .card h3 { margin:0 0 2px; font-size:15px; } .mute { color:var(--mute); font-size:12.5px; }
+  .big { font-size:22px; font-weight:650; } .row { display:flex; gap:6px; flex-wrap:wrap; align-items:center; margin-top:10px; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  th, td { text-align:left; padding:7px 10px; border-bottom:1px solid var(--line); vertical-align:top; font-size:13px; }
+  th { background:#faf9f5; font-weight:600; color:var(--mute); } tr:last-child td { border-bottom:0; }
+  .wrap { overflow-x:auto; } .empty { padding:14px; color:var(--mute); background:var(--card); border:1px dashed var(--line); border-radius:10px; }
+  .msg { margin:10px 0; padding:10px 12px; border-radius:8px; background:#fbdcd9; color:var(--bad); white-space:pre-wrap; }
+  .msg.info { background:#e4ecff; color:#1e3a8a; }
+  #login { max-width:340px; margin:14vh auto; } #login input { width:100%; margin:10px 0; }
+  dialog { border:1px solid var(--line); border-radius:12px; padding:0; width:min(760px,94vw); } dialog::backdrop { background:rgba(0,0,0,.35); }
+  dialog .head { display:flex; justify-content:space-between; align-items:center; padding:12px 16px; border-bottom:1px solid var(--line); }
+  dialog .body { padding:14px 16px; } iframe { width:100%; height:420px; border:1px solid var(--line); border-radius:8px; background:#fff; }
+  .tabs button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<div id="login" class="card" hidden>
+  <h3>Panel wysyłki</h3>
+  <div class="mute">Podaj hasło panelu (zmienna PANEL_PASSWORD w Netlify).</div>
+  <form id="loginForm"><input type="password" id="pw" autocomplete="current-password" placeholder="Hasło" required><button class="primary">Wejdź</button></form>
+  <div id="loginErr" class="msg" hidden></div>
+</div>
+
+<div id="app" hidden>
+<header>
+  <h1>Mailer</h1>
+  <span id="state" class="pill"></span>
+  <button id="toggle"></button>
+  <button id="runNow" title="Uruchamia wysyłkę teraz, w ramach limitów">Wyślij porcję teraz</button>
+  <button id="inboxNow">Sprawdź skrzynki</button>
+  <span class="mute" id="meta" style="margin-left:auto"></span>
+  <button id="refresh">Odśwież</button>
+</header>
+<main>
+  <div id="flash"></div>
+  <div id="queueErrors"></div>
+
+  <h2>Konta</h2>
+  <div class="grid" id="accounts"></div>
+
+  <h2>Zamów nowe leady</h2>
+  <div class="card">
+    <form id="leadsForm">
+      <div class="row" style="margin-top:0" id="leadsBrands"></div>
+      <div class="row">
+        <label>Leadów na markę <input type="number" id="leadsCount" min="1" max="40" value="12" style="width:70px"></label>
+        <input id="leadsNotes" placeholder="Uwagi dla researchu (segment, kraj, hak) – opcjonalnie" size="60" maxlength="1500">
+        <button class="primary" id="leadsBtn">Uruchom research</button>
+      </div>
+    </form>
+    <div class="mute" id="leadsHint" style="margin-top:8px"></div>
+    <div id="leadRequests" style="margin-top:10px"></div>
+  </div>
+
+  <h2>Skuteczność</h2>
+  <div id="stats"></div>
+
+  <h2>Wymaga Twojej decyzji</h2>
+  <div id="attention"></div>
+
+  <h2 id="upcomingTitle">Najbliższa wysyłka</h2>
+  <div id="upcoming"></div>
+
+  <h2>Wysłane dzisiaj</h2>
+  <div id="log"></div>
+
+  <h2>Zatrzymane (odpowiedzi, wypisania, odbicia)</h2>
+  <div id="stops"></div>
+
+  <h2>Lista wykluczeń</h2>
+  <div class="card">
+    <form id="blockForm" class="row" style="margin-top:0"><input id="blockVal" placeholder="adres@firma.pl albo firma.pl" size="34" required><button>Dodaj do wykluczeń</button></form>
+    <div id="blocklist" class="row"></div>
+  </div>
+
+  <h2>Eksport adresatów z folderów „Wysłane”</h2>
+  <div class="card">
+    <div class="mute">Czyta koperty wiadomości wysłanych od wybranej daty z każdego skonfigurowanego konta i zapisuje plik z adresami i domenami. Służy do zbudowania list wykluczeń, żeby nowe fale nie powtarzały firm, do których już pisałeś.</div>
+    <form id="exportForm" class="row"><label>Od dnia <input type="date" id="exportSince" value="2026-09-01"></label><button>Pobierz eksport</button></form>
+    <div id="exportStatus" class="mute" style="margin-top:8px"></div>
+  </div>
+
+  <h2>Szukaj w leadach</h2>
+  <form id="searchForm" class="row" style="margin-top:0">
+    <select id="fAccount"><option value="">wszystkie konta</option></select>
+    <select id="fStatus"><option value="">każdy status</option></select>
+    <input id="fQ" placeholder="ID, firma, adres" size="28"><button>Szukaj</button>
+  </form>
+  <div id="leads" style="margin-top:10px"></div>
+
+  <h2>Fale w kolejce</h2>
+  <div id="waves"></div>
+</main>
+</div>
+
+<dialog id="preview">
+  <div class="head"><strong id="pvTitle"></strong><button id="pvClose">Zamknij</button></div>
+  <div class="body">
+    <div class="mute" id="pvMeta"></div>
+    <div class="row tabs" id="pvTabs"></div>
+    <div style="margin:10px 0"><strong id="pvSubject"></strong></div>
+    <iframe id="pvFrame" sandbox=""></iframe>
+  </div>
+</dialog>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const STATUS = { queued:"w kolejce", review:"do akceptacji", m1_sent:"wysłany M1", fu1_sent:"wysłany FU1", done:"zakończony", replied:"odpowiedź", unsubscribed:"wypisany", bounced:"odbity", blocked:"wykluczony", skipped:"pominięty", failed:"błąd", unknown:"status nieznany", duplicate:"duplikat", closed:"fala zamknięta" };
+const TONE = { replied:"ok", done:"ok", m1_sent:"ok", fu1_sent:"ok", review:"warn", unknown:"warn", failed:"bad", bounced:"bad", unsubscribed:"warn" };
+let key = "";
+try { key = sessionStorage.getItem("panelKey") || ""; } catch {}
+let data = null;
+
+function el(tag, attrs = {}, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") n.className = v; else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else if (v !== false && v != null) n.setAttribute(k, v);
+  }
+  for (const kid of kids.flat()) if (kid != null && kid !== false) n.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
+  return n;
+}
+const pill = (text, tone) => el("span", { class: "pill " + (tone || "") }, text);
+const fmt = (iso) => iso ? new Date(iso).toLocaleString("pl-PL", { day:"2-digit", month:"2-digit", hour:"2-digit", minute:"2-digit" }) : "–";
+
+async function api(path, body) {
+  const res = await fetch("/api/" + path, { method: body ? "POST" : "GET", headers: { "x-panel-key": encodeURIComponent(key), ...(body ? { "content-type": "application/json" } : {}) }, body: body ? JSON.stringify(body) : undefined });
+  const json = await res.json().catch(() => ({ ok:false, error:"Błąd odpowiedzi serwera (" + res.status + ")" }));
+  if (res.status === 401 || res.status === 503) { showLogin(json.error); throw new Error(json.error); }
+  return json;
+}
+function flash(text, info) {
+  const box = $("flash"); box.replaceChildren(el("div", { class: "msg" + (info ? " info" : "") }, text));
+  if (info) setTimeout(() => box.replaceChildren(), 6000);
+}
+async function act(body, okText) {
+  const r = await api("action", body);
+  if (!r.ok) flash(r.error || "Nie udało się."); else if (okText) flash(typeof okText === "function" ? okText(r) : okText, true);
+  await load();
+  return r;
+}
+function showLogin(err) {
+  $("app").hidden = true; $("login").hidden = false;
+  $("loginErr").hidden = !err; $("loginErr").textContent = err || "";
+}
+$("loginForm").addEventListener("submit", async (e) => {
+  e.preventDefault(); key = $("pw").value; $("loginErr").hidden = true;
+  try { sessionStorage.setItem("panelKey", key); } catch {}
+  await load();
+});
+
+function table(cols, rows, emptyText) {
+  if (!rows.length) return el("div", { class: "empty" }, emptyText);
+  return el("div", { class: "wrap" }, el("table", {}, el("thead", {}, el("tr", {}, cols.map((c) => el("th", {}, c.h)))), el("tbody", {}, rows.map((r) => el("tr", {}, cols.map((c) => el("td", {}, c.f(r))))))));
+}
+const leadCell = (r) => [el("strong", {}, r.company || r.name || r.email), el("div", { class: "mute" }, [r.id, r.name, r.email].filter(Boolean).join(" · "))];
+const previewBtn = (r) => el("button", { class: "small", onclick: () => openPreview(r.id) }, "Podgląd");
+
+function render() {
+  const d = data, s = d.settings;
+  $("state").textContent = s.enabled ? "Automat włączony" : "Automat wyłączony";
+  $("state").className = "pill " + (s.enabled ? "ok" : "warn");
+  $("toggle").textContent = s.enabled ? "Wyłącz automat" : "Włącz automat";
+  $("toggle").className = s.enabled ? "danger" : "primary";
+  $("meta").textContent = `Okno ${s.startHour}:00–${s.endHour}:00, dni robocze · ostatnie uruchomienie: ${d.lastRun ? fmt(d.lastRun.at) + " (" + d.lastRun.sent + " wysł.)" : "jeszcze nie było"}`;
+
+  $("queueErrors").replaceChildren(...(d.queueErrors.length ? [el("div", { class: "msg" }, "Błędy w plikach kolejki – te fale są pominięte:\n" + d.queueErrors.join("\n"))] : []));
+
+  $("accounts").replaceChildren(...d.accounts.map((a) => {
+    const c = a.counts, problems = [];
+    if (a.missing.length) problems.push("Brak zmiennych: " + a.missing.join(", "));
+    if (a.noImap) problems.push("Tylko wysyłka: odpowiedzi nie są czytane, więc bez follow-upów.");
+    if (a.send && !a.send.ok) problems.push("Wysyłka: " + a.send.error);
+    if (a.send && a.send.sentFolderError) problems.push("Folder Wysłane: " + a.send.sentFolderError);
+    if (a.inbox && !a.inbox.ok) problems.push("Skrzynka: " + a.inbox.error);
+    return el("div", { class: "card" },
+      el("h3", {}, a.label, " ", a.paused ? pill("pauza", "warn") : a.missing.length ? pill("nieskonfigurowane", "bad") : pill("gotowe", "ok")),
+      el("div", { class: "mute" }, a.email || "adres z MAIL_…_USER"),
+      el("div", { class: "big", style: "margin-top:8px" }, `${a.sentToday.new}/${a.dailyNew}`, el("span", { class: "mute" }, ` nowych dziś · ${a.sentToday.total}/${a.dailyTotal} łącznie`)),
+      el("div", { class: "mute" }, `w kolejce ${c.queued || 0} · w toku ${(c.m1_sent || 0) + (c.fu1_sent || 0)} · odpowiedzi ${c.replied || 0} · odbite ${c.bounced || 0}`),
+      problems.length ? el("div", { class: "msg", style: "font-size:12.5px" }, problems.join("\n")) : null,
+      el("div", { class: "row" },
+        el("button", { class: "small", onclick: () => act({ type: a.paused ? "resume" : "pause", account: a.key }) }, a.paused ? "Wznów" : "Pauza"),
+        el("button", { class: "small", onclick: () => act({ type: "verify", account: a.key }, (r) => `${a.label}: SMTP – ${r.result.smtp}, IMAP – ${r.result.imap}, folder wysłanych – ${r.result.sentFolder || "nie znaleziono"}`) }, "Sprawdź logowanie"),
+        el("button", { class: "small", onclick: () => act({ type: "test", account: a.key }, (r) => `Mail testowy wysłany na ${r.sentTo}`) }, "Mail testowy do siebie"),
+        el("button", { class: "small", onclick: () => editLimits(a) }, "Limity")));
+  }));
+
+  $("attention").replaceChildren(table([
+    { h: "Lead", f: leadCell },
+    { h: "Konto", f: (r) => r.account },
+    { h: "Powód", f: (r) => [pill(STATUS[r.status], TONE[r.status]), r.error ? el("div", { class: "mute" }, r.error) : null, r.status === "review" ? el("div", { class: "mute" }, "adres ze wzorca – niepotwierdzony") : null] },
+    { h: "", f: (r) => el("div", { class: "row", style: "margin:0" }, previewBtn(r),
+        r.status === "review" ? el("button", { class: "small primary", onclick: () => act({ type: "approve", id: r.id }) }, "Akceptuj") : null,
+        r.status === "unknown" ? [el("button", { class: "small", onclick: () => act({ type: "resolve", id: r.id, as: "sent" }) }, "Jest w Wysłanych"), el("button", { class: "small", onclick: () => act({ type: "resolve", id: r.id, as: "retry" }) }, "Nie wyszedł – ponów")] : null,
+        el("button", { class: "small danger", onclick: () => act({ type: "skip", id: r.id }) }, "Pomiń")) },
+  ], d.attention, "Nic nie czeka na decyzję."));
+
+  $("upcomingTitle").textContent = `Najbliższa wysyłka (${d.nextSendDay}) – ${d.upcoming.length} nowych w kolejce`;
+  $("upcoming").replaceChildren(table([
+    { h: "Lead", f: leadCell },
+    { h: "Konto", f: (r) => r.account },
+    { h: "Temat", f: (r) => r.subject },
+    { h: "Od dnia", f: (r) => r.sendFrom },
+    { h: "", f: (r) => el("div", { class: "row", style: "margin:0" }, previewBtn(r), el("button", { class: "small danger", onclick: () => act({ type: "skip", id: r.id }) }, "Pomiń")) },
+  ], d.upcoming, "Kolejka nowych maili jest pusta."));
+
+  $("log").replaceChildren(table([
+    { h: "Godz.", f: (r) => fmt(r.at) }, { h: "Konto", f: (r) => r.account }, { h: "Krok", f: (r) => r.step.toUpperCase() },
+    { h: "Do", f: (r) => [r.company ? el("strong", {}, r.company + " ") : null, el("span", { class: "mute" }, r.to)] }, { h: "Temat", f: (r) => r.subject },
+  ], d.log, "Dzisiaj jeszcze nic nie wyszło."));
+
+  $("stops").replaceChildren(table([
+    { h: "Adres / domena", f: (r) => r.key }, { h: "Powód", f: (r) => pill(STATUS[r.reason] || r.reason, TONE[r.reason]) },
+    { h: "Konto", f: (r) => r.account || "" }, { h: "Kiedy", f: (r) => fmt(r.at) }, { h: "Temat wiadomości", f: (r) => r.subject || "" },
+  ], d.stops, "Brak odpowiedzi i odbić."));
+
+  const bl = [...(d.blocklist.emails || []), ...(d.blocklist.domains || [])];
+  $("blocklist").replaceChildren(...(bl.length ? bl.map((v) => el("span", { class: "pill" }, v + " ", el("a", { href: "#", onclick: (e) => { e.preventDefault(); act({ type: "unblock", value: v }); } }, "×"))) : [el("span", { class: "mute" }, "Lista jest pusta.")]));
+
+  $("waves").replaceChildren(table([
+    { h: "Plik", f: (w) => w.file }, { h: "Data listy", f: (w) => w.date }, { h: "Wysyłka od", f: (w) => w.sendFrom },
+    { h: "Leady", f: (w) => w.leads }, { h: "", f: (w) => w.closed ? pill("zakończona", "ok") : pill("aktywna") },
+  ], d.waves.slice().reverse(), "W queue/ nie ma jeszcze żadnej fali."));
+
+  api("stats").then((st) => {
+    $("stats").replaceChildren(table([
+      { h: "Konto", f: (r) => r.account }, { h: "Segment", f: (r) => r.segment }, { h: "Wariant prośby", f: (r) => r.variant },
+      { h: "Wysłane", f: (r) => r.sent }, { h: "FU1 / FU2", f: (r) => `${r.fu1} / ${r.fu2}` },
+      { h: "Odpowiedzi", f: (r) => el("strong", {}, `${r.replied} (${String(r.replyRate).replace(".", ",")}%)`) },
+      { h: "Wypisania", f: (r) => r.unsubscribed }, { h: "Odbicia", f: (r) => r.bounced },
+    ], st.rows || [], "Brak wysłanych maili."));
+  }).catch(() => {});
+
+  const lb = $("leadsBrands");
+  if (!lb.children.length) lb.replaceChildren(...d.accounts.map((a) => el("label", { style: "margin-right:10px" }, el("input", { type: "checkbox", name: "brand", value: a.key, checked: "" }), " " + a.label)));
+  $("leadsBtn").disabled = !d.leadsConfigured;
+  $("leadsHint").textContent = d.leadsConfigured
+    ? "Uruchamia sesję Claude'a: research, nowa fala w queue/, commit do repo. Lista pojawi się tu po wdrożeniu (zwykle 20–60 min) i przy włączonym automacie wyjdzie jeszcze tego samego dnia, w oknie wysyłki."
+    : "Nieaktywne: dodaj w Netlify zmienne ROUTINE_FIRE_URL i ROUTINE_FIRE_TOKEN i wdróż ponownie.";
+  $("leadRequests").replaceChildren(d.leadRequests.length ? table([
+    { h: "Zamówiono", f: (r) => fmt(r.at) }, { h: "Marki", f: (r) => r.brands.join(", ") }, { h: "Na markę", f: (r) => r.count }, { h: "Uwagi", f: (r) => r.notes || "" },
+    { h: "", f: (r) => r.session ? el("a", { href: r.session, target: "_blank", rel: "noopener" }, "Otwórz sesję") : "" },
+  ], d.leadRequests, "") : el("span", { class: "mute" }, "Brak zamówień."));
+
+  const fa = $("fAccount"); if (fa.options.length === 1) for (const a of d.accounts) fa.append(el("option", { value: a.key }, a.label));
+  const fs = $("fStatus"); if (fs.options.length === 1) for (const [k, v] of Object.entries(STATUS)) fs.append(el("option", { value: k }, v));
+}
+
+function editLimits(a) {
+  const form = el("form", { class: "row" },
+    el("span", {}, `${a.label}: nowych dziennie`), el("input", { type: "number", min: 0, max: 100, value: a.dailyNew, name: "dn", style: "width:70px" }),
+    el("span", {}, "łącznie z follow-upami"), el("input", { type: "number", min: 0, max: 200, value: a.dailyTotal, name: "dt", style: "width:70px" }),
+    el("button", { class: "primary" }, "Zapisz"));
+  form.addEventListener("submit", (e) => { e.preventDefault(); act({ type: "limits", account: a.key, dailyNew: form.dn.value, dailyTotal: form.dt.value }, "Limity zapisane."); });
+  $("flash").replaceChildren(el("div", { class: "msg info" }, form));
+}
+
+async function openPreview(id) {
+  const p = await api("lead?id=" + encodeURIComponent(id));
+  if (p.ok === false) return flash(p.error);
+  $("pvTitle").textContent = `${p.lead.company || p.lead.email} (${p.lead.id})`;
+  $("pvMeta").replaceChildren(
+    el("div", {}, `Od: ${p.from} · Do: ${p.lead.email} · status: ${STATUS[p.lead.status] || p.lead.status}`),
+    p.basis ? el("div", {}, "Na czym oparto dopasowanie: " + p.basis) : null,
+    /^https?:\/\//.test(p.source) ? el("div", {}, "Źródło adresu: ", el("a", { href: p.source, target: "_blank", rel: "noopener noreferrer" }, p.source)) : null);
+  const names = { m1: "Pierwszy mail", fu1: "Follow-up 1", fu2: "Follow-up 2" };
+  const show = (step) => {
+    $("pvSubject").textContent = p.steps[step].subject; $("pvFrame").srcdoc = p.steps[step].html;
+    [...$("pvTabs").children].forEach((b) => b.classList.toggle("on", b.dataset.step === step));
+  };
+  $("pvTabs").replaceChildren(...Object.keys(p.steps).map((s) => el("button", { class: "small", "data-step": s, onclick: () => show(s) }, names[s])));
+  show("m1"); $("preview").showModal();
+}
+$("pvClose").addEventListener("click", () => $("preview").close());
+
+async function load() {
+  try {
+    const d = await api("overview");
+    if (d.ok === false) return flash(d.error);
+    data = d; $("login").hidden = true; $("app").hidden = false; render();
+  } catch (e) {
+    // Błąd logowania pokazuje showLogin; tu trafiają pozostałe (sieć, przeglądarka).
+    if ($("loginErr").hidden) showLogin("Nie udało się połączyć z panelem: " + e.message);
+  }
+}
+$("refresh").addEventListener("click", load);
+$("toggle").addEventListener("click", () => act({ type: data.settings.enabled ? "disable" : "enable" }));
+$("runNow").addEventListener("click", () => act({ type: "run", force: true }, "Wysyłka uruchomiona w tle – odśwież za kilka minut."));
+$("inboxNow").addEventListener("click", () => act({ type: "inbox" }, "Sprawdzanie skrzynek uruchomione w tle."));
+$("leadsForm").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const brands = [...document.querySelectorAll('#leadsBrands input:checked')].map((i) => i.value);
+  act({ type: "leads", brands, count: $("leadsCount").value, notes: $("leadsNotes").value }, (r) => "Research uruchomiony." + (r.session ? " Sesja: " + r.session : ""));
+});
+$("exportForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const out = { exportedAt: new Date().toISOString(), since: $("exportSince").value, accounts: {} };
+  const lines = [];
+  for (const a of data.accounts) {
+    if (a.missing.length) { lines.push(`${a.label}: pominięte (konto nieskonfigurowane)`); continue; }
+    $("exportStatus").textContent = `Czytam ${a.label}…`;
+    const r = await api("action", { type: "exportSent", account: a.key, since: $("exportSince").value });
+    if (!r.ok) { lines.push(`${a.label}: błąd – ${r.error}`); continue; }
+    out.accounts[a.key] = { folder: r.folder, messages: r.messages, emails: r.emails, domains: r.domains };
+    lines.push(`${a.label}: ${r.messages} wiadomości, ${r.emails.length} adresów, ${r.domains.length} domen`);
+  }
+  $("exportStatus").textContent = lines.join(" · ");
+  if (!Object.keys(out.accounts).length) return;
+  const url = URL.createObjectURL(new Blob([JSON.stringify(out, null, 2)], { type: "application/json" }));
+  const link = el("a", { href: url, download: `wyslane-eksport-${new Date().toISOString().slice(0, 10)}.json` });
+  document.body.append(link); link.click(); link.remove(); URL.revokeObjectURL(url);
+});
+$("blockForm").addEventListener("submit", (e) => { e.preventDefault(); act({ type: "block", value: $("blockVal").value }).then(() => ($("blockVal").value = "")); });
+$("searchForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const q = new URLSearchParams({ account: $("fAccount").value, status: $("fStatus").value, q: $("fQ").value });
+  const r = await api("leads?" + q);
+  $("leads").replaceChildren(el("div", { class: "mute", style: "margin-bottom:6px" }, `Znaleziono: ${r.total}`), table([
+    { h: "Lead", f: leadCell }, { h: "Konto", f: (x) => x.account }, { h: "Status", f: (x) => [pill(STATUS[x.status] || x.status, TONE[x.status]), x.error ? el("div", { class: "mute" }, x.error) : null] },
+    { h: "M1", f: (x) => fmt(x.m1At) }, { h: "FU1", f: (x) => fmt(x.fu1At) }, { h: "FU2", f: (x) => fmt(x.fu2At) },
+    { h: "", f: (x) => el("div", { class: "row", style: "margin:0" }, previewBtn(x), x.status === "skipped" ? el("button", { class: "small", onclick: () => act({ type: "unskip", id: x.id }) }, "Przywróć") : null) },
+  ], r.rows, "Brak wyników."));
+});
+
+if (key) load(); else showLogin();
+</script>
+</body>
+</html>

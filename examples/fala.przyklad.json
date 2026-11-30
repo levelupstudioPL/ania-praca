@@ -1,0 +1,21 @@
+{
+  "wave": 1,
+  "date": "2026-12-01",
+  "lang": "en",
+  "note": "Przykład formatu. Pliki z examples/ NIE są wysyłane – automat czyta tylko queue/.",
+  "leads": [
+    {
+      "id": "UX1",
+      "email": "jane.doe@example.com",
+      "name": "Jane Doe",
+      "company": "Example Ltd.",
+      "verified": true,
+      "segment": "UX – etat zdalnie",
+      "source": "https://example.com/team",
+      "basis": "Konkret o firmie, na którym oparto maila.",
+      "subject": "Senior UX Designer – a note on your onboarding flow",
+      "body": "Hi Jane,\n\nfirst email.\n\nBest regards,",
+      "fu1": "Hi Jane,\n\none follow-up with a new, concrete point.\n\nBest regards,"
+    }
+  ]
+}

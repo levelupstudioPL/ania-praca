@@ -1,0 +1,10 @@
+[build]
+  publish = "public"
+  command = "npm run validate"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+  # Kolejka, konfiguracja, stopki i załączniki są czytane z dysku w czasie działania funkcji.
+  included_files = ["queue/**", "config/**", "signatures/**", "attachments/**"]
+  external_node_modules = ["nodemailer", "imapflow", "mailparser"]

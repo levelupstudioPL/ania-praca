@@ -1,0 +1,31 @@
+{
+  "fu1AfterDays": 5,
+  "accounts": {
+    "anna": {
+      "label": "Anna Temczuk",
+      "env": "ANNA",
+      "fromName": "Anna Temczuk",
+      "email": "anna.temczuk.design@gmail.com",
+      "prefixes": [
+        "UX",
+        "PR",
+        "PSY"
+      ],
+      "dailyNew": 8,
+      "dailyTotal": 20,
+      "smtpHost": "smtp.gmail.com",
+      "smtpPort": 465,
+      "imapHost": "imap.gmail.com",
+      "imapPort": 993,
+      "saveToSent": false,
+      "optOut": false,
+      "optOutPrefixes": [
+        "PSY"
+      ],
+      "attachments": {
+        "UX": "attachments/Anna_Temczuk_CV.pdf"
+      },
+      "note": "Prywatny Gmail: wymaga hasła aplikacji (weryfikacja dwuetapowa). Limit celowo niski – 8 nowych maili dziennie. Linijka o wypisaniu tylko w ścieżce PSY (oferta usług)."
+    }
+  }
+}
