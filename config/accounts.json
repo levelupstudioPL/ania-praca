@@ -12,7 +12,7 @@
         "PR",
         "PSY"
       ],
-      "dailyNew": 8,
+      "dailyNew": 10,
       "dailyTotal": 20,
       "smtpHost": "smtp.gmail.com",
       "smtpPort": 465,
