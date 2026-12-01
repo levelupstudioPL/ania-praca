@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-01",
+  "lang": "pl",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PSY3",
+      "email": "r.wasik@osrodekintra.pl",
+      "name": "Renata Wasik",
+      "company": "Ośrodek Pomocy i Edukacji Psychologicznej INTRA",
+      "segment": "ośrodki",
+      "source": "https://osrodekintra.pl/kontakt/",
+      "basis": "Ośrodek INTRA (Warszawa) łączy poradnie dla dorosłych oraz dzieci i młodzieży ze szkołami i instytutami (Szkoła Psychoterapii – zakończony nabór do 25. edycji 2026/27, Instytut Focusingu, Instytut EFT, Studium Treningu Interpersonalnego); Renata Wasik jest wskazana na stronie kontaktowej jako Marketing.",
+      "subject": "Poradnie, szkoły i instytuty INTRY w jednym serwisie – jedno pytanie",
+      "body": "Dzień dobry Pani Renato,\n\npiszę do Pani, bo na stronie kontaktowej Ośrodka INTRA jest Pani wskazana przy marketingu. Przeglądałam serwis: poradnie dla dorosłych oraz dla dzieci i młodzieży, Szkoła Psychoterapii z zamkniętym już naborem do 25. edycji, a obok Instytut Focusingu, Instytut EFT i Studium Treningu Interpersonalnego. To wiele programów dla bardzo różnych odbiorców.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej (SWPS). W Fobos, platformie zdrowia psychicznego, pracuję z terapeutami i klinicystami; projektuję też strony i identyfikacje wizualne. Ośrodkom oferuję wsparcie przy stronie, marce i komunikacji.\n\nCzy stroną i oprawą wizualną zajmuje się Pani samodzielnie, czy korzystają Państwo także z zewnętrznego wsparcia?\n\nPortfolio: behance.net/ahna_aine\n\nPozdrawiam,",
+      "fu1": "Dzień dobry Pani Renato,\n\ndopiszę jeden konkret: Szkoła Psychoterapii to cztery lata i 740 godzin zajęć, a szkolenia dla firm mają osobny kontakt. Czy materiały dla kandydatów i dla klientów firmowych przygotowują Państwo własnymi siłami? Jeśli przyda się wsparcie projektowe, chętnie porozmawiam.\n\nPozdrawiam,",
+      "verified": true
+    }
+  ]
+}

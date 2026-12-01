@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-01",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PR3",
+      "email": "matthias@stefna.is",
+      "name": "Matthias Rognvaldsson",
+      "company": "Stefna",
+      "segment": "projekt UX",
+      "source": "https://www.stefna.is/en-gb/app-forritun",
+      "basis": "Stefna (islandzka agencja cyfrowa, hasło „We make beautiful and functional digital products.”) wymienia wśród klientów Island.is, Háskóli Íslands i Orkuveita Reykjavíkur; Matthias jest na liście konsultantów jako Business Development / Consulting.",
+      "subject": "Outside UX support for Stefna projects?",
+      "body": "Hi Matthias,\n\nI found your address in the consultants' list on Stefna's app development page. The home page sums up the agency in one line, \"We make beautiful and functional digital products\", and names clients such as Island.is, Háskóli Íslands and Orkuveita Reykjavíkur.\n\nI am a product and UX/UI designer based in Reykjavík. For Walksee / RoadScor I made wireframes, high-fidelity prototypes and a UI kit, working with product and engineering. I also design visual identities.\n\nDoes Stefna ever bring in an outside designer when projects overlap, for UX work such as research, wireframes or a design system? If so, could we have a short call?\n\nMy portfolio: behance.net/ahna_aine\n\nBest regards,",
+      "fu1": "Hi Matthias,\n\nA short addition: I work in Figma on design systems, component libraries and developer handoff, in fluent English and basic Icelandic. If design questions go to Halla Hrund, who is listed for interface design, I am happy to write to her instead.\n\nBest regards,",
+      "verified": true
+    },
+    {
+      "id": "PR4",
+      "email": "oyvind.grimsgaard@youwell.no",
+      "name": "Øyvind Grimsgaard",
+      "company": "Youwell AS",
+      "segment": "projekt UX",
+      "source": "https://www.youwell.no/en/om-oss",
+      "basis": "Youwell (Bergen) to platforma z certyfikatem CE do budowania i prowadzenia cyfrowych ścieżek pacjenta; ma osobne moduły dla klinicysty (Dashboard, Patient list, Flags, Pre-journal) i etapy Author, Deliver, Analyse; projekty m.in. UngMeistring i DigiBirth.",
+      "subject": "The clinician side of Youwell – do you use outside designers?",
+      "body": "Dear Øyvind,\n\nYouwell's site lists separate modules for clinicians, among them Dashboard, Patient list, Flags and Pre-journal, next to the Author, Deliver and Analyse stages. The clinician side is where my current work is.\n\nAt Fobos, a VR mental health platform, I design clinician workflows, onboarding and session management, and turn clinicians' feedback into high-fidelity UI, components and handoff. My master's degree is in psychology, with a Human-Computer Interaction specialisation.\n\nDo you commission UX work from outside the team, for example an audit, wireframes or design system work for a new pathway project? If you do, I would welcome a short call. I work remotely from Reykjavík.\n\nPortfolio: behance.net/ahna_aine\n\nBest regards,",
+      "fu1": "Dear Øyvind,\n\nOne more detail. Your projects page mentions UngMeistring, digital health services for young people, and DigiBirth with NTNU. For Walksee / RoadScor I designed onboarding paths, user flows and dashboards. Would project-based design support be useful on work like this?\n\nBest regards,",
+      "verified": true
+    }
+  ]
+}

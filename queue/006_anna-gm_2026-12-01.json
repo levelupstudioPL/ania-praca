@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-01",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "GM4",
+      "email": "diana@awesomegamesstudio.com",
+      "name": "Diana",
+      "company": "Awesome Games Studio",
+      "segment": "gaming PL",
+      "source": "https://awesomegamesstudio.com/",
+      "basis": "Awesome Games Studio (Kraków) wydało 19.08.2026 wersję 1.0 Yet Another Zombie Survivors; w produkcji są Into the Underworld i HELLREAPER, a blog (Underworld Chronicles, Part 3) opisuje playtesty na wydarzeniach i poprawki po opiniach graczy.",
+      "subject": "Playtests of Into the Underworld – a UX/UI question",
+      "body": "Hi Diana,\n\nCongratulations on taking Yet Another Zombie Survivors out of Early Access in August. Yours is the named contact on the studio's site, so I am starting with you, though my question may be for the design side.\n\nThe Underworld Chronicles, Part 3 post describes playtests at events and the improvements made from the feedback. I worked the same way on Copa City at Triple Espresso: as UX/UI designer and UX researcher I designed the HUD, onboarding, tutorials and tooltips, and iterated them after player research and playtests.\n\nIs the studio planning UX/UI help for Into the Underworld or HELLREAPER, as a role or a project? If so, who should I talk to? My CV is attached.\n\nBest regards,",
+      "fu1": "Hi Diana,\n\nOne addition: before Copa City I worked at Parity Games on Islands of Winds as game designer, QA and visual designer. Your site lists two games as in development. Would a short conversation about UI work on either of them make sense?\n\nBest regards,",
+      "verified": true
+    }
+  ]
+}
