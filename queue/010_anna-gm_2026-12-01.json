@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-01",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "GM5",
+      "email": "miami@mechanistry.com",
+      "name": "Michał Amielańczyk",
+      "company": "Mechanistry",
+      "segment": "gaming PL",
+      "source": "https://mechanistry.com/press",
+      "basis": "Mechanistry (Polska, zespół rozproszony) wydało 12.03.2026 Timberborn 1.0 – w nowościach m.in. „reworked tutorial” – a 3.09.2026 aktualizację 1.1; strona Careers: „We are always looking for talented individuals in all areas of video game development”, bez konkretnych ofert. Adresat to Communication Manager (kontakt prasowy).",
+      "subject": "Timberborn's reworked tutorial – a UX/UI question",
+      "body": "Hi Michał,\n\nYou are the named contact on Mechanistry's press page, so I am starting with you, although my question is probably for the design team.\n\nThe 1.0 announcement from March lists a reworked tutorial next to the visual overhaul, and September brought update 1.1. Introducing new players to a game with many systems is what I worked on at Triple Espresso: as UX/UI designer and UX researcher on Copa City, a football management game, I designed onboarding, tutorials, HUD and tooltips, and iterated them after playtests.\n\nYour careers page says you are always looking for people in all areas of game development. Does that include UX/UI now, and who should I ask? My CV is attached.\n\nBest regards,",
+      "fu1": "Hi Michał,\n\nOne addition: before Copa City I worked at Parity Games on Islands of Winds as game designer, QA and visual designer, and I completed two courses in game UI/UX. I work remotely from Reykjavík and Warsaw. Could you point me to the right person at Mechanistry?\n\nBest regards,",
+      "verified": true
+    }
+  ]
+}

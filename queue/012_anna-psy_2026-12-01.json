@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-01",
+  "lang": "pl",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PSY4",
+      "email": "magdalena.rozmus@fundacjainspira.pl",
+      "name": "Magdalena Rozmus",
+      "company": "Fundacja INSPIRA",
+      "segment": "ośrodki",
+      "source": "https://fundacjainspira.pl/kontakt/",
+      "basis": "Fundacja INSPIRA prowadzi w Lublinie Poradnię zdrowia psychicznego i rozwoju osobistego: od lutego 2026 nowa siedziba przy ul. Tomasza Zana 14, od 1.06.2026 projekt „MOCne wsparcie w pomocy” (dofinansowanie 300 000 zł), do 10 bezpłatnych spotkań i konsultacje online. To NGO – budżet na płatną usługę niepewny.",
+      "subject": "Nowa siedziba Poradni INSPIRA – pytanie o stronę i komunikację",
+      "body": "Dzień dobry Pani Magdaleno,\n\nna stronie Poradni INSPIRA przeczytałam, że od lutego przyjmują Państwo w nowej siedzibie przy ul. Tomasza Zana w Lublinie, a od czerwca realizują projekt „MOCne wsparcie w pomocy”. Zwróciłam też uwagę na to, jak konkretnie opisana jest oferta: do 10 bezpłatnych spotkań i konsultacje online.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej (SWPS). W Fobos, platformie VR dla zdrowia psychicznego, pracuję z terapeutami i klinicystami; projektuję też strony i identyfikacje wizualne. Chciałabym zaproponować pomoc w tym, jak strona i komunikacja Poradni pokazują tę ofertę. Portfolio: behance.net/ahna_aine\n\nCzy stroną i komunikacją Fundacji zajmuje się dziś ktoś z zespołu?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry Pani Magdaleno,\n\ndopowiem jedno: obok Poradni prowadzą Państwo m.in. Akademię SELF-CARE i Filmoterapię z Inspirą. Projektuję identyfikacje i systemy wizualne. Czy rozmowa o spójnym pokazaniu tych inicjatyw na stronie byłaby dla Państwa przydatna?\n\nPozdrawiam,",
+      "verified": true
+    }
+  ]
+}

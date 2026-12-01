@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-01",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PR5",
+      "email": "piotr@themomentum.ai",
+      "name": "Piotr Sędzik",
+      "company": "Momentum",
+      "segment": "projekt UX",
+      "source": "https://www.themomentum.ai/lets-talk",
+      "basis": "Momentum (Wrocław) – software house healthtech (AI i integracje wearables), w ofercie „Product Design & Strategy”; case study Heart Monitor z 30.06.2026 opisuje podłączanie urządzeń w całości wewnątrz aplikacji; własny projekt open source Open Wearables.",
+      "subject": "Health product UX – do you bring in outside designers?",
+      "body": "Hi Piotr,\n\nThe Heart Monitor case study on your blog has a line I liked: \"The whole connection flow lives inside the app, so a user never leaves to link a provider or export a file.\"\n\nI design for health products as well. At Fobos, a VR mental health platform, I design clinician workflows, onboarding and session management, and turn clinicians' feedback into high-fidelity UI. My master's degree is in psychology, with a Human-Computer Interaction specialisation.\n\nMomentum lists Product Design & Strategy among its services. Do you ever bring in an outside designer for a project, for research, wireframes or a design system? If so, I would welcome a short call. My portfolio: behance.net/ahna_aine\n\nBest regards,",
+      "fu1": "Hi Piotr,\n\nI saw that Open Wearables 0.10.0 came with a rebuilt dashboard. Dashboards were part of my work for Walksee / RoadScor, along with onboarding paths and a UI kit. Would a short call about project-based design help be useful?\n\nBest regards,",
+      "verified": true
+    },
+    {
+      "id": "PR6",
+      "email": "saevar@aranja.com",
+      "name": "Sævar Már Atlason",
+      "company": "Aranja",
+      "segment": "projekt UX",
+      "source": "https://www.aranja.com/studio",
+      "basis": "Aranja (studio cyfrowe i venture studio, Reykjavík): na stronie Studio 2 osoby z rolą Design i 12 z rolą Dev; w Work projekty z 2026 – aplikacja mobilna Sjóvá i RÚV Reels – oraz z 2025 m.in. Brandr (platforma analityki marki). Brak sygnału, że zlecają design na zewnątrz – pytanie zadane wprost.",
+      "subject": "Two designers, twelve developers – room for project help?",
+      "body": "Hi Sævar,\n\nAranja's studio page says the best work happens when designers and developers are allowed to run the show. On the same page I counted two people in design and twelve in development, and your work list has the Sjóvá mobile app and RÚV's Reels both dated 2026.\n\nSo a practical question: do you take on freelance designers when projects overlap?\n\nI am a product and UX/UI designer in Reykjavík. For Walksee / RoadScor I designed dashboards, onboarding paths, user flows and a UI kit with product and engineering. I also design visual identities. Portfolio: behance.net/ahna_aine\n\nIf this could be useful, would you have time for a short call?\n\nBest regards,",
+      "fu1": "Hi Sævar,\n\nBrandr, the brand analytics and management platform in your 2025 work, caught my eye. This year I designed the product dashboard, public site and visual language for Impersonato AI. Is design capacity something you ever add per project?\n\nBest regards,",
+      "verified": true
+    }
+  ]
+}
