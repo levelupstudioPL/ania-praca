@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-02",
+  "lang": "pl",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PSY5",
+      "email": "bogna.kazior@psychoterapeuta-krakow.pl",
+      "name": "Bogna Kazior",
+      "company": "Gabinet Psychoterapii MANUS",
+      "segment": "gabinety",
+      "source": "https://psychoterapeuta-krakow.pl/o-nas/",
+      "basis": "Gabinet Psychoterapii MANUS (Kraków, Nowa Huta) ogłosił 30.09.2026 tytuł laureata plebiscytu Orły Medycyny 2026 (na podstawie opinii pacjentów); wpis podpisała Bogna Kazior, której adres jest jedynym kontaktem w nagłówku i stopce strony. Strona nie nazywa jej właścicielką, a metadane wpisu wskazują agencję INFOSEM – stąd pytanie, kto zajmuje się stroną.",
+      "subject": "Orły Medycyny 2026 dla Gabinetu MANUS – pytanie o stronę",
+      "body": "Dzień dobry Pani Bogno,\n\ngratuluję Gabinetowi MANUS tytułu laureata plebiscytu Orły Medycyny 2026. Przeczytałam o nim we wpisie z końca września, podpisanym Pani nazwiskiem, i zwróciłam uwagę, że o wyniku decydują opinie pacjentów.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej (SWPS). W Fobos, platformie VR dla zdrowia psychicznego, pracuję z terapeutami i klinicystami; projektuję też strony i identyfikacje wizualne. Chciałabym zaproponować pomoc w tym, jak strona i komunikacja gabinetu pokazują zespół i takie wyróżnienia. Portfolio: behance.net/ahna_aine\n\nCzy stroną i marketingiem gabinetu zajmuje się dziś Pani osobiście?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry Pani Bogno,\n\ndopowiem jedno: we wpisie o plebiscycie zapraszają Państwo pacjentów z Nowej Huty, Niepołomic i Wieliczki. Projektuję strony i systemy wizualne. Czy krótka rozmowa o tym, jak czytelnie przedstawić ofertę osobom z tych miejscowości, byłaby dla Pani przydatna?\n\nPozdrawiam,",
+      "verified": true
+    }
+  ]
+}
