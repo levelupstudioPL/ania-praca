@@ -6,7 +6,7 @@ Maile są pisane w pierwszej osobie, jako Anna. To nie jest sprzedaż – to kon
 
 ## Fakty z CV – jedyne, na które wolno się powołać
 
-Źródło: dwa CV z 30.11.2026 (wersja Product/XR i wersja Games). Niczego spoza tej listy.
+Źródło: dwa CV, wersja z 03.12.2026 (Product / Digital Health i Games; treść faktów jak w wersji z 30.11.2026). Niczego spoza tej listy.
 
 **Kim jest**
 
@@ -40,6 +40,7 @@ Maile są pisane w pierwszej osobie, jako Anna. To nie jest sprzedaż – to kon
 **Czego w CV nie ma – więc nie twierdzimy**
 
 - Liczby lat doświadczenia jako jednej wartości (nie pisać „X lat doświadczenia").
+- Tytułu „Senior” – CV od 03.12.2026 go nie używa; w mailach nie nazywamy Anny seniorką.
 - Mierzalnych rezultatów (konwersje, retencja, wyniki sprzedaży).
 - Samodzielnie prowadzonych projektów doradczych z marketingu cyfrowego – patrz ścieżka `PSY`.
 
@@ -105,11 +106,15 @@ Jedna konkretna, sprawdzalna obserwacja o produkcie lub stronie adresata, widocz
 
 ## Prośba
 
-- `UX`, `GM`: pytanie o otwartą albo planowaną rolę, albo o właściwą osobę do rozmowy.
-- `PR`: pytanie, czy zlecają takie projekty, i propozycja krótkiej rozmowy.
+- `UX`, `GM`: pytanie o otwartą albo planowaną rolę, albo o właściwą osobę do rozmowy, zakończone konkretną propozycją: 15-minutowa rozmowa w przyszłym tygodniu (w Islandii można zaproponować spotkanie w Reykjavíku). Bez ogólników typu „would a short conversation make sense?”.
+- `PR`: pytanie, czy zlecają takie projekty, i propozycja 15-minutowej rozmowy w przyszłym tygodniu o konkretnym projekcie lub obszarze.
 - `PSY`: jedno pytanie zamknięte o to, kto dziś zajmuje się marketingiem.
 
 Pole `variant` jest opcjonalne – przy tej skali test A/B nic nie pokaże.
+
+## List motywacyjny
+
+Szablon (wersja produktowa i gamingowa) jest w Claude Docs: „Anna Temczuk – Cover Letter”. Do zimnych maili go nie dołączamy – tylko do aplikacji przez ogłoszenie lub formularz, które o niego proszą.
 
 ## Follow-up
 
