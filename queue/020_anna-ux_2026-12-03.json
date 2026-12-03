@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-03",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "UX11",
+      "email": "bjorn@payday.is",
+      "name": "Björn Hr. Björnsson",
+      "company": "Payday",
+      "segment": "UX hybryda IS",
+      "source": "https://payday.is/en/people/",
+      "basis": "Payday (Reykjavík, od 2023 w grupie Visma) – fakturowanie, płace, wydatki i podatki dla freelancerów i małych firm; strona zespołu wymienia CEO, CTO, CFO, programistów i support, bez nikogo od designu, a opinie klientów chwalą łatwy start i interfejs. Brak otwartej roli – mail pyta o plany. Adres CEO na stronie jest kodowany przez Cloudflare; odczytany z celu linku i sprawdzony (pozostałe adresy na stronie dekodują się spójnie: gunnar@, stefan@, hjalp@payday.is). Lead dodany na wyraźne polecenie Michała.",
+      "subject": "A designer in Reykjavík – a question about Payday",
+      "body": "Dear Björn,\n\nOn the Payday reviews page, a physiotherapist writes that Payday is easy to set up, and the owner of Reykjavík Asian says the interface was one of the reasons they chose it. Your people page lists the leadership team, developers and support, so I wondered who looks after design today.\n\nI am a product and UX/UI designer based in Reykjavík. For Walksee / RoadScor I designed dashboards, onboarding paths and a UI kit with product and engineering, and at Fobos I design onboarding and session workflows for clinicians.\n\nAre you planning a design role at Payday, or is there someone else I should speak with? My CV is attached.\n\nBest regards,",
+      "fu1": "Dear Björn,\n\nOne more thought: your product tour brings invoices, payroll and public taxes into one overview. Responsive dashboards and component libraries are a large part of my work. Would a short meeting in Reykjavík be useful, or is there someone else I should ask?\n\nBest regards,",
+      "verified": true
+    }
+  ]
+}

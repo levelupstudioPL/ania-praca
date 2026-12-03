@@ -96,3 +96,5 @@ mocodajnia
 mocodajnia.pl
 above the desk
 abovethedesk.games
+payday
+payday.is
