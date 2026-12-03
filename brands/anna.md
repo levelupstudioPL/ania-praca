@@ -50,6 +50,13 @@ Maile są pisane w pierwszej osobie, jako Anna. To nie jest sprzedaż – to kon
 - Krytyki produktu adresata. Obserwacja o ich produkcie ma być życzliwa i konkretna.
 - Nie pisać do firm z `exclusions/anna.txt` (obecny i byli pracodawcy, firmy wskazane przez Annę).
 
+## Zasady adresów (decyzja Michała, 03.12.2026)
+
+- Podstawa: imienny adres konkretnej osoby, opublikowany publicznie na stronie firmy lub w oficjalnym źródle i widoczny w treści strony. Nie zgadujemy adresów ze wzorca domeny. Bez adresów prywatnych (poza wyjątkiem w `PSY`).
+- Dozwolony jest adres zapisany jako „imię(at)domena" – w kolejce w zwykłej postaci.
+- Dozwolony jest adres kodowany przez Cloudflare, jeśli narzędzie zwraca go w postaci odczytanej. Nie dekodujemy go skryptami.
+- Tylko w `GM`: dozwolony adres ogólny studia (contact@, info@), jeśli strona imiennie wskazuje osobę decyzyjną (founder, CEO, director), a adres jest oficjalnym kanałem kontaktu. Mail kierujemy do tej osoby, a w `basis` zaznaczamy, że adres jest ogólny.
+
 ## Ścieżki
 
 Każda ścieżka to osobna fala, plik `queue/<NNN>_anna-<ścieżka małymi literami>_<data>.json` z polem `"account": "anna"`. Łącznie do 8 nowych maili dziennie (limit konta).
