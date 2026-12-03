@@ -89,6 +89,7 @@ Plik `queue/<numer>_<marka>_<data>.json`. Przykład w `examples/fala.przyklad.js
 - `basis` (jedno zdanie: konkret o firmie, na którym oparto treść) nie jest wysyłane; panel pokazuje je w podglądzie leada.
 - `fu1` i `fu2` są opcjonalne. `lang` (`pl`/`en`/`de`) wybiera wersję linijki o wypisaniu i stopkę `signatures/<konto>.<lang>.html`, jeśli istnieje.
 - `sendFrom` (data) w fali opóźnia wysyłkę; bez niego fala wychodzi w dniu z pola `date`.
+- `coverLetter` (tekst listu motywacyjnego) i `letter` (ścieżka PDF) – indywidualny list dołączany do pierwszego maila obok CV. PDF tworzy `npm run letters` (wymaga Playwright/Chromium) w `attachments/letters/<ID>/`; `config/accounts.json` → `coverLetter` mówi, w których ścieżkach i od jakiej daty fali list jest wymagany. Walidacja sprawdza, czy PDF istnieje i odpowiada treści.
 - `attachment` w leadzie albo `attachments` w konfiguracji konta (tu: `UX` → CV Product/XR, `GM` → CV Games) dołącza plik do pierwszego maila. Bez pliku w repo lead nie wyjdzie i pojawi się w panelu jako błąd.
 - Błąd w pliku (zły adres, brak tematu, nieznany prefiks) zatrzymuje wdrożenie – `npm run validate` wypisuje, co poprawić. Poprzednia wersja działa dalej.
 

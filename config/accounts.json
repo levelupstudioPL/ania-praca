@@ -27,7 +27,27 @@
         "UX": "attachments/Anna_Temczuk_CV_Product_XR.pdf",
         "GM": "attachments/Anna_Temczuk_CV_Games.pdf"
       },
-      "note": "Prywatny Gmail: wymaga hasła aplikacji (weryfikacja dwuetapowa). Limit celowo niski – 8 nowych maili dziennie. Linijka o wypisaniu tylko w ścieżce PSY (oferta usług)."
+      "note": "Prywatny Gmail: wymaga hasła aplikacji (weryfikacja dwuetapowa). Limit celowo niski – 8 nowych maili dziennie. Linijka o wypisaniu tylko w ścieżce PSY (oferta usług).",
+      "coverLetter": {
+        "prefixes": [
+          "UX",
+          "GM",
+          "PR"
+        ],
+        "from": "2026-12-04",
+        "header": {
+          "name": "Anna Maria Temczuk",
+          "role": "Product & UX/UI Designer",
+          "lines": [
+            "Reykjavík, Iceland · Warsaw, Poland",
+            "anna.temczuk.design@gmail.com · +354 771 8313",
+            "behance.net/ahna_aine · linkedin.com/in/anna-t-44408aa0"
+          ],
+          "roles": {
+            "GM": "Game UX/UI Designer"
+          }
+        }
+      }
     }
   }
 }

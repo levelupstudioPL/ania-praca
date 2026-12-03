@@ -114,7 +114,14 @@ Pole `variant` jest opcjonalne – przy tej skali test A/B nic nie pokaże.
 
 ## List motywacyjny
 
-Szablon (wersja produktowa i gamingowa) jest w Claude Docs: „Anna Temczuk – Cover Letter”. Do zimnych maili go nie dołączamy – tylko do aplikacji przez ogłoszenie lub formularz, które o niego proszą.
+Od fal z 04.12.2026 każdy lead w ścieżkach `UX`, `GM` i `PR` ma indywidualny list motywacyjny, dołączany do pierwszego maila obok CV (w `PR` jedyny załącznik). `PSY` – bez listu (to oferta usług). Walidacja zatrzyma falę bez listu.
+
+- Pole `coverLetter` w leadzie: czysty tekst od „Dear …," / „Dzień dobry …," do „Best regards," / „Pozdrawiam,". Nagłówek z danymi Anny, adresata, datę i podpis dokłada szablon – nie wpisuj ich.
+- Długość 220–320 słów, jedna strona. Język jak mail.
+- Pisany od zera dla tej firmy: 2–3 sprawdzone konkrety o adresacie (te same źródła co mail, bez nowych przypuszczeń), dopasowane doświadczenie z „Fakty z CV", jedna konkretna prośba (15-minutowa rozmowa). Nie powtarzaj maila zdanie w zdanie – list rozwija to, co w mailu jest skrótem.
+- Te same zakazy co w mailach: tylko fakty z CV, bez liczby lat, wyników, kwot, tytułu „Senior", bez krytyki produktu.
+- Po zapisaniu fal uruchom `npm run letters` (tworzy PDF w `attachments/letters/<ID>/` i wpisuje pole `letter`), potem `npm run validate` i `npm test`. Commituj PDF-y razem z falą.
+- Szablon ogólny (do ogłoszeń i formularzy) jest w Claude Docs: „Anna Temczuk – Cover Letter".
 
 ## Follow-up
 

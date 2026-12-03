@@ -115,3 +115,15 @@ export function attachmentForLead(cfg, lead, root = projectRoot()) {
   const abs = path.join(root, rel);
   return { path: abs, filename: path.basename(abs), exists: fs.existsSync(abs) };
 }
+
+/** Wszystkie załączniki pierwszego maila: CV wg prefiksu + indywidualny list motywacyjny (`lead.letter`). */
+export function attachmentsForLead(cfg, lead, root = projectRoot()) {
+  const out = [];
+  const cv = attachmentForLead(cfg, lead, root);
+  if (cv) out.push(cv);
+  if (lead.letter) {
+    const abs = path.join(root, lead.letter);
+    out.push({ path: abs, filename: path.basename(abs), exists: fs.existsSync(abs) });
+  }
+  return out;
+}

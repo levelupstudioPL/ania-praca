@@ -337,3 +337,24 @@ test("hasło podglądu daje rolę viewer, hasło właściciela – owner", async
   assert.ok(!VIEWER_ACTIONS.includes("enable") && !VIEWER_ACTIONS.includes("test"));
   delete process.env.PANEL_PASSWORD;
 });
+
+test("list motywacyjny leada idzie razem z CV; brak pliku listu blokuje leada", async () => {
+  const root = tempProject(
+    { "001.json": wave("2026-11-24", [lead("FO1", "a@a.test", { letter: "attachments/letters/FO1/List.pdf" }), lead("FO2", "b@b.test", { letter: "attachments/letters/FO2/List.pdf" })]) },
+    { attachments: { FO: "attachments/cv.pdf" } },
+  );
+  fs.writeFileSync(path.join(root, "attachments", "cv.pdf"), "cv");
+  fs.mkdirSync(path.join(root, "attachments", "letters", "FO1"), { recursive: true });
+  fs.writeFileSync(path.join(root, "attachments", "letters", "FO1", "List.pdf"), "list");
+  const store = memoryStore({ settings: { enabled: true } });
+  const sent = [];
+  const mail = fakeMail();
+  const compose = mail.composeRaw;
+  mail.composeRaw = async (msg, atts) => {
+    sent.push({ to: msg.to.address, files: atts.map((a) => a.filename) });
+    return compose(msg, atts);
+  };
+  await runDay(store, root, mail, "2026-11-25", 2);
+  assert.deepEqual(sent, [{ to: "a@a.test", files: ["cv.pdf", "List.pdf"] }]);
+  assert.match((await store.get("state/001.json")).FO2.lastError, /brak załącznika List\.pdf/);
+});

@@ -1,6 +1,6 @@
 // Orkiestracja: jedno uruchomienie wysyłki i jedno uruchomienie odczytu skrzynek.
 
-import { loadConfig, loadWaves, attachmentForLead } from "./queue.mjs";
+import { loadConfig, loadWaves, attachmentsForLead } from "./queue.mjs";
 import { planRun, leadStatus, DEFAULTS } from "./plan.mjs";
 import { buildMessage } from "./render.mjs";
 import { inSendWindow, warsawParts } from "./time.mjs";
@@ -120,15 +120,16 @@ export async function runSend(store, opts = {}) {
 
       const attachments = [];
       if (a.step === "m1") {
-        const att = attachmentForLead(cfg, a.lead, opts.root);
-        if (att && !att.exists) {
-          s.lastError = `brak załącznika ${att.filename}`;
+        const atts = attachmentsForLead(cfg, a.lead, opts.root);
+        const missing = atts.find((x) => !x.exists);
+        if (missing) {
+          s.lastError = `brak załącznika ${missing.filename}`;
           s.attempts = DEFAULTS.maxAttempts; // bez pliku nie ma sensu ponawiać
           await saveWave(file);
           summary.errors.push({ id: a.lead.id, error: s.lastError });
           continue;
         }
-        if (att) attachments.push({ filename: att.filename, path: att.path });
+        for (const x of atts) attachments.push({ filename: x.filename, path: x.path });
       }
 
       const msg = buildMessage({ step: a.step, lead: a.lead, account, accountKey: key, state: s, root: opts.root });

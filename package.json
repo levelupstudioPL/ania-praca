@@ -6,7 +6,8 @@
   "description": "Automat wysyłki maili w sprawie pracy i współpracy (instancja Anny Temczuk): kolejka w repo, wysyłka SMTP per konto z funkcji Netlify, panel pod hasłem.",
   "scripts": {
     "test": "node --test test/*.test.mjs",
-    "validate": "node src/validate.mjs"
+    "validate": "node src/validate.mjs",
+    "letters": "node scripts/letters.mjs"
   },
   "engines": {
     "node": ">=20"
