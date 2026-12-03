@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-03",
+  "lang": "pl",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PSY6",
+      "email": "a.przygodzka@terapiapoznan.pl",
+      "name": "Anna Przygodzka-Gacek",
+      "company": "Ośrodek Psychoterapii i Pomocy Psychologicznej Pomarańczowe Ja",
+      "segment": "ośrodki",
+      "source": "https://www.terapiapoznan.pl/nasz-zespol/",
+      "basis": "Ośrodek Pomarańczowe Ja (Poznań): Anna Przygodzka-Gacek jest na stronie zespołu opisana jako współzałożycielka ośrodka i MOCodajni, z własnym adresem; zespół łączy podejście psychodynamiczne i Gestalt, a ostatnie wpisy blogowe widoczne na stronie mają daty 01.10.2024 i 08.08.2024. Strona nie wskazuje właściciela ani osoby od marketingu (wykonanie: Haiku Studio) – stąd pytanie zamknięte.",
+      "subject": "Blog Pomarańczowego Ja i pytanie o stronę ośrodka",
+      "body": "Dzień dobry Pani Anno,\n\nna stronie Ośrodka Pomarańczowe Ja przeczytałam, że jest Pani jego współzałożycielką, i zatrzymałam się przy wpisie „Wykluczenie i samotność społeczna – problem naszych czasów”. Zespół łączy podejście psychodynamiczne i Gestalt, a każda osoba ma na stronie własny opis i kontakt – to sporo treści do pokazania w jednym miejscu.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej (SWPS). W Fobos, platformie VR dla zdrowia psychicznego, pracuję z terapeutami i klinicystami; projektuję też strony i identyfikacje wizualne. Chciałabym zaproponować pomoc przy stronie i komunikacji ośrodka, na przykład przy prezentacji bloga i oferty. Portfolio: behance.net/ahna_aine\n\nCzy stroną i marketingiem ośrodka zajmuje się dziś Pani osobiście?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry Pani Anno,\n\ndopowiem jedno: w Pani biogramie obok Pomarańczowego Ja pojawia się też MOCodajnia. Projektuję identyfikacje i systemy wizualne. Czy krótka rozmowa o tym, jak spójnie pokazać oba miejsca, byłaby dla Pani przydatna?\n\nPozdrawiam,",
+      "verified": true
+    }
+  ]
+}

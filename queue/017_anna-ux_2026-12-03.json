@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-03",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "UX10",
+      "email": "charles.macbain@nordhealth.com",
+      "name": "Charles MacBain",
+      "company": "Nordhealth",
+      "segment": "UX zdalnie",
+      "source": "https://www.inderes.dk/en/releases/nordhealth-as-q32026-results-presentation",
+      "basis": "Nordhealth ma otwarte ogłoszenie Product Designer do Provet Cloud (Europe, Fully Remote, raportuje do Head of Product Design; bez daty publikacji – careers.nordhealth.com/jobs/7332868-product-designer). Adres CEO Charlesa MacBaina pochodzi z komunikatu o wynikach Q3 2026 z 10.11.2026; to nie on prowadzi rekrutację, więc mail prosi o wskazanie właściwej osoby.",
+      "subject": "Product Designer for Provet Cloud – who should I speak with?",
+      "body": "Dear Mr MacBain,\n\nNordhealth is advertising a fully remote Product Designer role in Europe for Provet Cloud, reporting to the Head of Product Design. I found your address in the Q3 2026 results announcement, and I realise this hiring is not on your desk.\n\nThe posting asks for someone to own core workflows and simplify them. That is close to my work at Fobos, a VR mental health platform: workflows for clinicians, onboarding and session management, and turning clinician feedback into high-fidelity UI, components and handoff. For Walksee / RoadScor I designed dashboards and a UI kit.\n\nCould you point me to the right person in product design, or pass my CV on? It is attached.\n\nBest regards,",
+      "fu1": "Dear Mr MacBain,\n\nOne more detail: the Provet Cloud posting mentions designing for real clinic constraints, such as 15–17 inch monitors. My master's degree in psychology had a specialisation in Human-Computer Interaction. Is there someone in product design I should write to instead?\n\nBest regards,",
+      "verified": true
+    }
+  ]
+}
