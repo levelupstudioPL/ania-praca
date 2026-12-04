@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-04",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PR11",
+      "email": "stefan@elvo.is",
+      "name": "Stefán Hirst Friðriksson",
+      "company": "Elvo lausnir ehf.",
+      "verified": true,
+      "segment": "projekt UX",
+      "source": "https://elvo.is/um-okkur",
+      "basis": "Elvo (Reykjavík) – AI-owy helpdesk (czat, odpowiedzi e-mail, agent głosowy po islandzku); 26.10.2026 wpis Stefána o aplikacji w App Store, szkicach odpowiedzi i pomiarze satysfakcji, 18.11.2026 wpis „Elko velur Elvo”; na stronie O nas brak osoby od designu. Adres dyrektora zarządzającego na stronie O nas.",
+      "subject": "Elvo's inbox and app – a question about design",
+      "body": "Dear Stefán,\n\nI read on your blog that Elko has chosen Elvo, and your October post about the App Store app, draft replies and satisfaction tracking. On the homepage, the view of all channels merging into one inbox, with drafts waiting for approval next to the customer context, shows the product well.\n\nI am a product and UX/UI designer based in Reykjavík. I designed the product dashboard and public website for Impersonato AI, and dashboards and onboarding paths for Walksee / RoadScor. Portfolio: behance.net/ahna_aine\n\nDo you work with outside designers on the product or the website? I would suggest a 15-minute call next week about the dashboard and the app, or a coffee in Reykjavík.\n\nBest regards,",
+      "fu1": "Dear Stefán,\n\nOne more question: Elvo starts with a 14-day free trial without a card – how do new teams find their way in those first days? I designed onboarding paths for Walksee / RoadScor. Would 15 minutes next week suit you?\n\nBest regards,",
+      "coverLetter": "Dear Stefán,\n\nI am writing to offer product and UX/UI design support for Elvo on a project basis. I am a product and UX/UI designer based in Reykjavík and Warsaw.\n\nElvo is an AI customer service desk in which people stay in control: a chat agent, a reply agent for email and an Icelandic voice agent. Your homepage shows how channels merge into one inbox, with drafts ready for approval next to the customer context, and your blog follows the product closely – the dashboard and live integrations in July, the App Store app, draft replies and satisfaction tracking in October, and Elko choosing Elvo in November.\n\nDashboards and onboarding for business users are the core of my recent work. For Impersonato AI I designed the product dashboard and the public website, building a visual language for an AI product. On contract for Walksee and RoadScor (January–September 2026) I developed platform architecture concepts, dashboards, onboarding journeys and user flows, and designed the RoadScor UI kit with the product and engineering teams. At Fobos, a VR platform for mental health, I design onboarding and session workflows for clinicians.\n\nI hold an MA in Social Psychology Applied to IT from SWPS University, specialising in Human-Computer Interaction. I work in Figma, on design systems and component libraries, and take designs through handoff and design QA.\n\nI could help with a defined piece of work: the onboarding during the free trial, a component library shared by the web app and the mobile app, or the public website. I work B2B through my Icelandic company, InnSaei ehf. My portfolio is at behance.net/ahna_aine.\n\nCould we meet for 15 minutes next week, online or in Reykjavík?\n\nBest regards,",
+      "letter": "attachments/letters/PR11/Anna_Temczuk_Cover_Letter.pdf"
+    },
+    {
+      "id": "PR12",
+      "email": "hulda@mideind.is",
+      "name": "Hulda Óladóttir",
+      "company": "Miðeind ehf.",
+      "verified": true,
+      "segment": "projekt UX",
+      "source": "https://mideind.is/is/teymid",
+      "basis": "Miðeind (Reykjavík) – technologie językowe i AI dla islandzkiego: Málstaður (40 000 użytkowników, 24.9.2026), zaktualizowana i bardziej dostępna Snara (28.10.2026), ranking modeli AI; strona zespołu bez projektanta. Adres product managerki zapisany jako „hulda (á) mideind.is” na stronie zespołu.",
+      "subject": "Málstaður, Snara and design – a question from Reykjavík",
+      "body": "Dear Hulda,\n\nI saw on your news page that Málstaður has reached 40,000 users and that Snara has been updated and made more accessible. Your team page lists management, product, sales and technical staff, so I wondered how you approach interface design across Málstaður, Snara and the AI model leaderboard.\n\nI am a product and UX/UI designer living in Reykjavík, with an MA in Social Psychology Applied to IT, specialising in Human-Computer Interaction. For Impersonato AI I designed the product dashboard and the public website. Portfolio: behance.net/ahna_aine\n\nDo you bring in designers for projects like these? Could we talk for 15 minutes next week, online or in Reykjavík?\n\nBest regards,",
+      "fu1": "Dear Hulda,\n\nA short follow-up: with Málstaður, Snara and the leaderboard, do your products share one set of interface components? Design systems and component libraries are part of my daily work. Would 15 minutes next week suit you?\n\nBest regards,",
+      "coverLetter": "Dear Hulda,\n\nI am writing to offer product and UX/UI design support to Miðeind on a project basis. I am a product and UX/UI designer based in Reykjavík and Warsaw.\n\nMiðeind builds language technology and AI for Icelandic. Málstaður, a platform for content and text processing in Icelandic, has just reached 40,000 users; Snara has been updated and made more accessible; and in September you published a new, improved leaderboard of AI models. Your team page lists management, product, sales and technical staff.\n\nMy recent work is in products like these, where a capable system needs a clear interface. For Impersonato AI I designed the product dashboard and the public website, building a visual language for an AI product. On contract for Walksee and RoadScor (January–September 2026) I developed platform architecture concepts, dashboards, onboarding journeys and user flows, and designed the RoadScor UI kit with the product and engineering teams. Since September 2025 I have worked at Fobos, a VR platform for mental health, on onboarding and session workflows for clinicians.\n\nI hold an MA in Social Psychology Applied to IT from SWPS University, with a specialisation in Human-Computer Interaction. I work in Figma, on design systems and component libraries, and take designs through handoff and design QA. I also have a background in graphic design and visual identities.\n\nI could help with a defined project: a shared component library for your products, the flow for new Málstaður users, or a page such as the leaderboard. I work B2B through my Icelandic company, InnSaei ehf. My portfolio is at behance.net/ahna_aine.\n\nCould we talk for 15 minutes next week, online or in Reykjavík?\n\nBest regards,",
+      "letter": "attachments/letters/PR12/Anna_Temczuk_Cover_Letter.pdf"
+    }
+  ]
+}

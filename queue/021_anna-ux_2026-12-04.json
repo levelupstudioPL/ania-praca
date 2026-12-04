@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-04",
+  "lang": "pl",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "UX12",
+      "email": "atrzewik@therapyguide.eu",
+      "name": "Aleksandra Trzewik",
+      "company": "TherapyGuide (TG Technologies Sp. z o.o.)",
+      "verified": true,
+      "segment": "UX zdalnie",
+      "source": "https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/api/files/2132310",
+      "basis": "TherapyGuide – aplikacja dla psychoterapeutów (CBT), która nagrywa i transkrybuje sesje do uporządkowanych notatek i buduje interaktywną mapę pacjenta z odnośnikami do fragmentów sesji; w wersji 2.13.0 przeprojektowany panel klienta (App Store). Adres prezes zarządu z oficjalnego dokumentu zapytania ofertowego w Bazie Konkurencyjności (projekt FEPW.01.01-IP.01-0172/25); brak otwartej rekrutacji – mail pyta o plany.",
+      "subject": "Mapa pacjenta w TherapyGuide – pytanie o projektowanie",
+      "body": "Dzień dobry,\n\nw opisie TherapyGuide w App Store zwróciła moją uwagę interaktywna mapa pacjenta, w której każdy element prowadzi do fragmentu sesji, z którego pochodzi. W notatce do wersji 2.13.0 przeczytałam też o przeprojektowanym panelu klienta.\n\nJestem projektantką produktu i UX/UI. Od września 2025 roku w Fobos, platformie VR dla zdrowia psychicznego, projektuję onboarding i workflowy dla klinicystów – od zarządzania sesjami po wybór scenariuszy. Skończyłam psychologię społeczną stosowaną w IT na Uniwersytecie SWPS.\n\nCzy planują Państwo rolę projektanta w zespole TherapyGuide, albo czy jest osoba, z którą powinnam o tym porozmawiać? Proponuję 15-minutową rozmowę w przyszłym tygodniu. CV przesyłam w załączniku.\n\nPozdrawiam,",
+      "fu1": "Dzień dobry,\n\nwracam z jedną myślą: TherapyGuide zamienia nagranie sesji w uporządkowane notatki dla terapeutów. W Fobos przekładam uwagi klinicystów na interfejs, komponenty i handoff dla programistów. Czy znalazłaby Pani 15 minut w przyszłym tygodniu?\n\nPozdrawiam,",
+      "coverLetter": "Dzień dobry,\n\npiszę z pytaniem, czy TherapyGuide planuje rolę projektanta produktu, i żeby się przedstawić na wypadek, gdyby tak było. Jestem projektantką produktu i UX/UI, mieszkam w Reykjavíku i w Warszawie i pracuję zdalnie.\n\nTherapyGuide nagrywa i transkrybuje sesje terapeutyczne, zamienia je w uporządkowane notatki i buduje interaktywną mapę pacjenta, w której każdy element prowadzi do fragmentu sesji, z którego pochodzi. W dokumentacji projektu przeczytałam, że aplikacja ma być podstawowym narzędziem codziennej pracy psychoterapeutów, a w notatce do wersji 2.13.0 – o przeprojektowanym panelu klienta.\n\nTo obszar, w którym dziś pracuję. Od września 2025 roku w Fobos, platformie VR dla zdrowia psychicznego, projektuję workflowy dla klinicystów: onboarding, zarządzanie sesjami i wybór scenariuszy VR. Przekładam uwagi klinicystów na interfejs w wysokiej wierności, komponenty i handoff, a także wspieram koordynację badań klinicznych i onboarding terapeutów.\n\nWcześniej, na kontrakcie dla Walksee i RoadScor (styczeń–wrzesień 2026), tworzyłam koncepcje architektury platformy, dashboardy, ścieżki onboardingu i user flow oraz UI kit RoadScor, we współpracy z produktem i inżynierią. Dla Impersonato AI zaprojektowałam dashboard produktu i stronę publiczną.\n\nUkończyłam psychologię społeczną stosowaną w IT na Uniwersytecie SWPS ze specjalizacją Human-Computer Interaction. Pracuję w Figmie, nad design systemami i bibliotekami komponentów, i prowadzę projekt aż do handoffu i design QA.\n\nMogę pracować na etacie albo w modelu B2B przez moją islandzką spółkę InnSaei ehf. Portfolio jest na behance.net/ahna_aine, CV przesyłam w załączniku.\n\nCzy znalazłaby Pani 15 minut na rozmowę w przyszłym tygodniu?\n\nPozdrawiam,",
+      "letter": "attachments/letters/UX12/Anna_Temczuk_List_motywacyjny.pdf"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-04",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "GM8",
+      "email": "ac@taurilabs.io",
+      "name": "Artem Chystikov",
+      "company": "Tauri Labs",
+      "verified": true,
+      "segment": "gaming PL",
+      "source": "https://www.gamespress.com/Sectron-a-Hex-Based-Sci-Fi-Strategy-Game-Launches-November-6-2026",
+      "basis": "Tauri Labs – jednoosobowe studio z Warszawy, Sectron: turowa strategia sci-fi na heksach (zajęte pola dają energię na jednostki, które można łączyć), sojusze, edytor map z seedami, globalne rankingi, 11 języków; adres założyciela (kontakt prasowy) z komunikatu prasowego studia. Daty premiery w źródłach się różnią (6 i 10.11.2026) – mail ich nie podaje.",
+      "subject": "Sectron – a question about onboarding and UI",
+      "body": "Dear Artem,\n\nI read the Sectron press release: a turn-based, hex-based sci-fi strategy game where claimed tiles generate energy to field and merge units, with alliances, a map editor with shareable seeds and global leaderboards – all from a one-person studio in Warsaw.\n\nI am a game UX/UI designer based in Reykjavík and Warsaw. On Copa City, a football management game, I designed onboarding, tutorials, the HUD and tooltips, and iterated on them after player research and playtests.\n\nDo you bring in outside help for UI and onboarding, or are you planning to? Could we talk for 15 minutes next week? My CV is attached.\n\nBest regards,",
+      "fu1": "Dear Artem,\n\nOne more question: Sectron is available in 11 languages – how are you handling tooltip and HUD text across them? I worked on tooltips and the HUD for Copa City. Would 15 minutes next week suit you, in Warsaw or online?\n\nBest regards,",
+      "coverLetter": "Dear Artem,\n\nI am writing to offer game UX/UI support for Sectron, as a contractor or on a project basis. I am a game UX/UI designer based in Reykjavík and Warsaw.\n\nYour press release describes Sectron as a turn-based, hex-based sci-fi strategy game in which claimed tiles generate energy to field and merge units. It adds alliances, a map editor with shareable seeds, global leaderboards and eleven languages.\n\nExplaining systems to players is the part of game work I know best. In 2024–2025 I was UX/UI Designer and UX Researcher on Copa City, a football management game. I designed player UI, wireframes, prototypes and navigation, and worked on onboarding, tutorials, the HUD, tooltips, match preparation and the city and stadium views. I iterated on the designs based on player research and playtests.\n\nEarlier I worked on Islands of Winds at Parity Games as game designer, QA and visual designer, on gameplay and puzzle systems and design documentation. At CCP Games I created key art, campaign banners and marketing materials for EVE Online, used on the web and in the game client.\n\nI have completed Game UI/UX courses with ELVTR and with Laba (Ariel Mallo), and I hold an MA in Social Psychology Applied to IT from SWPS University, specialising in Human-Computer Interaction. I work in Figma and know Unreal Engine workflows.\n\nI work B2B through my Icelandic company, InnSaei ehf. My portfolio is at behance.net/ahna_aine and my CV is attached.\n\nCould we talk for 15 minutes next week, in Warsaw or online?\n\nBest regards,",
+      "letter": "attachments/letters/GM8/Anna_Temczuk_Cover_Letter.pdf"
+    }
+  ]
+}

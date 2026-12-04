@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-04",
+  "lang": "pl",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PSY7",
+      "email": "a.widomska@psychoterapia.pila.pl",
+      "name": "Agnieszka Widomska",
+      "company": "Gabinet Psychoterapeutyczny „Idąc”",
+      "verified": true,
+      "segment": "gabinety",
+      "source": "https://psychoterapia.pila.pl/zespol/agnieszka-widomska/",
+      "basis": "Gabinet „Idąc” (Piła i Chodzież) – zespół czworga specjalistów, terapia dorosłych, dzieci i młodzieży, par i rodzin oraz superwizja; osobne profile terapeutów, linia rejestracji, blog (m.in. „Jak wygląda pierwsze spotkanie z psychoterapeutą”) i sekcja szkoleń dla specjalistów. Adres psychoterapeutki na jej profilu i stronie kontaktu; to, że jest właścicielką, wynika tylko z nazwy wizytówki w Mapach Google.",
+      "subject": "Blog gabinetu Idąc i pytanie o stronę",
+      "body": "Dzień dobry,\n\nna stronie gabinetu Idąc przeczytałam artykuł „Jak wygląda pierwsze spotkanie z psychoterapeutą”. Razem z osobnymi profilami specjalistów i numerem do rejestracji to dobre wprowadzenie dla kogoś, kto pierwszy raz szuka pomocy w Pile albo w Chodzieży.\n\nJestem projektantką UX/UI i absolwentką psychologii społecznej stosowanej w IT na Uniwersytecie SWPS. W Fobos, platformie VR dla zdrowia psychicznego, projektuję onboarding i workflowy dla terapeutów, a jako freelancerka projektuję też koncepcje stron i identyfikacje wizualne. Portfolio: behance.net/ahna_aine\n\nKto dziś zajmuje się stroną i komunikacją gabinetu – Pani, czy ktoś z zewnątrz?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry,\n\nzauważyłam też na stronie sekcję „Szkolenia dla specjalistów” – to osobna grupa odbiorców, z innymi pytaniami niż pacjenci. Czy myślała Pani o osobnej ścieżce na stronie dla nich?\n\nPozdrawiam,"
+    }
+  ]
+}
