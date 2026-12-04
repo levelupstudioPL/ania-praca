@@ -12,8 +12,8 @@
         "PR",
         "PSY"
       ],
-      "dailyNew": 10,
-      "dailyTotal": 20,
+      "dailyNew": 20,
+      "dailyTotal": 30,
       "smtpHost": "smtp.gmail.com",
       "smtpPort": 465,
       "imapHost": "imap.gmail.com",
@@ -27,7 +27,7 @@
         "UX": "attachments/Anna_Temczuk_CV_Product_XR.pdf",
         "GM": "attachments/Anna_Temczuk_CV_Games.pdf"
       },
-      "note": "Prywatny Gmail: wymaga hasła aplikacji (weryfikacja dwuetapowa). Limit celowo niski – 8 nowych maili dziennie. Linijka o wypisaniu tylko w ścieżce PSY (oferta usług).",
+      "note": "Prywatny Gmail: wymaga hasła aplikacji (weryfikacja dwuetapowa). Limit: 20 nowych maili dziennie (decyzja Michała, 04.12.2026), łącznie z follow-upami do 30. Linijka o wypisaniu tylko w ścieżce PSY (oferta usług).",
       "coverLetter": {
         "prefixes": [
           "UX",

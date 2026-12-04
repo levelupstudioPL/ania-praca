@@ -20,7 +20,7 @@ Instancja automatu mailer-cold dla Anny Temczuk: maile w sprawie pracy (Senior U
 Zasady wysyłki:
 
 - Dni robocze (bez polskich świąt), okno 9:00–16:00 czasu warszawskiego, zmieniane w panelu.
-- Limit na konto: 8 nowych maili dziennie i 20 łącznie z follow-upami (zmieniane w panelu albo w `config/accounts.json`).
+- Limit na konto: 20 nowych maili dziennie i 30 łącznie z follow-upami (zmieniane w panelu albo w `config/accounts.json`).
 - Dzienna pula jest rozkładana równo na cały dzień, a konta są przeplatane.
 - Lista z dnia X wychodzi tego samego dnia, w oknie wysyłki (fala wygenerowana rano idzie od 9:00). Pole `sendFrom` w fali pozwala ustawić późniejszą datę.
 - Jeden follow-up po 5 dniach roboczych od pierwszego maila, jako „Re:" w tym samym wątku, z cytatem.

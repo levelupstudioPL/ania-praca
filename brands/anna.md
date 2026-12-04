@@ -60,9 +60,9 @@ Maile są pisane w pierwszej osobie, jako Anna. To nie jest sprzedaż – to kon
 
 ## Ścieżki
 
-Każda ścieżka to osobna fala, plik `queue/<NNN>_anna-<ścieżka małymi literami>_<data>.json` z polem `"account": "anna"`. Łącznie do 8 nowych maili dziennie (limit konta).
+Każda ścieżka to osobna fala, plik `queue/<NNN>_anna-<ścieżka małymi literami>_<data>.json` z polem `"account": "anna"`. Łącznie do 20 nowych maili dziennie (limit konta, decyzja Michała z 04.12.2026).
 
-Liczba leadów na jedno uruchomienie generatora: `UX` 3, `GM` 2, `PR` 2, `PSY` 1.
+Liczba leadów na jedno uruchomienie generatora: `UX` 7, `GM` 5, `PR` 5, `PSY` 3 (razem 20).
 
 ### `UX` – Senior UX Designer (etat / B2B na stałe)
 

@@ -313,6 +313,14 @@ async function load() {
   }
 }
 $("refresh").addEventListener("click", load);
+// Automatyczne odświeżanie: co minutę, gdy karta jest widoczna, i od razu po powrocie do karty.
+// Bez tego panel otwarty przed wysyłką pokazywał stary stan, dopóki nie kliknięto „Odśwież”.
+function autoLoad() {
+  if (document.hidden || $("app").hidden || document.querySelector("dialog[open]")) return;
+  load();
+}
+setInterval(autoLoad, 60000);
+document.addEventListener("visibilitychange", autoLoad);
 $("toggle").addEventListener("click", () => act({ type: data.settings.enabled ? "disable" : "enable" }));
 $("runNow").addEventListener("click", () => act({ type: "run", force: true }, "Wysyłka uruchomiona w tle – odśwież za kilka minut."));
 $("inboxNow").addEventListener("click", () => act({ type: "inbox" }, "Sprawdzanie skrzynek uruchomione w tle."));
