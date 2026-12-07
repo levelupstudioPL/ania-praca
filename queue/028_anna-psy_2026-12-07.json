@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-07",
+  "lang": "pl",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PSY8",
+      "email": "piotr.mirek@dcp.wroclaw.pl",
+      "name": "Piotr Mirek",
+      "company": "Dolnośląskie Centrum Psychoterapii",
+      "verified": true,
+      "segment": "ośrodki",
+      "source": "https://dcp.wroclaw.pl/press-room",
+      "basis": "Dolnośląskie Centrum Psychoterapii (Wrocław, od 2003 r.) – Centrum Medyczne i Centrum Szkoleniowe, ponad 150 specjalistów i trenerów, zapis przez Portal pacjenta DCP; press room z księgą znaku, logotypami w kilku formatach i zdjęciami do pobrania. Adres członka zarządu wskazanego jako osoba odpowiedzialna za kontakt z mediami, ze strony press room; w stopce strony „Designed by John Weston Group”.",
+      "subject": "Press room DCP i pytanie o komunikację Centrum",
+      "body": "Dzień dobry,\n\ntrafiłam na press room Dolnośląskiego Centrum Psychoterapii i rzadko widuję tak kompletny w placówce zdrowia psychicznego: księga znaku, logotypy w kilku formatach, zdjęcia Centrum Medycznego i Centrum Szkoleniowego do pobrania. Widać, że marka DCP jest prowadzona świadomie.\n\nJestem projektantką UX/UI i absolwentką psychologii społecznej stosowanej w IT na Uniwersytecie SWPS. W Fobos, platformie VR dla zdrowia psychicznego, projektuję onboarding i workflowy dla terapeutów, a jako freelancerka tworzę koncepcje stron i identyfikacje wizualne. Portfolio: behance.net/ahna_aine\n\nCzy stroną i komunikacją DCP zajmuje się dziś zespół wewnętrzny, czy agencja zewnętrzna?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry,\n\nzwróciłam też uwagę na hasło „Medycyna i edukacja w jednym miejscu” – pacjenci i uczestnicy szkoleń to dwie grupy z innymi pytaniami. Czy w przyszłym roku planują Państwo zmiany na stronie dla którejś z nich?\n\nPozdrawiam,"
+    },
+    {
+      "id": "PSY9",
+      "email": "nkubik@psycho-dynamika.pl",
+      "name": "Natalia Kubik",
+      "company": "Pomorskie Centrum Psychoterapii",
+      "verified": true,
+      "segment": "gabinety",
+      "source": "https://psycho-dynamika.pl/psycholodzy/natalia-kubik/",
+      "basis": "Pomorskie Centrum Psychoterapii (Gdynia, ul. Świętojańska) – dwuosobowy zespół w nurcie psychodynamicznym: psychoterapia dorosłych, dzieci i młodzieży, terapia grupowa, superwizje grupowe metodą Grup Balinta; strona otwiera się cytatem o wyrażaniu niewypowiadalnego, zapis preferowany telefonicznie. Adres psychoterapeutki z jej profilu na stronie; to, że jest osobą decyzyjną, jest przypuszczeniem (jej telefon jest numerem Centrum w stopce) – mail o to pyta.",
+      "subject": "Strona Pomorskiego Centrum Psychoterapii – krótkie pytanie",
+      "body": "Dzień dobry,\n\nstrona Pomorskiego Centrum Psychoterapii otwiera się cytatem o tym, by „wyrazić niewypowiadalne”, i od pierwszego ekranu ustawia ton zgodny z nurtem, w którym Państwo pracują. Dalej są obszary pomocy, najczęściej zadawane pytania i prośba, by dzwonić pięć minut przed pełną godziną – drobiazg, który wiele mówi o rytmie pracy gabinetu.\n\nJestem projektantką UX/UI po psychologii społecznej stosowanej w IT (Uniwersytet SWPS). W Fobos, platformie VR dla zdrowia psychicznego, pracuję z terapeutami nad onboardingiem i workflowami, a jako freelancerka projektuję koncepcje stron i identyfikacje wizualne. Portfolio: behance.net/ahna_aine\n\nCzy stroną i komunikacją Centrum zajmuje się Pani osobiście?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry,\n\nzauważyłam też ofertę superwizji grupowych metodą Grup Balinta – to propozycja dla profesjonalistów, a nie dla pacjentów. Czy to Pani decyduje, jak te dwie grupy są prowadzone na stronie?\n\nPozdrawiam,"
+    },
+    {
+      "id": "PSY10",
+      "email": "beata.blazejewiczpsychoterapia@gmail.com",
+      "name": "Beata Błażejewicz",
+      "company": "Pracownia Psychoterapii Gestalt Na Fali Zmian",
+      "verified": true,
+      "segment": "gabinety",
+      "source": "https://beatablazejewicz.pl/kontakt/",
+      "basis": "Pracownia Psychoterapii Gestalt Na Fali Zmian (Gdańsk) – praktyka Beaty Błażejewicz, psychoterapeutki Gestalt i psychoonkolożki: terapia indywidualna dorosłych stacjonarnie i online; na stronie sekcja „Co się dzieje po zgłoszeniu?” i zdanie „Nie musisz się do niczego zobowiązywać.”. Adres w domenie gmail, podany w danych kontaktowych gabinetu na jego stronie (wyjątek dla praktyk jednoosobowych); jednoosobowość wynika z tego, że strona przedstawia wyłącznie ją.",
+      "subject": "„Co się dzieje po zgłoszeniu?” – pytanie o stronę pracowni",
+      "body": "Dzień dobry,\n\nna stronie pracowni Na Fali Zmian zatrzymała mnie sekcja „Co się dzieje po zgłoszeniu?” i zdanie „Nie musisz się do niczego zobowiązywać.”. Razem z informacją o odpowiedzi w ciągu 24 godzin w dni robocze zdejmują niepewność, która zwykle towarzyszy pierwszej wiadomości do terapeuty.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej stosowanej w IT (Uniwersytet SWPS). W Fobos, platformie VR dla zdrowia psychicznego, projektuję onboarding dla terapeutów, a jako freelancerka tworzę koncepcje stron, identyfikacje wizualne i ilustracje. Portfolio: behance.net/ahna_aine\n\nCzy stroną i komunikacją pracowni zajmuje się Pani sama?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry,\n\nwracam z jednym spostrzeżeniem: w pytaniach na stronie jest „Czy muszę wiedzieć, z czym dokładnie przychodzę?” – to język osoby, która się waha. Czy chciałaby Pani porozmawiać o tym, jak prowadzić taką osobę od tego pytania do formularza?\n\nPozdrawiam,"
+    }
+  ]
+}
