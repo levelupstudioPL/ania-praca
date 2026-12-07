@@ -56,6 +56,7 @@ Maile są pisane w pierwszej osobie, jako Anna. To nie jest sprzedaż – to kon
 - Podstawa: imienny adres konkretnej osoby, opublikowany publicznie na stronie firmy lub w oficjalnym źródle i widoczny w treści strony. Nie zgadujemy adresów ze wzorca domeny. Bez adresów prywatnych (poza wyjątkiem w `PSY`).
 - Dozwolony jest adres zapisany jako „imię(at)domena" – w kolejce w zwykłej postaci.
 - Dozwolony jest adres kodowany przez Cloudflare, jeśli narzędzie zwraca go w postaci odczytanej. Nie dekodujemy go skryptami.
+- Adres musi być widoczny jako tekst na stronie. Adres imienny, który jest tylko celem linku (mailto) pod adresem ogólnym, nie liczy się (doprecyzowanie z 07.12.2026, przypadek PsychoMedic).
 - Tylko w `GM`: dozwolony adres ogólny studia (contact@, info@), jeśli strona imiennie wskazuje osobę decyzyjną (founder, CEO, director), a adres jest oficjalnym kanałem kontaktu. Mail kierujemy do tej osoby, a w `basis` zaznaczamy, że adres jest ogólny.
 
 ## Ścieżki
