@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-08",
+  "lang": "pl",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PSY11",
+      "email": "kontakt@katarzynadobryniewska.pl",
+      "name": "Katarzyna Dobryniewska",
+      "company": "Pracownia Psychologiczna „Dobre Życie”",
+      "verified": false,
+      "segment": "gabinety",
+      "source": "https://katarzynadobryniewska.pl/zespol/",
+      "basis": "DO AKCEPTACJI W PANELU (08.12.2026): adres jest sprawdzony i służbowy, w domenie imiennej właścicielki, ale ma prefiks ogólny kontakt@ – do decyzji, czy mieści się w zasadach adresów. Pracownia Psychologiczna „Dobre Życie” – zespół gabinetów, który wyrósł z praktyki Katarzyny Dobryniewskiej (psycholog, psychoterapeutka, analiza egzystencjalna); strona spina motyw „dobrze żyć”: projekty „Projekt dla kobiet – by dobrze żyć” i „Projekt – dobrze żyć w wolności”, blog, sklep, newsletter z prezentem „7 wskazówek jak dobrze żyć”. Pozostałe terapeutki mają na stronie własne adresy.",
+      "subject": "„Dobrze żyć” – pytanie o stronę pracowni",
+      "body": "Dzień dobry,\n\nna stronie Pracowni „Dobre Życie” zwróciłam uwagę, jak konsekwentnie jedna myśl spina całość: nazwa pracowni, „Projekt dla kobiet – by dobrze żyć”, „Projekt – dobrze żyć w wolności”, kategorie bloga i prezent do newslettera „7 wskazówek jak dobrze żyć”. To gotowa oś marki.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej stosowanej w IT (Uniwersytet SWPS). W Fobos, platformie VR dla zdrowia psychicznego, pracuję z terapeutami i projektuję dla nich onboarding, a jako freelancerka tworzę koncepcje stron, identyfikacje wizualne i ilustracje. Portfolio: behance.net/ahna_aine\n\nCzy stroną, sklepem i newsletterem pracowni zajmuje się Pani sama?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry,\n\nwracam z jedną myślą: na stronie są obok siebie terapia indywidualna, grupy, dwa projekty i sklep. Czy chciałaby Pani porozmawiać o tym, jak pokazać je wizualnie jako jedną markę „Dobre Życie”?\n\nPozdrawiam,"
+    },
+    {
+      "id": "PSY12",
+      "email": "kontakt@filipowiczanna.pl",
+      "name": "Anna Filipowicz",
+      "company": "Anna Filipowicz – Gabinet Psychoterapii",
+      "verified": false,
+      "segment": "gabinety",
+      "source": "https://filipowiczanna.pl/sesja-psychoterapii-indywidualnej/",
+      "basis": "DO AKCEPTACJI W PANELU (08.12.2026): adres jest sprawdzony i służbowy, w domenie imiennej terapeutki, ale ma prefiks ogólny kontakt@, a jednoosobowość praktyki jest wnioskiem z pierwszej osoby na stronie; brak miasta i aktualnej rzeczy – najsłabszy lead fali. Anna Filipowicz – gabinet psychoterapii (podejście psychodynamiczne i Gestalt, sesje 50 minut, także online); magister psychologii na Uniwersytecie SWPS; strona z podstronami Usługi, Opinie, FAQ, Galeria, Blog (m.in. wpis „Jak radzić sobie z lękiem w codziennym życiu? Praktyczne wskazówki”).",
+      "subject": "Absolwentka SWPS do absolwentki SWPS – pytanie o stronę gabinetu",
+      "body": "Dzień dobry,\n\npiszę, bo łączy nas uczelnia: Pani kończyła psychologię kliniczną i zdrowia na Uniwersytecie SWPS, ja – psychologię społeczną stosowaną w IT. Na stronie Pani gabinetu zatrzymało mnie zdanie „Dbam o to, by każdy mógł odnaleźć równowagę i poczucie bezpieczeństwa” oraz to, że obok oferty są FAQ, opinie i blog z praktycznymi wskazówkami o lęku.\n\nPo studiach zajęłam się projektowaniem. W Fobos, platformie VR dla zdrowia psychicznego, projektuję workflowy i onboarding dla terapeutów, a jako freelancerka tworzę koncepcje stron i identyfikacje wizualne. Portfolio: behance.net/ahna_aine\n\nCzy stroną i blogiem gabinetu zajmuje się Pani sama?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry,\n\njeszcze jedno pytanie: na blogu jest wpis „Trauma – czym jest i jak rozpocząć proces uzdrawiania?”. Czy planuje Pani kolejne teksty i chciałaby Pani porozmawiać o tym, jak prowadzić czytelnika od artykułu do umówienia sesji?\n\nPozdrawiam,"
+    }
+  ]
+}
