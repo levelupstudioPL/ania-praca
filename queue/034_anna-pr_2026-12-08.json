@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-08",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PR22",
+      "email": "peter@khora.com",
+      "name": "Peter Fisher",
+      "company": "Khora",
+      "verified": true,
+      "segment": "projekt UX",
+      "source": "https://khora.com/about/",
+      "basis": "Khora (Kopenhaga) – „a leading Scandinavian production studio” (VR, AR, AI); Comfort XR: gra VR odwracająca uwagę dzieci podczas zabiegów z igłą, cztery doświadczenia dla różnych grup wieku i pozycji (Freddy the Frog, Cloudbusters, Seagull Splash, Space Game), początek w 2017 r. jako projekt badawczy w Rigshospitalet; projekty badawcze w zdrowiu psychicznym (Khora Exposure, SO REAL). Adres CEO i współzałożyciela ze strony „About” (na stronie zapisany „Peter@khora.com”). Firma z niszy Fobos (VR w zdrowiu psychicznym) – pisanie do takich firm zatwierdzone 08.12.2026.",
+      "subject": "Comfort XR and the clinician's side of a VR session",
+      "body": "Dear Peter,\n\nComfort XR is specified with unusual care: four experiences, each with a minimum age, a position – seated or lying – and either one controller or none. Cloudbusters, for a child lying down with no controller, says a lot about how closely the design follows the procedure room.\n\nI am a product and UX/UI designer working with immersive technologies. At Fobos, a VR platform for mental health, I design what the clinician sees: workflows, session management, the selection of VR scenarios and onboarding. Portfolio: behance.net/ahna_aine\n\nDoes Khora bring in outside UX designers for products such as Comfort XR or for research projects like SO REAL? I would suggest a 15-minute call next week.\n\nBest regards,",
+      "fu1": "Dear Peter,\n\nOne addition: your research page lists Khora Exposure and the ongoing SO REAL study on social anxiety. I hold an MA in social psychology and support the coordination of clinical research at Fobos. Would a 15-minute call next week suit you?\n\nBest regards,",
+      "coverLetter": "Dear Peter,\n\nI am writing to offer UX and interface design for Khora on a project basis. I am a product and UX/UI designer based in Reykjavík and Warsaw, and my work combines behavioural research, interface design and immersive technologies.\n\nKhora describes itself as a leading Scandinavian production studio exploring how VR, AR and AI can create value for businesses, institutions and people, with healthcare among its fields. Comfort XR is the example I read most closely: a VR game that distracts children during needle procedures, which began in 2017 as a research project at Rigshospitalet and now offers four experiences – Freddy the Frog, Cloudbusters, Seagull Splash and Space Game – each defined by age, position and controller. Your research page also lists mental health projects, among them Khora Exposure and the ongoing SO REAL study on social anxiety.\n\nThe clinician's side of such products is what I design. Since September 2025 I have been at Fobos, a VR platform for mental health, where I work on clinician workflows, onboarding, session management and the selection of VR scenarios. I translate clinicians' feedback into high-fidelity UI, components and developer handoff, and I support the coordination of clinical research and the onboarding of therapists.\n\nOn contract for Walksee and RoadScor (January–September 2026) I developed platform architecture concepts, dashboards, onboarding journeys and user flows, and built wireframes, high-fidelity prototypes and a UI kit with product and engineering. For Impersonato AI I designed the dashboard, the public website and the visual language of an AI product.\n\nI hold an MA in Social Psychology Applied to IT from SWPS University, specialising in Human-Computer Interaction.\n\nA project could be clearly bounded: the staff-facing flow of one product, onboarding for a new hospital, or a component library. I work B2B through my Icelandic company, InnSaei ehf. My portfolio is at behance.net/ahna_aine.\n\nCould we have a 15-minute call next week?\n\nBest regards,",
+      "letter": "attachments/letters/PR22/Anna_Temczuk_Cover_Letter.pdf"
+    }
+  ]
+}

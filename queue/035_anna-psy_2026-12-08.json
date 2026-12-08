@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-08",
+  "lang": "pl",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PSY13",
+      "email": "marketing@centrumalma.pl",
+      "name": "Tomasz Kuriata",
+      "company": "Centrum Terapii Alma",
+      "verified": true,
+      "segment": "ośrodki",
+      "source": "https://centrumalma.pl/dla-mediow/",
+      "basis": "Centrum Terapii Alma – diagnoza i terapia ADHD, autyzmu i zaburzeń emocjonalnych, zapisy online i telefoniczne; w menu „Nasze Kliniki” 15 miast (m.in. Warszawa w trzech lokalizacjach, Kraków, Wrocław, Poznań, Sopot); podstrona „Kontakt dla mediów”. ADRES FUNKCYJNY: marketing@ podany na tej podstronie jako kontakt, z imiennie wskazanym rzecznikiem prasowym Tomaszem Kuriatą – adresy funkcyjne przypisane do osoby dopuszczone w PSY decyzją z 08.12.2026. Duża sieć, mniejsza szansa na odpowiedź.",
+      "subject": "15 miast, jedna marka – pytanie o stronę i materiały Almy",
+      "body": "Dzień dobry,\n\npiszę do Pana Tomasza Kuriaty. W menu „Nasze Kliniki” naliczyłam piętnaście miast, od Bełchatowa po Wyszków, z trzema lokalizacjami w samej Warszawie. Przy takiej skali każda nowa placówka to kolejna podstrona, kolejne materiały i ta sama obietnica: diagnoza i terapia ADHD, autyzmu i zaburzeń emocjonalnych z zapisem online.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej stosowanej w IT (Uniwersytet SWPS). W Fobos, platformie VR dla zdrowia psychicznego, projektuję workflowy i onboarding dla terapeutów; projektuję też strony, systemy wizualne i identyfikacje. Portfolio: behance.net/ahna_aine\n\nCzy stronę i materiały wizualne Almy przygotowuje zespół wewnętrzny, czy agencja zewnętrzna?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry,\n\njeszcze jedno pytanie: podstrona „Kontakt dla mediów” zaprasza dziennikarzy do umawiania wywiadów. Czy planują Państwo rozbudować ją o materiały do pobrania – logotypy, zdjęcia, opis sieci? Chętnie pokażę, jak mogłoby to wyglądać.\n\nPozdrawiam,"
+    }
+  ]
+}

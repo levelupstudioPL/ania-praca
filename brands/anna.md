@@ -58,6 +58,10 @@ Maile są pisane w pierwszej osobie, jako Anna. To nie jest sprzedaż – to kon
 - Dozwolony jest adres kodowany przez Cloudflare, jeśli narzędzie zwraca go w postaci odczytanej. Nie dekodujemy go skryptami.
 - Adres musi być widoczny jako tekst na stronie. Adres imienny, który jest tylko celem linku (mailto) pod adresem ogólnym, nie liczy się (doprecyzowanie z 07.12.2026, przypadek PsychoMedic).
 - Tylko w `GM`: dozwolony adres ogólny studia (contact@, info@), jeśli strona imiennie wskazuje osobę decyzyjną (founder, CEO, director), a adres jest oficjalnym kanałem kontaktu. Mail kierujemy do tej osoby, a w `basis` zaznaczamy, że adres jest ogólny.
+- Firmy z niszy Fobos (VR w zdrowiu psychicznym, np. Khora) nie są wykluczone – wolno do nich pisać (decyzja z 08.12.2026).
+- W `PSY` dozwolony jest adres funkcyjny (np. marketing@), jeśli strona przypisuje go imiennie do osoby od marketingu lub mediów; w `basis` zaznaczamy „ADRES FUNKCYJNY” (decyzja z 08.12.2026).
+- Tryb zdalny niepotwierdzony na stronie nie wyklucza firmy z segmentu „UX zdalnie” – mail pyta o pracę zdalną, a `basis` to odnotowuje (decyzja z 08.12.2026).
+- Imienny adres z oficjalnego komunikatu firmy jest dozwolony także wtedy, gdy komunikat ma ponad rok; `basis` podaje jego datę (decyzja z 08.12.2026).
 
 ## Ścieżki
 
