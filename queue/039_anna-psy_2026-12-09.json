@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-09",
+  "lang": "pl",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PSY14",
+      "email": "kontakt@psychologdlamnie.pl",
+      "name": "Izabela Boral-Wardyn",
+      "company": "Psycholog dla mnie – Izabela Boral-Wardyn",
+      "verified": true,
+      "segment": "gabinety",
+      "source": "https://psychologdlamnie.pl/kontakt",
+      "basis": "Psycholog dla mnie – jednoosobowa praktyka Izabeli Boral-Wardyn w Gliwicach i online (adres kontakt@ na domenie gabinetu, jedyny na stronie): konsultacja psychologiczna, psychoterapia indywidualna, wsparcie psychologiczne, diagnoza ADHD oraz „Szkolenia i webinary dla firm”; strona kontaktu zaprasza: „Wybierz najlepszą dla siebie formę rezerwacji terminu” (telefon, e-mail, kalendarz online). Ostatni wpis na blogu z 5.01.2026. Marketing prowadzi najpewniej sama – mail pyta o to wprost.",
+      "subject": "Dwie grupy odbiorców na jednej stronie – pytanie",
+      "body": "Dzień dobry Pani Izabelo,\n\nna stronie kontaktu zatrzymało mnie zdanie „Wybierz najlepszą dla siebie formę rezerwacji terminu” – telefon, e-mail albo kalendarz online. Każdy może zacząć tak, jak mu w danej chwili najłatwiej. Zauważyłam też, że obok konsultacji, psychoterapii i diagnozy ADHD ma Pani w menu „Szkolenia i webinary dla firm”, czyli ofertę dla zupełnie innego odbiorcy niż pacjent.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej stosowanej w IT (Uniwersytet SWPS). W Fobos, platformie VR dla zdrowia psychicznego, pracuję z terapeutami; projektuję też strony i identyfikacje wizualne. Portfolio: behance.net/ahna_aine\n\nCzy stroną i komunikacją gabinetu zajmuje się Pani sama?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry Pani Izabelo,\n\nwracam z jednym pytaniem. Wpis ze stycznia o trzech błędach przy wyborze psychoterapeuty jest pisany dla osoby, która dopiero szuka pomocy. Czy planuje Pani podobny materiał dla firm zainteresowanych szkoleniami i webinarami?\n\nPozdrawiam,"
+    },
+    {
+      "id": "PSY15",
+      "email": "kontakt@psychologdzieciecy.com",
+      "name": "Joanna Stankiewicz",
+      "company": "Psycholog dziecięcy Joanna Stankiewicz",
+      "verified": true,
+      "segment": "gabinety",
+      "source": "https://psychologdzieciecy.com/",
+      "basis": "psychologdzieciecy.com – prywatna, jednoosobowa praktyka Joanny Stankiewicz w Aleksandrowie Łódzkim (także Łódź i Zgierz; adres kontakt@ na domenie gabinetu, jedyny na stronie): psychoterapia dzieci, dorosłych, par i rodzin, terapia poznawczo-behawioralna i terapia schematów, a także dogoterapia i program uważności dla dzieci „Uważność i spokój żabki”; podstrona „We speak English”; autorka pisze o rozpoczętym doktoracie o rodzinach patchworkowych (Akademia WSB). Marketing prowadzi najpewniej sama – mail pyta o to wprost.",
+      "subject": "„Uważność i spokój żabki” i reszta oferty – pytanie o stronę",
+      "body": "Dzień dobry Pani Joanno,\n\nw menu „Terapie” na Pani stronie stoją obok siebie terapia poznawczo-behawioralna, terapia schematów, dogoterapia i program „Uważność i spokój żabki”. Do tego osobna podstrona „We speak English” i informacja o doktoracie poświęconym rodzinom patchworkowym, pod nagłówkiem „Praktyka terapeutyczna spotyka naukę”. To dużo dobrych treści do pokazania rodzicowi, który trafia na stronę pierwszy raz.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej stosowanej w IT (Uniwersytet SWPS): projektuję strony, systemy wizualne i identyfikacje, a w Fobos, platformie VR dla zdrowia psychicznego, pracuję z terapeutami. Portfolio: behance.net/ahna_aine\n\nCzy stronę i komunikację gabinetu prowadzi Pani samodzielnie?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry Pani Joanno,\n\njeszcze jedna myśl: na stronie głównej pisze Pani o pracy w Aleksandrowie Łódzkim, Łodzi i Zgierzu. Czy rodzice z tych trzech miejscowości trafiają do Pani głównie przez stronę, czy z polecenia? Chętnie pokażę przykłady stron, które projektowałam.\n\nPozdrawiam,"
+    },
+    {
+      "id": "PSY16",
+      "email": "paulina.szabelska@op.pl",
+      "name": "Paulina Szabelska",
+      "company": "Gabinet Psychoterapii Paulina Szabelska",
+      "verified": true,
+      "segment": "gabinety",
+      "source": "https://www.psychoterapia-online-lublin.com/",
+      "basis": "Gabinet Psychoterapii Paulina Szabelska (Lublin i online) – JEDNOOSOBOWA PRAKTYKA, ADRES NA SKRZYNCE OP.PL podany na stronie gabinetu jako jedyny kontakt mailowy do umawiania wizyt (wyjątek PSY dla jednoosobowych praktyk). Strona ma czytelny cennik czterech usług (konsultacja i sesja indywidualna, konsultacja i sesja pary), opis podejścia („Pracuję integracyjnie, w oparciu o nurt psychodynamiczny i podejście strategiczne”) oraz sekcje „Zakres pomocy” i „Galeria”; wizyty umawiane telefonicznie lub mailowo. Brak datowanej nowości z 2026 r. – słabszy lead, bez haka czasowego.",
+      "subject": "Cennik w czterech wierszach – pytanie o stronę gabinetu",
+      "body": "Dzień dobry Pani Paulino,\n\nPani strona odpowiada na pytania, które pacjent zadaje sobie przed pierwszym telefonem: cztery usługi z ceną i czasem trwania, informacja, że psychoterapię indywidualną poprzedza konsultacja, i jedno zdanie o sposobie pracy – „integracyjnie, w oparciu o nurt psychodynamiczny i podejście strategiczne”. Nazwa domeny mówi z kolei wprost o terapii online i Lublinie.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej stosowanej w IT (Uniwersytet SWPS). Projektuję strony i identyfikacje wizualne, a w Fobos, platformie VR dla zdrowia psychicznego, na co dzień pracuję z terapeutami. Portfolio: behance.net/ahna_aine\n\nCzy stroną gabinetu i jego obecnością w sieci zajmuje się Pani sama?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry Pani Paulino,\n\ndopowiem jedno: w „Zakresie pomocy” pisze Pani o pracy z osobami z „trudną przeszłością” i o terapii par. Czy pacjenci z tych dwóch grup trafiają do Pani tą samą drogą? Chętnie pokażę, jak układam takie treści na stronach.\n\nPozdrawiam,"
+    }
+  ]
+}
