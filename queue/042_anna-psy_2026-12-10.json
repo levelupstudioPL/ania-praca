@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-10",
+ "lang": "pl",
+ "account": "anna",
+ "leads": [
+  {
+   "id": "PSY17",
+   "email": "kontakt@znajdzsie.pl",
+   "name": "Monika Kołodziejczyk",
+   "company": "Gabinet Psychoterapii Znajdź się – Monika Kołodziejczyk",
+   "verified": true,
+   "segment": "gabinety",
+   "source": "https://znajdzsie.pl/",
+   "basis": "Gabinet Psychoterapii „Znajdź się” – jednoosobowa praktyka Moniki Kołodziejczyk (psycholog, psychoterapeuta; strona pisana w pierwszej osobie, bez innych osób w zespole); adres kontakt@ na domenie gabinetu, jedyny na stronie. Oferta: psychoterapia indywidualna, dla par, pomoc psychologiczna, wspieranie rozwoju osobistego; sekcje O mnie, Oferta, Gabinet, Blog, Opinie; przycisk „UMÓW SIĘ NA KONSULTACJĘ” i rezerwacja przez ZnanyLekarz. Marketing prowadzi najpewniej sama – mail pyta o to wprost.",
+   "subject": "„Znajdź się” – pytanie o stronę gabinetu",
+   "body": "Dzień dobry Pani Moniko,\n\nnazwa „Znajdź się” od razu mówi, po co ktoś przychodzi do gabinetu, a strona prowadzi dalej prosto: O mnie, Oferta, Gabinet, Blog, Opinie i przycisk „Umów się na konsultację”. Obok psychoterapii indywidualnej jest też terapia par i wspieranie rozwoju osobistego, czyli kilku różnych odbiorców.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej stosowanej w IT (Uniwersytet SWPS). W Fobos, platformie VR dla zdrowia psychicznego, pracuję z terapeutami; projektuję też strony i identyfikacje wizualne. Portfolio: behance.net/ahna_aine\n\nCzy stroną i komunikacją gabinetu zajmuje się Pani sama?\n\nPozdrawiam,",
+   "fu1": "Dzień dobry Pani Moniko,\n\nwracam z jednym pytaniem. Na stronie są dwie drogi zapisu – przycisk konsultacji i profil w ZnanyLekarz. Czy wie Pani, którą z nich częściej wybierają nowi pacjenci?\n\nPozdrawiam,"
+  },
+  {
+   "id": "PSY18",
+   "email": "kontakt@psychoterapeutka.net.pl",
+   "name": "Magdalena Bąk",
+   "company": "Gabinet Psychoterapii i Rozwoju Osobistego Magdalena Bąk",
+   "verified": true,
+   "segment": "gabinety",
+   "source": "https://psychoterapeutka.net.pl/kontakt",
+   "basis": "Gabinet Psychoterapii i Rozwoju Osobistego Magdalena Bąk (Łódź) – jednoosobowa działalność (tak w informacji o danych osobowych), psycholog-psychoterapeuta; adres kontakt@ na domenie gabinetu, jedyny na stronie. Strona: sekcje O mnie, Oferta, Cennik, Kontakt; przycisk „UMÓW WIZYTĘ”, profil ZnanyLekarz, sekcja „Dojazd” z liniami tramwajowymi i autobusowymi oraz mapą, formularz kontaktowy. Marketing prowadzi najpewniej sama – mail pyta o to wprost.",
+   "subject": "Sekcja „Dojazd” na stronie gabinetu",
+   "body": "Dzień dobry Pani Magdaleno,\n\nna stronie kontaktu gabinetu zauważyłam sekcję „Dojazd” z liniami tramwajowymi i autobusowymi oraz mapą. To drobna rzecz, która zdejmuje z nowego pacjenta jedno zmartwienie przed pierwszą wizytą. Do tego osobny Cennik i przycisk „Umów wizytę” w nagłówku.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej stosowanej w IT (Uniwersytet SWPS). W Fobos, platformie VR dla zdrowia psychicznego, pracuję z terapeutami i klinicystami; projektuję też strony i identyfikacje wizualne. Portfolio: behance.net/ahna_aine\n\nCzy stroną i komunikacją gabinetu zajmuje się Pani sama?\n\nPozdrawiam,",
+   "fu1": "Dzień dobry Pani Magdaleno,\n\njeszcze jedno pytanie: w nazwie gabinetu jest „rozwój osobisty”, obok psychoterapii. Czy ta część oferty jest dla Pani równie ważna i czy chciałaby ją Pani mocniej pokazać na stronie?\n\nPozdrawiam,"
+  },
+  {
+   "id": "PSY19",
+   "email": "gabinet@psychoterapia-szczecin.org",
+   "name": "Robert Butryn",
+   "company": "Gabinet psychoterapii Robert Butryn",
+   "verified": true,
+   "segment": "gabinety",
+   "source": "https://psychoterapia-szczecin.org/kontakt.html",
+   "basis": "Gabinet psychoterapii Roberta Butryna (Szczecin) – praktyka jednoosobowa (strona w pierwszej osobie, jeden terapeuta); adres gabinet@ na domenie gabinetu, jedyny na stronie. Psychoterapia psychoanalityczna indywidualna, par i małżeństw (w gabinecie lub online), grupowa, konsultacje; podstrony m.in. DDA, uzależnienia, grupa dla mężczyzn, współuzależnienie; zapisy przez „Kalendarz wizyt na stronie”, ZnanyLekarz albo telefon (preferowany). Marketing prowadzi najpewniej sam – mail pyta o to wprost.",
+   "subject": "Kalendarz wizyt na stronie gabinetu – pytanie",
+   "body": "Dzień dobry Panie Robercie,\n\nna stronie kontaktu ma Pan trzy drogi zapisu: własny kalendarz wizyt na stronie, profil w ZnanyLekarz i telefon, który Pan wskazuje jako preferowany. W zakresie pomocy są osobne podstrony, m.in. o DDA, współuzależnieniu i grupie dla mężczyzn.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej stosowanej w IT (Uniwersytet SWPS). W Fobos, platformie VR dla zdrowia psychicznego, pracuję z terapeutami i klinicystami; projektuję też strony i identyfikacje wizualne. Portfolio: behance.net/ahna_aine\n\nCzy stroną i komunikacją gabinetu zajmuje się Pan sam?\n\nPozdrawiam,",
+   "fu1": "Dzień dobry Panie Robercie,\n\nwracam z jednym pytaniem. Terapię par można prowadzić u Pana w gabinecie lub online. Czy forma online jest czymś, o czym chciałby Pan mocniej informować na stronie?\n\nPozdrawiam,"
+  }
+ ]
+}

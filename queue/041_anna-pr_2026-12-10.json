@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-10",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PR27",
+      "email": "Mika.Torhola@atostek.com",
+      "name": "Mika Torhola",
+      "company": "Atostek",
+      "verified": true,
+      "segment": "projekt UX",
+      "source": "https://fhir.fi/en/demo2025/atostek/",
+      "basis": "Atostek (Finlandia) – firma programistyczna z ponad 20-letnim doświadczeniem w e-zdrowiu: Clinibus (regionalny system eHealth) i Recibus (system e-recept do wdrożenia w skali kraju), oba oparte na krajowej architekturze Kanta i wspólnym kodzie z produktem ERA; w FHIR Demo 2025 (HL7 Finland, maj 2025; tam imienny adres CEO) rozwijają interfejsy FHIR dla obu platform. Brak informacji, czy zlecają UX na zewnątrz – mail o to pyta.",
+      "subject": "Clinibus and Recibus – outside UX support?",
+      "body": "Dear Mika,\n\nYour FHIR Demo 2025 entry describes two platforms that share one codebase with ERA: Clinibus for regional eHealth and Recibus for e-prescriptions at national scale, both now getting FHIR interfaces. Do clinicians and pharmacists work directly in their user interfaces?\n\nI am a product and UX/UI designer. At Fobos, a VR platform for mental health, I design clinician workflows and handoff; at Walksee / RoadScor I worked on platform architecture concepts, dashboards and a UI kit. Portfolio: behance.net/ahna_aine\n\nDo you bring in outside designers for projects such as a UX review or a component library? I suggest a 15-minute call next week.\n\nBest regards,",
+      "fu1": "Dear Mika,\n\nA short follow-up: if a UX review or design QA of one Clinibus or Recibus flow would be useful, I could show how I approach it in 15 minutes next week. My portfolio is at behance.net/ahna_aine.\n\nBest regards,",
+      "coverLetter": "Dear Mika,\n\nI am writing to ask whether Atostek works with outside designers on projects such as a UX review, user flows or a component library, and whether you would be open to a short conversation.\n\nI read Atostek's entry for FHIR Demo 2025. Atostek has worked in digital healthcare for over 20 years and offers two platforms: Clinibus, a regional eHealth system, and Recibus, an electronic prescription system that can be deployed nationwide. Both are built on Finland's national health record architecture and share a codebase with your ERA product, which links clinical systems to Kanta. The entry also describes FHIR interfaces in development for both platforms. If clinicians and pharmacists work in these systems directly, clear information architecture and consistent interaction states matter as much as the integrations behind them.\n\nI am a product and UX/UI designer working B2B through my Icelandic company, InnSaei ehf, from Reykjavík and Warsaw. At Fobos, a VR platform for mental health, I design clinician workflows, onboarding and session management, and I turn clinicians' feedback into high-fidelity UI, components and developer handoff. On a contract for Walksee / RoadScor earlier this year, I worked on platform architecture concepts, dashboards, onboarding paths and user flows, and prepared mock-ups, high-fidelity prototypes and the RoadScor UI kit with product and engineering. I also work on design QA and developer handoff, so I am used to working closely with engineering teams.\n\nI hold an MA in Social Psychology Applied to IT from SWPS University in Warsaw, specialising in Human-Computer Interaction, and I work in Figma with design systems and component libraries.\n\nMy portfolio is at behance.net/ahna_aine. Could we have a 15-minute call next week about one area where outside design support could help?\n\nBest regards,",
+      "letter": "attachments/letters/PR27/Anna_Temczuk_Cover_Letter.pdf"
+    },
+    {
+      "id": "PR28",
+      "email": "antti.kaltiainen@innokas.eu",
+      "name": "Antti Kaltiainen",
+      "company": "Innokas",
+      "verified": true,
+      "segment": "projekt UX",
+      "source": "https://fhir.fi/en/demo2025/innokas/",
+      "basis": "Innokas (Finlandia) – rodzinna firma technologiczna; w FHIR Demo 2025 (HL7 Finland, maj 2025; tam imienny adres CTO) pokazali MedicubeX eHealth Station: wyniki samobadań trafiają automatycznie do OmaKanta (bez ręcznego wpisywania przez personel), z silnym uwierzytelnieniem Suomi.fi i możliwością dostosowania do systemów innych klientów. Brak informacji, czy zlecają UX na zewnątrz – mail o to pyta.",
+      "subject": "MedicubeX self-check flow – a UX question",
+      "body": "Dear Antti,\n\nIn Innokas's FHIR Demo 2025 entry, the MedicubeX eHealth Station sends self-check results straight to OmaKanta, so staff no longer type them in, and the flow supports Suomi.fi strong authentication. For the person at the station, that is a sequence of steps done alone, without staff help.\n\nI am a product and UX/UI designer. At Walksee / RoadScor I designed onboarding paths, user flows and hi-fi prototypes; at Fobos, a VR platform for mental health, I design session management and onboarding. Portfolio: behance.net/ahna_aine\n\nDo you commission outside UX work, for example on a self-service flow? I suggest a 15-minute call next week.\n\nBest regards,",
+      "fu1": "Dear Antti,\n\nOne more point: your entry says the solution can be adapted to other customers' systems. A shared component library helps keep such variants consistent – I prepared one for RoadScor. Would 15 minutes next week suit you?\n\nBest regards,",
+      "coverLetter": "Dear Antti,\n\nI am writing to ask whether Innokas commissions outside UX design work, for example on the self-service flow of the MedicubeX eHealth Station, and whether you would be open to a short conversation.\n\nI read Innokas's entry for FHIR Demo 2025. The demo shows how self-check results from the MedicubeX eHealth Station are sent automatically to OmaKanta, so staff do not need to enter the data by hand. The measurements become FHIR Observations on your own server, and a queue worker forwards them to the national registry, retrying failed transfers later. The solution supports Suomi.fi strong authentication and can be adapted to other customers' systems. From the user's side, this means a person at the station signs in, takes measurements and confirms what is sent – often alone and without staff nearby. Each step of such a flow has to be clear at first sight.\n\nI am a product and UX/UI designer working B2B through my Icelandic company, InnSaei ehf, from Reykjavík and Warsaw. On a contract for Walksee / RoadScor earlier this year, I worked on platform architecture concepts, dashboards, onboarding paths and user flows, and prepared mock-ups, high-fidelity prototypes and the RoadScor UI kit with product and engineering. At Fobos, a VR platform for mental health, I design clinician workflows, onboarding, session management and the selection of VR scenarios, and I turn clinicians' feedback into high-fidelity UI and developer handoff.\n\nI hold an MA in Social Psychology Applied to IT from SWPS University in Warsaw, specialising in Human-Computer Interaction. I work in Figma with design systems, interaction states and prototyping, and I take part in design QA.\n\nMy portfolio is at behance.net/ahna_aine. Could we have a 15-minute call next week about the station's flow or another area where outside design support could help?\n\nBest regards,",
+      "letter": "attachments/letters/PR28/Anna_Temczuk_Cover_Letter.pdf"
+    }
+  ]
+}
