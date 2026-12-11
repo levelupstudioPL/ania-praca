@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-11",
+  "lang": "pl",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "GM26",
+      "email": "krzysiek@monstercouch.com",
+      "name": "Krzysztof Żarczyński",
+      "company": "Monster Couch",
+      "verified": true,
+      "segment": "gaming PL",
+      "lang": "pl",
+      "source": "https://indiearenabooth.de/gamescom2023/games/show/5612",
+      "basis": "Monster Couch (Poznań) – cyfrowe adaptacje planszówek (Wingspan, Flamecraft, Quilts and Cats of Calico); pracują nad cyfrowym Wyrmspan (ponad 180 smoków, trzy jaskinie, plansza Dragon Guild, tryb solo z Automą, multiplayer), pierwszy publiczny playtest na Steam 10–14.12.2026 (komunikat z 24.11.2026); 20.11.2026 szukali zdalnie Sound Designera na umowę zlecenie. Adresat: Managing Director (Digital Dragons 2026). Adres imienny ze strony Indie Arena Booth gamescom 2023 – starszy niż rok.",
+      "subject": "Playtest Wyrmspan – pytanie o UX/UI",
+      "body": "Dzień dobry,\n\ntrafiłam na zapowiedź pierwszego publicznego playtestu Wyrmspan na Steam (10–14 grudnia). Ponad 180 smoków, trzy jaskinie i plansza Dragon Guild to dużo informacji do pokazania na jednym ekranie, a playtest to dobry moment, żeby zobaczyć, gdzie gracze się zatrzymują.\n\nJestem projektantką UX/UI. W Copa City (Triple Espresso) projektowałam onboarding, tutoriale, HUD i tooltipy w grze o zarządzaniu piłkarskim, a iteracje opierałam na badaniach z graczami i playtestach.\n\nCzy przy Wyrmspan albo kolejnej adaptacji szukacie osoby do UX/UI, także zdalnie albo projektowo? Proponuję 15-minutową rozmowę w przyszłym tygodniu. CV w załączniku.\n\nPozdrawiam,",
+      "fu1": "Dzień dobry,\n\nwracam krótko: widziałam, że do Wyrmspan szukaliście zdalnie sound designera na zlecenie. Czy podobna formuła wchodzi w grę przy UX/UI? Chętnie porozmawiam 15 minut w przyszłym tygodniu.\n\nPozdrawiam,",
+      "coverLetter": "Dzień dobry,\n\npiszę z pytaniem, czy Monster Couch szuka albo planuje szukać osoby do UX/UI – na etat, w formule B2B albo przy konkretnym projekcie, zdalnie lub hybrydowo w Polsce. Jestem projektantką UX/UI gier i produktów cyfrowych.\n\nZnam Monster Couch z cyfrowych adaptacji gier planszowych: Wingspan, Flamecraft i Quilts and Cats of Calico. Teraz pracujecie nad cyfrową wersją Wyrmspan, a w dniach 10–14 grudnia 2026 trwa pierwszy publiczny playtest na Steam. Gra ma ponad 180 smoków z łańcuchami zdolności, trzy jaskinie, planszę Dragon Guild, tryb solo przeciw Automie i rozgrywkę wieloosobową. Przeniesienie tak gęstej planszówki na ekran to w dużej mierze praca nad tym, jak gracz uczy się zasad i jak czyta stan gry – i właśnie tym zajmuję się najchętniej.\n\nW Triple Espresso pracowałam jako UX/UI Designer i UX Researcher przy Copa City, grze o zarządzaniu piłkarskim. Projektowałam UI dla gracza, makiety, prototypy i nawigację, a także onboarding, tutoriale, HUD, tooltipy, przygotowanie do meczu oraz widok miasta i stadionu. Kolejne iteracje opierałam na badaniach z graczami i playtestach. Wcześniej w Parity Games, przy Islands of Winds, zajmowałam się systemami rozgrywki i zagadek, dokumentacją GD i QA, a w CCP Games przy EVE Online przygotowywałam key arty i materiały marketingowe.\n\nUkończyłam psychologię społeczną stosowaną w IT na Uniwersytecie SWPS ze specjalizacją Human-Computer Interaction oraz kursy Game UI/UX (ELVTR) i UX/UI in Gaming. Pracuję w Figmie, z design systemami i bibliotekami komponentów, i dbam o handoff do zespołu.\n\nCV jest w załączniku, portfolio: behance.net/ahna_aine. Czy znajdzie Pan 15 minut na rozmowę w przyszłym tygodniu?\n\nPozdrawiam,",
+      "letter": "attachments/letters/GM26/Anna_Temczuk_List_motywacyjny.pdf"
+    }
+  ]
+}

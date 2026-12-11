@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-11",
+  "lang": "pl",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PSY20",
+      "email": "psychoterapeuta.olszewski@gmail.com",
+      "name": "Jacek Olszewski",
+      "company": "Gabinet Psychoterapii Jacek Olszewski",
+      "verified": true,
+      "segment": "gabinety",
+      "source": "https://psychoterapeutaolszewski.pl/",
+      "basis": "Gabinet Psychoterapii Jacek Olszewski (Olsztyn) – jednoosobowa praktyka certyfikowanego psychoterapeuty i superwizora; adres gmail podany na stronie jako służbowy (kontakt i stopka); oferta: psychoterapia indywidualna, terapia par, superwizja indywidualna i grupowa (do 6 osób), konsultacje, sesje online; sekcje O mnie, Usługi, Podejście, Ogłoszenia, Czytelnia (oznaczona „wkrótce”), Kontakt z formularzem.",
+      "subject": "Czytelnia na stronie gabinetu",
+      "body": "Dzień dobry Panie Jacku,\n\nna stronie gabinetu zauważyłam sekcję „Czytelnia” oznaczoną jako „wkrótce”. Obok psychoterapii i terapii par prowadzi Pan też superwizję indywidualną i grupową, więc strona mówi do dwóch grup: pacjentów i terapeutów.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej stosowanej w IT (Uniwersytet SWPS). W Fobos, platformie VR dla zdrowia psychicznego, pracuję z terapeutami; projektuję też strony i identyfikacje wizualne. Portfolio: behance.net/ahna_aine\n\nCzy stroną i komunikacją gabinetu zajmuje się Pan sam?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry Panie Jacku,\n\nwracam z jednym pytaniem: czy osoby zainteresowane superwizją grupową trafiają do Pana przez stronę, czy raczej z polecenia?\n\nPozdrawiam,"
+    },
+    {
+      "id": "PSY21",
+      "email": "jaroszewski.olsztyn@gmail.com",
+      "name": "Marcin Jaroszewski",
+      "company": "Psychologia & Psychoterapia Marcin Jaroszewski",
+      "verified": true,
+      "segment": "gabinety",
+      "source": "https://psychodynamika.olsztyn.pl/",
+      "basis": "Psychologia & Psychoterapia Marcin Jaroszewski (Olsztyn) – jednoosobowa prywatna praktyka psychologa i certyfikowanego psychoterapeuty psychodynamicznego; adres gmail podany na stronie jako kontakt gabinetu; oferta: psychoterapia dorosłych i młodzieży, konsultacje, poradnictwo, diagnoza, superwizja; dwuletnie Psychodynamiczne Studium Socjoterapii i Psychoterapii Młodzieży, pierwszy rocznik w Olsztynie w roku 2026/27; sekcje m.in. Dla praktyków i Studium.",
+      "subject": "Studium i strona gabinetu",
+      "body": "Dzień dobry Panie Marcinie,\n\nna Pana stronie obok gabinetu jest już osobna sekcja „Dla praktyków” i dwuletnie Psychodynamiczne Studium Socjoterapii i Psychoterapii Młodzieży, którego pierwszy rocznik rusza w Olsztynie w roku 2026/27. Jedna strona prowadzi więc pacjentów do gabinetu, a terapeutów do szkolenia.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej stosowanej w IT (Uniwersytet SWPS). W Fobos, platformie VR dla zdrowia psychicznego, pracuję z terapeutami; projektuję też strony i identyfikacje wizualne. Portfolio: behance.net/ahna_aine\n\nCzy komunikacją gabinetu i Studium zajmuje się Pan sam?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry Panie Marcinie,\n\nkrótkie pytanie uzupełniające: czy rekrutacja na kolejny rocznik Studium będzie prowadzona głównie przez stronę?\n\nPozdrawiam,"
+    },
+    {
+      "id": "PSY22",
+      "email": "kontakt@gabinet-emocja.pl",
+      "name": "Agnieszka Wojnar-Jadczyszyn",
+      "company": "Gabinet Emocja",
+      "verified": true,
+      "segment": "gabinety",
+      "source": "https://gabinet-emocja.pl/",
+      "basis": "Gabinet Emocja (Rzeszów) – prywatna praktyka psycholog i psychoterapeutki poznawczo-behawioralnej Agnieszki Wojnar-Jadczyszyn (strona nie wymienia innych osób); adres kontakt@ na domenie gabinetu, jedyny na stronie; terapia dorosłych i młodzieży, konsultacje dla rodziców; CBT, terapia schematu, ACT; sekcje W czym pomagam, Psychoterapia, O mnie, Artykuły, Cennik, Kontakt; przyciski „Skonsultuj się z psychologiem” i „Zarezerwuj wizytę”.",
+      "subject": "Artykuły i zapisy w Gabinecie Emocja",
+      "body": "Dzień dobry Pani Agnieszko,\n\nstrona Gabinetu Emocja ma prosty układ: W czym pomagam, Psychoterapia, O mnie, Artykuły i Cennik, a w kontakcie dwa wyraźne przyciski – „Skonsultuj się z psychologiem” i „Zarezerwuj wizytę”. Obok terapii dorosłych i młodzieży są też konsultacje dla rodziców, czyli osobna grupa czytelników.\n\nJestem projektantką UX/UI i magistrem psychologii społecznej stosowanej w IT (Uniwersytet SWPS). W Fobos, platformie VR dla zdrowia psychicznego, pracuję z terapeutami; projektuję też strony i identyfikacje wizualne. Portfolio: behance.net/ahna_aine\n\nCzy stroną i komunikacją gabinetu zajmuje się Pani sama?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry Pani Agnieszko,\n\nwracam z jednym pytaniem: czy rodzice szukający konsultacji trafiają do Pani częściej przez artykuły, czy bezpośrednio przez przycisk zapisu?\n\nPozdrawiam,"
+    }
+  ]
+}
