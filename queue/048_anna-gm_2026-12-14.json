@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-14",
+  "lang": "pl",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "GM27",
+      "email": "szymon@mwg.pl",
+      "name": "Szymon Kosok",
+      "company": "Glitched Phoenix Studios (Project: Zenith Expanse)",
+      "verified": true,
+      "segment": "gaming PL",
+      "source": "https://www.gamespress.com/pl/Project-Zenith-Expanse-Announces-Steam-Early-Access-for-Q3-2026",
+      "basis": "Project: Zenith Expanse – symulacja kolonii kosmicznej tworzona przez Szymona Kosoka (Bytom; na Steam jako Glitched Phoenix Studios): koloniści z cechami, umiejętnościami, relacjami i opiniami o przywództwie, dynamiczna gospodarka, polityka frakcji, system modów „Let Me Cook” na plikach tekstowych (komunikat dewelopera z 18.02.2026); strona gry pokazuje osadę na siatce heksagonalnej, mapę galaktyki i panel zarządzania kolonistami; wg Steam wczesny dostęp od 7.10.2026. Adres imienny z sekcji Press Contact komunikatu (domena mwg.pl, nie domena gry). Solo-dev – mail pyta o wsparcie projektowe, zdalnie; brak otwartej roli. Mail po polsku (polski twórca), choć strona gry jest po angielsku.",
+      "subject": "Project: Zenith Expanse – pytanie o UX/UI",
+      "body": "Dzień dobry Panie Szymonie,\n\nprzeczytałam komunikat o Project: Zenith Expanse i obejrzałam stronę gry. Koloniści z cechami, umiejętnościami, relacjami i opiniami o przywództwie, dynamiczna gospodarka, polityka frakcji – a na zrzutach osada na heksach, mapa galaktyki i panel zarządzania kolonistami. W takiej grze bardzo dużo dzieje się w interfejsie.\n\nJestem projektantką UX/UI. W Copa City (Triple Espresso), grze o zarządzaniu piłkarskim, projektowałam onboarding, tutoriale, HUD, tooltipy i nawigację, a kolejne iteracje opierałam na badaniach z graczami i playtestach.\n\nCzy na etapie wczesnego dostępu rozważa Pan wsparcie UX/UI z zewnątrz – zdalnie, projektowo, na przykład przy onboardingu albo panelu kolonistów? Proponuję 15-minutową rozmowę w przyszłym tygodniu. CV w załączniku.\n\nPozdrawiam,",
+      "fu1": "Dzień dobry Panie Szymonie,\n\nwracam z jednym pytaniem: mody w systemie „Let Me Cook” powstają w plikach tekstowych – czy planuje Pan dla nich także widok w samej grze? Przy Islands of Winds zajmowałam się systemami rozgrywki i dokumentacją GD. Chętnie porozmawiam 15 minut w przyszłym tygodniu.\n\nPozdrawiam,",
+      "coverLetter": "Dzień dobry Panie Szymonie,\n\npiszę z pytaniem, czy przy Project: Zenith Expanse rozważa Pan współpracę z projektantką UX/UI – projektowo albo w formule B2B, zdalnie. Jestem projektantką UX/UI gier i produktów cyfrowych.\n\nGrę poznałam z lutowego komunikatu prasowego i ze strony zenithexpanse.com. Opisuje Pan symulację kolonii, w której koloniści mają cechy, umiejętności, relacje i własne opinie o przywództwie gracza, gospodarka reaguje na podaż i popyt, a między frakcjami liczy się reputacja. Historie mają wynikać ze zderzania się systemów, bez skryptowanych wątków. Na stronie widać cztery ekrany: mapę galaktyki, osadę na siatce heksagonalnej, statek przy pasie asteroid i panel zarządzania kolonistami i relacjami. Do tego pięć ścieżek rozgrywki – od kupca po osadnika – oraz system modów „Let Me Cook”, oparty na prostych plikach tekstowych. Przy tylu systemach dużo zależy od tego, jak gracz poznaje je w pierwszych godzinach i jak czyta stan kolonii; chętnie usłyszę, jak Pan to dziś rozwiązuje we wczesnym dostępie.\n\nTakimi zagadnieniami zajmowałam się w Triple Espresso, gdzie jako UX/UI Designer i UX Researcher pracowałam przy Copa City, grze o zarządzaniu piłkarskim. Projektowałam UI dla gracza, makiety, prototypy i nawigację, a także onboarding, tutoriale, HUD, tooltipy, przygotowanie do meczu oraz widok miasta i stadionu. Iteracje opierałam na badaniach z graczami i playtestach. Wcześniej w Parity Games, przy Islands of Winds, zajmowałam się systemami rozgrywki i zagadek oraz dokumentacją GD i QA, a w CCP Games przy EVE Online przygotowywałam key arty i materiały marketingowe.\n\nUkończyłam psychologię społeczną stosowaną w IT na Uniwersytecie SWPS ze specjalizacją Human-Computer Interaction oraz kursy Game UI/UX (ELVTR) i UX/UI in Gaming. Pracuję w Figmie, z bibliotekami komponentów, i przygotowuję handoff dla developera.\n\nCV jest w załączniku, portfolio: behance.net/ahna_aine. Czy znajdzie Pan 15 minut na rozmowę w przyszłym tygodniu?\n\nPozdrawiam,",
+      "letter": "attachments/letters/GM27/Anna_Temczuk_List_motywacyjny.pdf"
+    }
+  ]
+}

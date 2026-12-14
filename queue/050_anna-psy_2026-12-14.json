@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "lang": "pl",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PSY23",
+      "email": "media@psychomedic.pl",
+      "name": "Julia Nalewajek-Szaniawska",
+      "company": "PsychoMedic.pl",
+      "verified": true,
+      "segment": "ośrodki",
+      "source": "https://psychomedic.pl/kontakt-dla-mediow/",
+      "basis": "ADRES FUNKCYJNY: media@psychomedic.pl widoczny jako tekst na podstronie „Kontakt dla mediów” i przypisany imiennie do Julii Nalewajek-Szaniawskiej, Rzeczniczki Prasowej Sieci Klinik PsychoMedic.pl (telewizja – telefon, radio i prasa – e-mail). Sieć klinik psychologiczno-psychiatrycznych; menu: Leczymy, Specjaliści, Oferta, Szkolenia, Blog, O Nas, Kontakt; przyciski „UMÓW WIZYTĘ” i „ZALOGUJ”; usługi online, w tym psychoterapia online. Adresów imiennych ukrytych pod linkami nie użyto (zasada z 07.12.2026).",
+      "subject": "Strona PsychoMedic.pl – pytanie o komunikację",
+      "body": "Dzień dobry Pani Julio,\n\nna stronie PsychoMedic.pl znalazłam osobną zakładkę dla mediów z Pani nazwiskiem i jasnym podziałem: telewizja – telefon, radio i prasa – e-mail. Sama strona prowadzi pacjenta kilkoma drogami naraz: „Umów wizytę”, logowanie, blog, szkolenia i usługi online.\n\nUkończyłam psychologię społeczną stosowaną w IT na Uniwersytecie SWPS, a zawodowo projektuję UX/UI, strony i identyfikacje wizualne. W Fobos, platformie VR dla zdrowia psychicznego, pracuję z terapeutami i klinicystami. Portfolio: behance.net/ahna_aine\n\nCzy stroną i komunikacją marketingową sieci również zajmuje się Pani?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry Pani Julio,\n\nwracam z jednym pytaniem: czy materiały dla pacjentów i dla mediów powstają w PsychoMedic.pl w jednym, wspólnym systemie wizualnym?\n\nPozdrawiam,"
+    },
+    {
+      "id": "PSY24",
+      "email": "urszula.misiuna@o2.pl",
+      "name": "Urszula Misiuna",
+      "company": "Gabinet Psychoterapii Urszula Misiuna",
+      "verified": true,
+      "segment": "gabinety",
+      "source": "https://misiuna.psychoterapeuci-kielce.pl/",
+      "basis": "Gabinet Psychoterapii Urszuli Misiuny (Kielce, ul. Klonowa 40 a/5) – jednoosobowa praktyka (strona nie wymienia innych osób), adres urszula.misiuna@o2.pl to jedyny adres na stronie gabinetu (skrzynka na o2.pl – wyjątek PSY dla praktyki jednoosobowej); menu: Psychoterapia, Superwizja, O mnie, Komu pomagam, Galeria, Czytelnia, Kontakt; podejście psychodynamiczne i systemowe; dorośli, rodziny, młodzież; w Czytelni teksty „W pułapce syndromu DDA”, „Czy psychoterapia uzależnia?”, „Psychoterapia - to działa!”.",
+      "subject": "Czytelnia na stronie Pani gabinetu",
+      "body": "Dzień dobry Pani Urszulo,\n\nna stronie Pani gabinetu zatrzymałam się w Czytelni. „W pułapce syndromu DDA”, „Czy psychoterapia uzależnia?” i „Psychoterapia – to działa!” to tematy bliskie osobom, które dopiero rozważają terapię. Obok jest osobna zakładka „Komu pomagam”, a superwizja ma własne miejsce w menu.\n\nProjektuję strony, identyfikacje wizualne i interfejsy. Mam też magisterium z psychologii społecznej stosowanej w IT (Uniwersytet SWPS), a w Fobos, platformie VR dla zdrowia psychicznego, na co dzień pracuję z terapeutami. Portfolio: behance.net/ahna_aine\n\nCzy stroną i komunikacją gabinetu zajmuje się Pani sama?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry Pani Urszulo,\n\ndopytam o jedno: czy osoby zainteresowane superwizją trafiają do Pani przez tę samą stronę co pacjenci?\n\nPozdrawiam,"
+    },
+    {
+      "id": "PSY25",
+      "email": "kingabutkiewicz@onet.eu",
+      "name": "Kinga Butkiewicz",
+      "company": "Gabinet psychoterapeutyczny Kinga Butkiewicz",
+      "verified": true,
+      "segment": "gabinety",
+      "source": "https://kingabutkiewicz.pl/",
+      "basis": "Gabinet psychoterapeutyczny Kingi Butkiewicz (Białystok, ul. Magazynowa 3/1) – jednoosobowa praktyka (strona nie wymienia innych osób), adres kingabutkiewicz@onet.eu podany na stronie gabinetu jako kontakt (skrzynka na onet.eu – wyjątek PSY dla praktyki jednoosobowej); menu: Strona główna, O mnie, Oferta, Kontakt; konsultacje dla dorosłych, młodzieży i dzieci (zwykle 3 spotkania), psychoterapia Gestalt, sesje 50 minut; „Pracuję także online, oraz przez telefon.”",
+      "subject": "Praca online w Pani gabinecie – pytanie o stronę",
+      "body": "Dzień dobry Pani Kingo,\n\nPani strona jest krótka i czytelna: O mnie, Oferta, Kontakt. Od razu wiadomo, że konsultacje to zwykle trzy spotkania – dla dorosłych, młodzieży i dzieci – a psychoterapia Gestalt to sesje po 50 minut. Zwróciłam uwagę na zdanie „Pracuję także online, oraz przez telefon”, bo otwiera gabinet także dla osób spoza Białegostoku.\n\nJestem projektantką UX/UI po psychologii społecznej stosowanej w IT (Uniwersytet SWPS). Pracuję z terapeutami w Fobos, platformie VR dla zdrowia psychicznego, i projektuję strony oraz identyfikacje wizualne. Portfolio: behance.net/ahna_aine\n\nCzy stronę gabinetu prowadzi Pani samodzielnie?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry Pani Kingo,\n\nwracam z jednym pytaniem: czy osoby zainteresowane pracą online częściej piszą do Pani mailem, czy dzwonią?\n\nPozdrawiam,"
+    }
+  ]
+}
