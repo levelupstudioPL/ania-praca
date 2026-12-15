@@ -67,7 +67,15 @@ Maile są pisane w pierwszej osobie, jako Anna. To nie jest sprzedaż – to kon
 
 Każda ścieżka to osobna fala, plik `queue/<NNN>_anna-<ścieżka małymi literami>_<data>.json` z polem `"account": "anna"`. Łącznie do 20 nowych maili dziennie (limit konta, decyzja Michała z 04.12.2026).
 
-Liczba leadów na jedno uruchomienie generatora: `UX` 7, `GM` 5, `PR` 5, `PSY` 3 (razem 20).
+Liczba leadów na jedno uruchomienie generatora: `UX` 9, `GM` 6, `PR` 5 (razem 20). Ścieżka `PSY` jest wyłączona – generator jej nie robi (decyzja z 15.12.2026).
+
+### Tylko stała współpraca (decyzja z 15.12.2026)
+
+Szukamy wyłącznie miejsc, w których realna jest oferta stałej współpracy: etat, B2B na stałe albo stały, powtarzalny kontrakt. Dotyczy wszystkich ścieżek.
+
+- Bierzemy: firmy i studia z zespołem, które zatrudniają albo mogą zatrudnić projektanta (otwarta lub niedawna rekrutacja UX/UI, runda, rosnący zespół produktu), oraz agencje i software house'y, które stale podzlecają design.
+- Pomijamy: solo-devów i jednoosobowe studia, mikrostartupy bez finansowania i zespołu, firmy, w których w grę wchodzi tylko jednorazowe zlecenie, jednoosobowe gabinety.
+- Mail i list pytają o stałą rolę albo stałą współpracę B2B, nie o pojedynczy projekt.
 
 ### `UX` – Senior UX Designer (etat / B2B na stałe)
 
@@ -81,7 +89,7 @@ Liczba leadów na jedno uruchomienie generatora: `UX` 7, `GM` 5, `PR` 5, `PSY` 3
 
 ### `GM` – Senior Game UX/UI Designer (gaming)
 
-- **Tryb:** jak w `UX` – zdalnie albo hybrydowo w Islandii lub Polsce; etat, B2B albo projekt.
+- **Tryb:** jak w `UX` – zdalnie albo hybrydowo w Islandii lub Polsce; etat albo B2B na stałe (bez jednorazowych zleceń i solo-devów – decyzja z 15.12.2026).
 - **Kogo szukać:** UX/UI Lead, Art Director, Game Director, Head of Design, producent, founder mniejszego studia, rekruter studia – z imiennym, opublikowanym adresem.
 - **Gdzie:** studia w Polsce i Islandii, studia w Europie pracujące zdalnie; szczególnie gry z rozbudowanymi systemami i UI (management, strategie, symulatory, MMO), tytuły przed premierą albo w early access.
 - **Sygnały:** otwarta rekrutacja UX/UI, zapowiedź gry, wejście w early access, opinie graczy o interfejsie lub onboardingu.
@@ -90,14 +98,16 @@ Liczba leadów na jedno uruchomienie generatora: `UX` 7, `GM` 5, `PR` 5, `PSY` 3
 - **Załącznik:** CV w wersji Games (`attachments/Anna_Temczuk_CV_Games.pdf`), dokładane automatycznie.
 - **Segmenty:** `gaming PL`, `gaming IS`, `gaming zdalnie`.
 
-### `PR` – współpraca projektowa (UX i Brand Design)
+### `PR` – stała współpraca B2B z agencjami i software house'ami (UX i Brand Design)
 
-- **Kogo szukać:** agencje i software house'y zlecające UX/brand na zewnątrz, startupy bez własnego designera, firmy przed rebrandingiem albo redesignem.
-- **Zakres:** projekt UX (audyt, research, makiety, design system) albo Brand Design (identyfikacja, key visual).
+- **Kogo szukać (zawężone 15.12.2026):** wyłącznie agencje i software house'y, które stale podzlecają UX/brand na zewnątrz (podwykonawcy, sieć freelancerów, projekty dla klientów bez własnego designera w zespole). Bez startupów na jeden projekt i bez firm „przed rebrandingiem”.
+- **Zakres:** stała, powtarzalna współpraca B2B przy projektach klientów – UX (audyt, research, makiety, design system) albo Brand Design (identyfikacja, key visual).
 - **Załącznik:** brak. Link do portfolio w treści.
 - **Segmenty:** `projekt UX`, `projekt brand`.
 
-### `PSY` – consulting digital marketing dla branży psychologicznej
+### `PSY` – consulting digital marketing dla branży psychologicznej – WYŁĄCZONA
+
+**Ścieżka wyłączona decyzją z 15.12.2026 (tylko stała współpraca). Generator nie tworzy fal `PSY`; opis poniżej zostaje do wglądu.**
 
 - **Kogo szukać:** gabinety i ośrodki psychoterapii, poradnie, platformy terapii online, szkoły psychoterapii – właściciel, dyrektor, osoba od marketingu.
 - **Podstawa z CV:** magisterium z psychologii społecznej (SWPS), praca z terapeutami i klinicystami w Fobos, projektowanie stron i identyfikacji, materiały marketingowe dla CCP. CV nie pokazuje prowadzenia kampanii ani doradztwa marketingowego – maile mówią o stronie, marce i komunikacji gabinetu, nie obiecują wyników kampanii.
@@ -112,7 +122,7 @@ Jedna konkretna, sprawdzalna obserwacja o produkcie lub stronie adresata, widocz
 ## Prośba
 
 - `UX`, `GM`: pytanie o otwartą albo planowaną rolę, albo o właściwą osobę do rozmowy, zakończone konkretną propozycją: 15-minutowa rozmowa w przyszłym tygodniu (w Islandii można zaproponować spotkanie w Reykjavíku). Bez ogólników typu „would a short conversation make sense?”.
-- `PR`: pytanie, czy zlecają takie projekty, i propozycja 15-minutowej rozmowy w przyszłym tygodniu o konkretnym projekcie lub obszarze.
+- `PR`: pytanie, czy stale współpracują z zewnętrznymi projektantami UX/UI lub brand przy projektach klientów, i propozycja 15-minutowej rozmowy w przyszłym tygodniu o stałej współpracy B2B.
 - `PSY`: jedno pytanie zamknięte o to, kto dziś zajmuje się marketingiem.
 
 Pole `variant` jest opcjonalne – przy tej skali test A/B nic nie pokaże.
