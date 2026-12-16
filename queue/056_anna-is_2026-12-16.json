@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-16",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "IS1",
+      "email": "sigrun.amundadottir@advania.is",
+      "name": "Sigrún Ámundadóttir",
+      "company": "Advania Ísland",
+      "verified": true,
+      "segment": "IS kanał",
+      "source": "https://advania.is/um-okkur/#forysta",
+      "basis": "Advania Ísland (ok. 600 specjalistów, 4500+ klientów) – strona AI oferuje „snjöll spjallmenni” na platformie Boost AI; case study boost.ai: dla Íslandsbanki (Fróði) automatyzacja 50% ruchu czatu, 97% resolution, 90% zadowolenia (dane z 2022 r.); konferencja jesienna Advania: platforma Advania ALT ma „balance innovation with security, compliance, and control”, otwierał ją Þórður Ingi Guðmundsson, Director of AI (bez opublikowanego adresu). Sigrún Ámundadóttir – Framkvæmdastjóri hugbúnaðarlausna, adres imienny ze strony zarządu; strona nie przypisuje chatbotów do działu – mail prosi o przekazanie do właściwej osoby. Cel wg strategii: audyt white-label dla klientów Advania (partner kanałowy).",
+      "subject": "Independent quality audit of Icelandic AI assistants – a partner question",
+      "body": "Dear Sigrún,\n\nAdvania builds conversational assistants on Boost AI, and the Íslandsbanki case study puts Fróði at about half of all online chat traffic. Your autumn conference framed Advania ALT around innovation with security, compliance and control; an independent check of an assistant's Icelandic after each model update belongs there too.\n\nI run InnSæi ehf. in Reykjavík. We audit AI assistants in Icelandic and English: simulated conversations scored by calibrated AI judges and reviewed by experts, paired with a short study of real users.\n\nWe do not implement assistants, so the audit could be offered under Advania's name to your clients. Could I present the method to you or your Director of AI for 30 minutes next week?\n\nBest regards,",
+      "fu1": "Dear Sigrún,\n\nOur report describes quality, risk and evidence, not legal compliance, so clients can use it before the AI Act reaches Iceland. If Þórður Ingi Guðmundsson is the right person on the AI side, I would be glad to be introduced. Would 30 minutes next week work?\n\nBest regards,"
+    },
+    {
+      "id": "IS2",
+      "email": "thon@reykjavik.is",
+      "name": "Óskar J. Sandholt",
+      "company": "Reykjavíkurborg – Þjónustu- og nýsköpunarsvið",
+      "verified": true,
+      "segment": "IS publiczny",
+      "source": "https://reykjavik.is/thjonustu-og-nyskopunarsvid",
+      "basis": "ADRES OFICJALNY DZIAŁU: thon@reykjavik.is podany na stronie działu usług i innowacji („Erindi og fyrirspurnir má senda í tölvupósti á thon@reykjavik.is”), która wskazuje imiennie dyrektora: „Sviðsstjóri er Óskar J. Sandholt.” Dział odpowiada za transformację cyfrową, IT i zasady odpowiedzialnego użycia AI. Strona projektu „user-centered AI”: asystent na reykjavik.is działa od grudnia 2024, prawie 9 000 rozmów w 2025 r., odpowiada „in virtually any language” (języki inne niż islandzki i angielski przez tłumaczenie maszynowe Miðeind); podsumowania AI w wyszukiwarce od sierpnia 2025 (kliknięcia w wyniki spadły o 17,5%); 18.03.2026 dwie nominacje do Íslensku vefverðlaunin w kategorii „gervigreind ársins”. Strona asystenta ostrzega, że odpowiedzi mogą być „inadequate or even incorrect”. Sektor publiczny – oficjalny kanał zgodnie ze strategią.",
+      "subject": "Shadow test of the reykjavik.is assistant in Icelandic, English and Polish",
+      "body": "Dear Mr Sandholt,\n\nI am writing to the department's official address, as you are named as its director. Your project page on user-centred AI reports almost 9,000 conversations with the web assistant in 2025 and answers in virtually any language through machine translation.\n\nI lead InnSæi ehf., a Reykjavík company that independently audits AI assistants: simulated conversations in Icelandic, English and Polish, scored by calibrated AI judges and reviewed by experts, with a short study of real users.\n\nMay I run a free shadow test of the public assistant, 20 conversations in three languages, and present three findings on one page to your team in 30 minutes next week?\n\nBest regards,",
+      "fu1": "Dear Mr Sandholt,\n\nPolish is a language many Reykjavík residents use, and machine translation is where an assistant's answers change most between languages. The shadow test costs the city nothing and needs no access to your systems. Would 30 minutes next week suit your team?\n\nBest regards,"
+    }
+  ]
+}

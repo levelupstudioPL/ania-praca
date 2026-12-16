@@ -1,6 +1,6 @@
 # Anna Temczuk
 
-Konto: `anna` · nadawca: Anna Temczuk (anna.temczuk.design@gmail.com) · prefiksy ID: `UX`, `GM`, `PR`, `PSY`
+Konto: `anna` · nadawca: Anna Temczuk (anna.temczuk.design@gmail.com) · prefiksy ID: `UX`, `GM`, `PR`, `PSY`, `IS`
 
 Maile są pisane w pierwszej osobie, jako Anna. To nie jest sprzedaż – to kontakt w sprawie pracy i współpracy.
 
@@ -67,7 +67,7 @@ Maile są pisane w pierwszej osobie, jako Anna. To nie jest sprzedaż – to kon
 
 Każda ścieżka to osobna fala, plik `queue/<NNN>_anna-<ścieżka małymi literami>_<data>.json` z polem `"account": "anna"`. Łącznie do 20 nowych maili dziennie (limit konta, decyzja Michała z 04.12.2026).
 
-Liczba leadów na jedno uruchomienie generatora: `UX` 9, `GM` 6, `PR` 5 (razem 20). Ścieżka `PSY` jest wyłączona – generator jej nie robi (decyzja z 15.12.2026).
+Liczba leadów na jedno uruchomienie generatora: `UX` 9, `GM` 6, `PR` 5 (razem 20) oraz `IS` do 2 (ścieżka InnSæi, dodana 16.12.2026; limit z dokumentu strategii: maks. 10 nowych kontaktów tygodniowo). Ścieżka `PSY` jest wyłączona – generator jej nie robi (decyzja z 15.12.2026). Nadwyżka ponad dzienny limit konta (20) przechodzi na kolejny dzień roboczy.
 
 ### Tylko stała współpraca (decyzja z 15.12.2026)
 
@@ -115,12 +115,37 @@ Szukamy wyłącznie miejsc, w których realna jest oferta stałej współpracy: 
 - **Załącznik:** brak.
 - **Segmenty:** `gabinety`, `ośrodki`, `platformy`.
 
+### `IS` – InnSæi: AI Assurance Sprint i badania Human Factors (Islandia)
+
+Dodana 16.12.2026 na podstawie dokumentu „InnSæi – strategia AI i innowacji 2027–2030” (Claude Docs). To oferta usług spółki Anny, **nie** szukanie pracy – maile idą z konta `anna`, ale Anna pisze jako CEO InnSæi ehf. Automat dokleja linijkę o wypisaniu (jak w `PSY`). Bez załącznika i bez listu motywacyjnego.
+
+**Fakty o InnSæi i ofercie – jedyne, na które wolno się powołać (ze strategii z 16.12.2026)**
+
+- InnSæi ehf. – islandzka spółka Anny (Reykjavík); Anna – CEO i Chief Research Officer; Michał Dziwniel – Commercial Director / Head of AI Product (w mailach wymieniać Michała tylko, gdy to potrzebne).
+- Oferta: niezależny audyt asystentów AI (chat i voice) po islandzku i angielsku, z oceną psychologiczną (human factors). Łączy testy syntetyczne (symulowane rozmowy oceniane przez skalibrowanych sędziów AI, przegląd ekspercki) z krótkim badaniem prawdziwych użytkowników: zaufanie, obciążenie poznawcze, automation bias. Raport mówi o jakości, ryzyku i dowodach – **nie** jest certyfikatem zgodności (AI Act nie obowiązuje na Islandii).
+- Pakiety: Lite (20 rozmów, 1 język), Sprint (50 rozmów × 15 tur, islandzki + angielski, warsztat), monitoring regresji po aktualizacjach modelu. Kwot nie podajemy w mailu.
+- Oferta otwierająca: bezpłatny „shadow test” publicznego asystenta – 20 rozmów, 3 ustalenia na jednej stronie – zaprezentowane w 30 minut.
+- Przewaga: niezależność (nie wdrażamy asystentów), język islandzki (walidacja przez native speakera), scenariusze dla użytkowników wrażliwych (kryzys, długi, seniorzy) projektowane przez psycholożkę, raport dla zarządu zamiast narzędzia dla inżynierów.
+- Podstawa z CV Anny: magisterium z psychologii społecznej (SWPS, HCI), badania eye-trackingowe (ICASC) i UX (One2Tribe), praca z klinicystami w Fobos, UX i badania z graczami w Triple Espresso.
+- **Czego nie twierdzić:** że licencja Impersonato albo umowa InnSæi–Level Up jest podpisana (to zadania na styczeń 2027); liczb z modelu finansowego; że raport daje zgodność z AI Act; że InnSæi ma już klientów audytu.
+
+**Kogo szukać (lista z dokumentu, priorytet A):** Íslandsbanki (asystent Fróði, boost.ai, ok. 50% czatu), Landsbankinn (Ellí, ponad 1000 pytań dziennie), Sjóvá, VÍS, Nova, Reykjavíkurborg (asystent AI od XII 2024), Stafrænt Ísland, Kara Connect, Sidekick Health, Advania (kanał white-label). Priorytet B/C: Arion banki, Kvika, TM, Meniga, Lucinity, Síminn, Skatturinn, Sjúkratryggingar, Landspítali, Heilsugæslan, Icelandair, CCP Games, GRID, Taktikal i pozostałe z bazy 60 organizacji w dokumencie. Firmy z `exclusions/anna.txt` (np. Icelandair, Kara Connect, Lucinity, Taktikal, Miðeind) są wykluczone także tu, chyba że Michał zdecyduje inaczej.
+
+**Adresy (uzupełnienie zasad ogólnych):** imienny adres decydenta ze strony organizacji. Dla sektora publicznego (miasto, urzędy) dozwolony oficjalny adres działu ze strony urzędu, jeśli strona imiennie wskazuje osobę kierującą – mail do tej osoby, w `basis` „ADRES OFICJALNY DZIAŁU”. Nie pisać na adresy prasowe ani IR. Ustalenie z researchu 16.12.2026: islandzkie banki, ubezpieczyciele i Nova nie publikują imiennych adresów menedżerów – tam wg dokumentu pierwszy krok to LinkedIn, poza automatem.
+
+- **Tryb:** Anna na miejscu w Reykjavíku – można proponować spotkanie.
+- **Język:** angielski (islandzki Anny jest podstawowy); maila nie tłumaczymy na islandzki.
+- **Prośba:** 30-minutowa prezentacja wyników bezpłatnego shadow testu (gdy organizacja ma publicznego asystenta) albo 30-minutowa rozmowa o partnerstwie (integratorzy, healthtech) – w przyszłym tygodniu, w Reykjavíku lub online.
+- **Sekwencja z dokumentu:** sektor publiczny – zawsze oficjalny kanał; max 10 nowych kontaktów tygodniowo; wiadomości pisane indywidualnie.
+- **Segmenty:** `IS finanse` (banki, ubezpieczyciele, telekomy), `IS publiczny` (miasto, urzędy), `IS zdrowie` (healthtech, telemedycyna), `IS kanał` (integratorzy IT, partnerzy).
+
 ## Wartość w pierwszym mailu
 
 Jedna konkretna, sprawdzalna obserwacja o produkcie lub stronie adresata, widoczna w dniu researchu, i jedno zdanie o tym, jak doświadczenie Anny (z CV) się z nią łączy. Bez listy uwag i bez audytu w mailu.
 
 ## Prośba
 
+- `IS`: patrz sekcja ścieżki – prezentacja shadow testu albo rozmowa partnerska, 30 minut, konkretny tydzień.
 - `UX`, `GM`: pytanie o otwartą albo planowaną rolę, albo o właściwą osobę do rozmowy, zakończone konkretną propozycją: 15-minutowa rozmowa w przyszłym tygodniu (w Islandii można zaproponować spotkanie w Reykjavíku). Bez ogólników typu „would a short conversation make sense?”.
 - `PR`: pytanie, czy stale współpracują z zewnętrznymi projektantami UX/UI lub brand przy projektach klientów, i propozycja 15-minutowej rozmowy w przyszłym tygodniu o stałej współpracy B2B.
 - `PSY`: jedno pytanie zamknięte o to, kto dziś zajmuje się marketingiem.
@@ -129,7 +154,7 @@ Pole `variant` jest opcjonalne – przy tej skali test A/B nic nie pokaże.
 
 ## List motywacyjny
 
-Od fal z 04.12.2026 każdy lead w ścieżkach `UX`, `GM` i `PR` ma indywidualny list motywacyjny, dołączany do pierwszego maila obok CV (w `PR` jedyny załącznik). `PSY` – bez listu (to oferta usług). Walidacja zatrzyma falę bez listu.
+Od fal z 04.12.2026 każdy lead w ścieżkach `UX`, `GM` i `PR` ma indywidualny list motywacyjny, dołączany do pierwszego maila obok CV (w `PR` jedyny załącznik). `PSY` i `IS` – bez listu (to oferty usług). Walidacja zatrzyma falę bez listu.
 
 - Pole `coverLetter` w leadzie: czysty tekst od „Dear …," / „Dzień dobry …," do „Best regards," / „Pozdrawiam,". Nagłówek z danymi Anny, adresata, datę i podpis dokłada szablon – nie wpisuj ich.
 - Długość 220–320 słów, jedna strona. Język jak mail.

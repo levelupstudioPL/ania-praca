@@ -4,7 +4,7 @@ Zadanie Claude'a, które tworzy nowe fale, czyta ten folder.
 
 | Plik | Zawartość |
 |---|---|
-| `brands/anna.md` | Fakty z CV, ścieżki (UX / PR / PSY), kryteria doboru, zasady tonu, czego nie pisać |
+| `brands/anna.md` | Fakty z CV, ścieżki (UX / GM / PR / PSY / IS), kryteria doboru, zasady tonu, czego nie pisać |
 | `exclusions/anna.txt` | Firmy i domeny, do których już pisano albo których nie wolno ruszać – jedna pozycja w wierszu, małymi literami |
 | `brands/_ids.json` | Ostatnie użyte numery ID dla każdego prefiksu; generator aktualizuje plik w commicie z falą |
 

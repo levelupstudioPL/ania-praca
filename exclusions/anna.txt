@@ -409,3 +409,7 @@ fraktio
 fraktio.fi
 medware
 medware.dk
+advania
+advania.is
+reykjavíkurborg
+reykjavik.is
