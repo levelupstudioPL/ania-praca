@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-17",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "GM37",
+      "email": "ivar@1939games.com",
+      "name": "Ívar Kristjánsson",
+      "company": "1939 Games",
+      "verified": true,
+      "subject": "UX/UI for KARDS at 1939 Games",
+      "body": "Dear Ívar,\n\nKARDS presents itself as a WW2 card game that blends collectible-card play with strategy-game mechanics, with battles on the ground, in the air and at sea. That is a dense board to design for.\n\nI am a game UX/UI designer working between Reykjavík and Warsaw. At Triple Espresso I worked on Copa City, a football management game: player-facing UI, navigation, HUD, tooltips, onboarding and tutorials, iterated after playtests. Earlier I was a marketing and visual designer for EVE Online at CCP.\n\nIs a UX/UI role open or planned at 1939 Games, as employment or long-term B2B? Could we meet in Reykjavík or talk for 15 minutes next week? My CV is attached.\n\nBest regards,",
+      "fu1": "Dear Ívar,\n\nOne more thought: your 2021 funding announcement was about bringing KARDS to mobile. On Copa City I worked on navigation, tooltips and match preparation for a management game with many screens. If UI work for KARDS is growing, could we meet for 15 minutes next week?\n\nBest regards,",
+      "coverLetter": "Dear Ívar,\n\nI am writing to ask whether 1939 Games plans a UX/UI designer role, as employment or a long-term B2B arrangement. I work between Reykjavík and Warsaw, so I could also work from your office.\n\nKARDS is described on Steam as a free-to-play World War II trading card game that combines CCG gameplay with strategy-game mechanics. Players build decks around one of five major powers and an ally nation and fight on the ground, in the air and at sea. Your 2021 funding announcement explained that the round was raised to bring KARDS to mobile, and that the founding team, including you and Guðmundur Kristjánsson, came from CCP and EVE Online. A strategy layer on top of a card game, moved onto smaller screens, is exactly where interface decisions carry the most weight, and I would be glad to hear how UI and UX work is organised in your team today.\n\nMy closest experience is Copa City at Triple Espresso, a football management game. As UX/UI designer and UX researcher I designed player-facing UI, mockups, prototypes and in-game navigation, as well as onboarding, tutorials, HUD, tooltips, match preparation and the city and stadium screens, and I iterated them on the basis of research with players and playtests. At Parity Games I worked on Islands of Winds as game designer, QA and visual designer. At CCP I was a marketing and visual designer for EVE Online, preparing key art, campaign banners and marketing materials for the web and the game client.\n\nI hold an MA in Social Psychology Applied to IT from SWPS University, specialising in Human-Computer Interaction. I work in Figma with design systems and component libraries, and I invoice B2B through my Icelandic company, InnSaei ehf.\n\nMy CV is attached and my portfolio is at behance.net/ahna_aine. Could we meet for 15 minutes next week, in Reykjavík or online?\n\nBest regards,",
+      "source": "https://www.gamespress.com/1939-Games-secures-53m-funding-to-bring-its-WWII-Digital-Collectable-C",
+      "segment": "gaming IS",
+      "basis": "1939 Games (Reykjavík, Eyjarslóð 7; 11–50 osób wg alfred.is, brak otwartych ofert) – twórca i wydawca KARDS, darmowej karcianki WW2 łączącej CCG z mechaniką strategii (Steam: early access 2019, premiera 2020, dodatek Theaters of War); imienny adres ivar@1939games.com („general enquiries”) Ívara Kristjánssona, CEO i współzałożyciela (wcześniej współzałożyciel i CEO CCP), pochodzi z oficjalnego komunikatu o rundzie 5,3 mln USD na wersję mobilną z 30.09.2021 – komunikat ma ponad 5 lat, adres może być nieaktualny; strona 1939games.com była niedostępna dla narzędzia. DO DECYZJI: CCP jest w wykluczeniach, a 1939 Games to odrębna firma założona przez weteranów CCP – mail wspomina pracę Anny przy EVE Online.",
+      "letter": "attachments/letters/GM37/Anna_Temczuk_Cover_Letter.pdf"
+    }
+  ]
+}
