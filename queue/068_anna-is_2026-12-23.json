@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-23",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "IS3",
+      "email": "linda@mideind.is",
+      "name": "Linda Heimisdóttir",
+      "company": "Miðeind ehf.",
+      "verified": true,
+      "subject": "Icelandic model benchmarks and audits of deployed assistants – a partnership question",
+      "body": "Dear Linda,\n\nMiðeind publishes a language model leaderboard, Stigatafla mállíkana, and Reykjavík's web assistant uses machine translation built on Miðeind's language base for languages other than Icelandic and English.\n\nI am CEO of InnSæi ehf. in Reykjavík. We run independent audits of AI assistants in Icelandic and English: simulated conversations scored by calibrated AI judges, expert review, and a short study with real users on trust, cognitive load and automation bias. We do not implement assistants ourselves.\n\nCould a model leaderboard and an audit of a deployed assistant complement each other for organisations that build on your technology? I would welcome a 30-minute conversation about a partnership next week, in Reykjavík or online.\n\nBest regards,",
+      "fu1": "Dear Linda,\n\nMiðeind has worked on Icelandic language technology since 2015. In our audits, every Icelandic scenario is validated by a native speaker, and scenarios for vulnerable users are designed by a psychologist. Would 30 minutes next week suit you, in Reykjavík or online?\n\nBest regards,",
+      "source": "https://mideind.is/is/teymid",
+      "segment": "IS kanał",
+      "basis": "Miðeind rozwija technologię językową i AI dla islandzkiego od 2015 r. (Málstaður, leaderboard modeli „Stigatafla mállíkana” – strona Um Miðeind), a asystent AI na reykjavik.is przy językach innych niż islandzki i angielski używa tłumaczenia maszynowego „sem byggir á málgrunni Miðeindar” (reykjavik.is/verkefnasogur/notendamidud-gervigreind); Linda Heimisdóttir – Framkvæmdastjóri (CEO), adres „linda (á) mideind.is” jako tekst na stronie Teymið; cel: partnerstwo kanałowe (audyt wdrożonych asystentów jako uzupełnienie benchmarku modeli). WYJĄTEK IS: firma wykluczona w innych ścieżkach (wcześniej użyty hulda@mideind.is – teraz inna osoba i inny adres)."
+    }
+  ]
+}

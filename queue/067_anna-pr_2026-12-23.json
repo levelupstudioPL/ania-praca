@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-23",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PR48",
+      "email": "david.garai@railsformers.com",
+      "name": "David Garai",
+      "company": "Railsformers",
+      "verified": true,
+      "subject": "UX/UI support for Railsformers' client projects",
+      "body": "Dear David,\n\nRailsformers has been building Ruby on Rails applications, e-shops and native mobile apps in Ostrava since 2010, for clients such as Reservatic and Moravskoslezský kraj. When those projects need interface design, I wonder whether an external designer could support your developers.\n\nI am a UX/UI designer. For Walksee / RoadScor I created dashboards, onboarding paths, hi-fi prototypes and a UI kit, working closely with engineering, and I prepare developer handoff in Figma. Portfolio: behance.net/ahna_aine\n\nDo you regularly work with external UX/UI designers on client projects? If so, could we have a 15-minute call next week about long-term B2B cooperation?\n\nBest regards,",
+      "fu1": "Dear David,\n\nOne more thought: alongside client e-shops, Railsformers runs its own CMS, ePublish. Tools like that benefit from a shared component library, and design systems and component libraries are part of my everyday work in Figma. Would 15 minutes next week suit you?\n\nBest regards,",
+      "coverLetter": "Dear David,\n\nI am writing to offer long-term B2B cooperation as an external UX/UI designer on the projects Railsformers delivers for its clients.\n\nFrom what I have read, Railsformers was founded in Ostrava in 2010 and builds Ruby on Rails web applications, Magento and PrestaShop e-shops, native Android and iOS apps and its own CMS, ePublish. Your references include Reservatic, Topstone, Superbyty24 and Moravskoslezský kraj, and you have been a certified Mergado partner since 2017. Your profiles describe a company built on its developers' experience, so I would like to ask whether interface design is something you sometimes bring in from outside, and whether a regular design partner could be useful to your team.\n\nThis is the kind of work I do. For Walksee / RoadScor, on a contract through my company, I created platform architecture concepts, dashboards, onboarding paths and user flows, then mockups, hi-fi prototypes and the RoadScor UI kit, working with product and engineering. For Impersonato AI I designed the product dashboard and the public website. At Fobos I design clinician workflows and components for a mental health platform and prepare handoff for developers. Earlier, at Akademias, I worked on visual systems and web interface concepts.\n\nI work in Figma with design systems, component libraries, responsive dashboards and interaction states, and my process covers information architecture, prototyping, developer handoff and design QA. I hold an MA in Social Psychology Applied to IT from SWPS University in Warsaw, specialising in Human-Computer Interaction. I work remotely from Reykjavík and Warsaw and invoice B2B through my Icelandic company, InnSaei ehf.\n\nMy portfolio is at behance.net/ahna_aine. Could we talk for 15 minutes next week about how a long-term cooperation could work?\n\nBest regards,",
+      "source": "https://www.mergado.com/agencies/railsformers.md",
+      "segment": "projekt UX",
+      "basis": "Railsformers (Ostrava, od 2010, 10–49 osób wg techreviewer.co) – software house Ruby on Rails: aplikacje webowe, e-sklepy Magento/PrestaShop, aplikacje Android/iOS, własny CMS ePublish (Clutch); referencje m.in. Reservatic, Topstone, Superbyty24, Moravskoslezský kraj (techreviewer.co); certyfikowany partner Mergado od 12.01.2017. Linie usług na Clutch obejmują tylko development/e-commerce/marketing, bez designu – nie potwierdzono, czy podzlecają UX/UI (mail pyta). David Garai – jednatel (managing director); adres imienny david.garai@railsformers.com widoczny jako tekst w profilu firmy w katalogu certyfikowanych agencji Mergado (oficjalny katalog partnerów, nie strona własna firmy – railsformers.com niedostępne przez WebFetch).",
+      "letter": "attachments/letters/PR48/Anna_Temczuk_Cover_Letter.pdf"
+    }
+  ]
+}
