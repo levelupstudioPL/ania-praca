@@ -516,3 +516,28 @@ e-bi
 e-bi.pl
 business software sp. z o.o.
 businesssoftware.pl
+medevio
+medevio.cz
+ligence
+ligence.io
+saventic health
+saventic
+saventic.com
+open lab games
+open lab
+open-lab.com
+broken arms games
+brokenarmsgames.com
+gameleon studio
+gameleon-studio.fr
+gaminho
+gaminho.com
+apptension
+apptension.com
+proexe
+proexe.pl
+proexe.co
+jmc software house
+jmc.pl
+makimo
+makimo.pl
