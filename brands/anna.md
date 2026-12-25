@@ -67,7 +67,7 @@ Maile są pisane w pierwszej osobie, jako Anna. To nie jest sprzedaż – to kon
 
 Każda ścieżka to osobna fala, plik `queue/<NNN>_anna-<ścieżka małymi literami>_<data>.json` z polem `"account": "anna"`. Łącznie do 20 nowych maili dziennie (limit konta, decyzja Michała z 04.12.2026).
 
-Liczba leadów na jedno uruchomienie generatora: `UX` 9, `GM` 6, `PR` 5 (razem 20) oraz `IS` do 2 (ścieżka InnSæi, dodana 16.12.2026; limit z dokumentu strategii: maks. 10 nowych kontaktów tygodniowo). Ścieżka `PSY` jest wyłączona – generator jej nie robi (decyzja z 15.12.2026). Nadwyżka ponad dzienny limit konta (20) przechodzi na kolejny dzień roboczy.
+Liczba leadów na jedno uruchomienie generatora: `UX` 9 (w tym do 3 w segmencie `UX medtech IS` – patrz priorytet w ścieżce `UX`), `GM` 6, `PR` 5 (razem 20) oraz `IS` do 2 (ścieżka InnSæi, dodana 16.12.2026; limit z dokumentu strategii: maks. 10 nowych kontaktów tygodniowo). Ścieżka `PSY` jest wyłączona – generator jej nie robi (decyzja z 15.12.2026). Nadwyżka ponad dzienny limit konta (20) przechodzi na kolejny dzień roboczy.
 
 ### Tylko stała współpraca (decyzja z 15.12.2026)
 
@@ -84,8 +84,29 @@ Szukamy wyłącznie miejsc, w których realna jest oferta stałej współpracy: 
 - **Sygnały:** otwarta rekrutacja na UX/Product Designera, świeża runda, nowy produkt, rozbudowa zespołu designu, redesign w toku.
 - **Język:** angielski; polski dla firm polskich piszących po polsku.
 - **Załącznik:** CV w wersji Product/XR (`attachments/Anna_Temczuk_CV_Product_XR.pdf`), dokładane automatycznie.
-- **Na co się powoływać:** Fobos, Walksee/RoadScor, Impersonato AI; przy firmach digital health i XR – wykształcenie psychologiczne i praca z klinicystami.
-- **Segmenty:** `UX zdalnie`, `UX hybryda IS`, `UX hybryda PL`.
+- **Na co się powoływać:** Fobos, Walksee/RoadScor, Impersonato AI; przy firmach digital health, med tech i XR – Fobos na pierwszym miejscu, wykształcenie psychologiczne i praca z klinicystami.
+- **Segmenty:** `UX zdalnie`, `UX hybryda IS`, `UX hybryda PL`, `UX medtech IS`.
+
+#### Priorytet: med tech na Islandii (segment `UX medtech IS`, dodany 25.12.2026)
+
+Anna mieszka w Reykjavíku i od IX 2025 projektuje dla klinicystów w Fobos – to jej najmocniejsza karta wobec islandzkich firm med tech i healthtech. W każdym uruchomieniu najpierw szukaj leadów w tym segmencie: **do 3 z 9 leadów `UX`**. Gdy w danym dniu nie ma nowego celu z potwierdzonym imiennym adresem, oddaj pozostałe miejsca zwykłym segmentom `UX` – nie obniżaj progu jakości.
+
+- **Kogo:** islandzkie firmy med tech i healthtech z zespołem produktu (urządzenia medyczne z oprogramowaniem, oprogramowanie dla klinicystów i klinik, programy cyfrowe dla pacjentów, telemedycyna, badania kliniczne), także firmy islandzkie z zespołami za granicą. Role: Head of Product / CPO, Head of Design, CTO lub founder w mniejszej firmie, rekruter prowadzący rekrutację produktową.
+- **Lista startowa (sprawdź status przed użyciem):**
+  - Nowe cele: Nox Medical / Nox Health (diagnostyka snu: urządzenia, oprogramowanie, chmura i AI), Sidekick Health (cyfrowe programy opieki), Prescriby (platforma zarządzania leczeniem lekami uzależniającymi), SheSleep (aplikacja snu dla kobiet), Eirr Medical (urządzenie medyczne z AI przeciw zakażeniom szpitalnym), RetinaRisk, Mentis Cura. Niżej w kolejności: Kerecis, Oculis, Controlant – duże organizacje, pisz tylko do osoby z produktu cyfrowego lub designu.
+  - Już kontaktowane (pomijaj w `UX`): Kara Connect, Helix, Leviosa, Mín líðan. Wykluczona: Embla Medical / Össur.
+  - Zespoły z akceleratora Klak Health (np. Hilda Health, Flugstjóraaðferðin, WaveResilience, Mín Skimun) – tylko gdy mają finansowanie i zespół; inaczej pomijaj (zasada stałej współpracy).
+  - Sektor publiczny (Landspítali, Heilsugæslan, Stafræn heilsa) – nie w `UX`; strony island.is były niedostępne dla generatora (25.12.2026).
+- **Jak łączyć z Fobos (wyłącznie fakty z CV):**
+  - oprogramowanie dla klinicystów i klinik → workflowy dla klinicystów, onboarding, zarządzanie sesjami, przekładanie uwag klinicystów na high-fidelity UI, komponenty i handoff;
+  - programy dla pacjentów i zdrowie psychiczne → platforma zdrowia psychicznego z VR, wybór scenariuszy VR, magisterium z psychologii społecznej (SWPS, HCI), wsparcie onboardingu terapeutów;
+  - walidacja i badania kliniczne → wsparcie koordynacji badań klinicznych w Fobos, wcześniej badania eye-trackingowe (ICASC) i badania UX (One2Tribe);
+  - dashboardy dla zespołów medycznych → dashboardy i UI kit Walksee / RoadScor jako drugi przykład.
+- **Czego nie twierdzić w tym segmencie:** doświadczenia z regulacjami wyrobów medycznych (MDR, FDA, ISO 13485, IEC 62366, usability engineering file) – nie ma ich w CV; wyników klinicznych, liczby użytkowników, klientów ani partnerów Fobos; że Anna „prowadziła badania kliniczne” (w CV: wspierała ich koordynację). Fobos opisuj tylko słowami z „Fakty z CV”.
+- **Prośba:** jak w `UX`, z naciskiem na spotkanie na miejscu: 15 minut w przyszłym tygodniu, w Reykjavíku (kawa w ich biurze) albo online. Język angielski. Tryb: etat albo B2B na stałe, hybrydowo w Reykjavíku.
+- **Adresy:** zasady ogólne bez wyjątków. Islandzkie firmy rzadko publikują imienne adresy (Alfreð ukrywa kontakty), więc szukaj przez WebSearch stron „starfsfólk”, „teymið”, „um okkur”, komunikatów prasowych z kontaktem imiennym (Vísir, mbl, Viðskiptablaðið, newswire), ogłoszeń o grantach (Rannís, Tækniþróunarsjóður, Klak) oraz katalogów Íslandsstofa i klastrów (np. VELTEK) z imiennymi kontaktami; starszy oficjalny dokument jest dozwolony, `basis` podaje jego datę.
+- **Konflikt ze ścieżką `IS`:** Sidekick Health i Kara Connect są też na liście `IS`. Jedna firma dostaje w danym okresie tylko jedną ofertę: nie pisz w `UX medtech IS` do firmy, która w ostatnich 30 dniach dostała mail z `IS`, i odwrotnie. Gdy firma jest priorytetem A w `IS` (asystent AI), zostaw ją ścieżce `IS`.
+- **`basis`:** zaczynaj od „MEDTECH IS:”, potem konkret o firmie i źródło.
 
 ### `GM` – Senior Game UX/UI Designer (gaming)
 
