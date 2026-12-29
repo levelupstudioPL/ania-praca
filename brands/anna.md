@@ -19,6 +19,7 @@ Maile są pisane w pierwszej osobie, jako Anna. To nie jest sprzedaż – to kon
 **Doświadczenie produktowe (wolno wymieniać z nazwy)**
 
 - **Fobos** (IX 2025–obecnie) – UX & Product Design / Therapist Success: workflowy dla klinicystów, onboarding, zarządzanie sesjami i wybór scenariuszy VR na platformie zdrowia psychicznego; przekładanie uwag klinicystów na high-fidelity UI, komponenty i handoff; wsparcie koordynacji badań klinicznych i onboardingu terapeutów.
+- **Fobos – business development** (informacja od Michała, 29.12.2026; nie ma tego jeszcze w plikach CV): Anna zajmuje się też rozwojem biznesu i **pozyskała dla Fobosa doxy.me** (platforma telemedyczna). To jej najmocniejszy konkret biznesowy – patrz „Kompetencje business development".
 - **Walksee / RoadScor** (I–IX 2026, kontrakt przez InnSaei) – koncepcje architektury platformy, dashboardy, ścieżki onboardingu, user flow; makiety, prototypy hi-fi i UI kit RoadScor; praca z produktem i inżynierią.
 - **Impersonato AI** (2026, projekt) – dashboard produktu i strona publiczna, język wizualny produktu AI.
 - **Akademias** (VII 2023–I 2024) – UX/UI & Visual Designer: identyfikacje, systemy wizualne, koncepcje interfejsów web.
@@ -43,6 +44,13 @@ Maile są pisane w pierwszej osobie, jako Anna. To nie jest sprzedaż – to kon
 - Tytułu „Senior” – CV od 03.12.2026 go nie używa; w mailach nie nazywamy Anny seniorką.
 - Mierzalnych rezultatów (konwersje, retencja, wyniki sprzedaży).
 - Samodzielnie prowadzonych projektów doradczych z marketingu cyfrowego – patrz ścieżka `PSY`.
+
+## Kompetencje business development (dodane 29.12.2026)
+
+- W każdym pierwszym mailu `UX`, `GM` i `PR` jedno krótkie zdanie o business development z przykładem doxy.me, w liście motywacyjnym jeden akapit. Projektowanie zostaje na pierwszym miejscu; BD jest drugim atutem, zwłaszcza przy firmach wchodzących na nowe rynki, szukających partnerów albo rekrutujących do partnerships.
+- Dozwolone sformułowania: „I also work on business development at Fobos and brought doxy.me, the telemedicine platform, on board" / „zajmuję się też business developmentem – pozyskałam dla Fobosa doxy.me".
+- Nie dopisujemy: rodzaju umowy (klient, partner, inwestor), wartości, dat, wyników ani innych firm pozyskanych przez Annę. Nie piszemy, że prowadzi zespół sprzedaży.
+- Można pytać także o rolę łączącą product design z partnerships / business development.
 
 ## Czego nie pisać
 
@@ -77,6 +85,15 @@ Szukamy wyłącznie miejsc, w których realna jest oferta stałej współpracy: 
 - Pomijamy: solo-devów i jednoosobowe studia, mikrostartupy bez finansowania i zespołu, firmy, w których w grę wchodzi tylko jednorazowe zlecenie, jednoosobowe gabinety.
 - Mail i list pytają o stałą rolę albo stałą współpracę B2B, nie o pojedynczy projekt.
 
+### Kierunek: kraje skandynawskie (decyzja Michała, 29.12.2026)
+
+Poza Islandią szukamy szerzej w Norwegii, Danii, Szwecji i Finlandii: w ścieżkach `UX`, `GM` i `PR` celuj w około połowę leadów z tych krajów, w segmentach `… Skandynawia`. Progu jakości nie obniżamy; brakujące miejsca oddaj pozostałym segmentom.
+
+- Tryb: praca zdalna albo stałe B2B (hybrydowo nadal tylko Islandia i Polska). Język maili: angielski.
+- `UX`: telemedycyna, zdrowie psychiczne, oprogramowanie dla klinicystów, programy dla pacjentów. `GM`: studia z zespołem, także gry zdrowotne i serious games. `PR`: agencje z klientami ze zdrowia i sektora publicznego.
+- Wydajne źródła: strony kontakt / folk / people / yhteystiedot firm i agencji, kommunikasjon.ntb.no, mynewsdesk.com, sttinfo.fi, news.cision.com, inderes. Słabe: katalogi klastrów i branżowe.
+- Rezerwa z potwierdzonym adresem w źródle (29.12.2026, sprawdź przed użyciem): Friskus (NO), Medrave (SE), redandblue (FI), WonderFour (SE).
+
 ### `UX` – Senior UX Designer (etat / B2B na stałe)
 
 - **Tryb:** zdalnie – dowolny kraj, firmy zatrudniające zdalnie w Europie. Hybrydowo – tylko Islandia albo Polska.
@@ -85,7 +102,7 @@ Szukamy wyłącznie miejsc, w których realna jest oferta stałej współpracy: 
 - **Język:** angielski; polski dla firm polskich piszących po polsku.
 - **Załącznik:** CV w wersji Product/XR (`attachments/Anna_Temczuk_CV_Product_XR.pdf`), dokładane automatycznie.
 - **Na co się powoływać:** Fobos, Walksee/RoadScor, Impersonato AI; przy firmach digital health, med tech i XR – Fobos na pierwszym miejscu, wykształcenie psychologiczne i praca z klinicystami.
-- **Segmenty:** `UX zdalnie`, `UX hybryda IS`, `UX hybryda PL`, `UX medtech IS`.
+- **Segmenty:** `UX zdalnie`, `UX hybryda IS`, `UX hybryda PL`, `UX medtech IS`, `UX Skandynawia`.
 
 #### Priorytet: med tech na Islandii (segment `UX medtech IS`, dodany 25.12.2026)
 
@@ -102,7 +119,7 @@ Anna mieszka w Reykjavíku i od IX 2025 projektuje dla klinicystów w Fobos – 
   - programy dla pacjentów i zdrowie psychiczne → platforma zdrowia psychicznego z VR, wybór scenariuszy VR, magisterium z psychologii społecznej (SWPS, HCI), wsparcie onboardingu terapeutów;
   - walidacja i badania kliniczne → wsparcie koordynacji badań klinicznych w Fobos, wcześniej badania eye-trackingowe (ICASC) i badania UX (One2Tribe);
   - dashboardy dla zespołów medycznych → dashboardy i UI kit Walksee / RoadScor jako drugi przykład.
-- **Czego nie twierdzić w tym segmencie:** doświadczenia z regulacjami wyrobów medycznych (MDR, FDA, ISO 13485, IEC 62366, usability engineering file) – nie ma ich w CV; wyników klinicznych, liczby użytkowników, klientów ani partnerów Fobos; że Anna „prowadziła badania kliniczne” (w CV: wspierała ich koordynację). Fobos opisuj tylko słowami z „Fakty z CV”.
+- **Czego nie twierdzić w tym segmencie:** doświadczenia z regulacjami wyrobów medycznych (MDR, FDA, ISO 13485, IEC 62366, usability engineering file) – nie ma ich w CV; wyników klinicznych, liczby użytkowników, klientów ani partnerów Fobos (wyjątek: doxy.me, tylko w brzmieniu z sekcji „Kompetencje business development”); że Anna „prowadziła badania kliniczne” (w CV: wspierała ich koordynację). Fobos opisuj tylko słowami z „Fakty z CV”.
 - **Prośba:** jak w `UX`, z naciskiem na spotkanie na miejscu: 15 minut w przyszłym tygodniu, w Reykjavíku (kawa w ich biurze) albo online. Język angielski. Tryb: etat albo B2B na stałe, hybrydowo w Reykjavíku.
 - **Adresy:** zasady ogólne bez wyjątków. Islandzkie firmy rzadko publikują imienne adresy (Alfreð ukrywa kontakty), więc szukaj przez WebSearch stron „starfsfólk”, „teymið”, „um okkur”, komunikatów prasowych z kontaktem imiennym (Vísir, mbl, Viðskiptablaðið, newswire), ogłoszeń o grantach (Rannís, Tækniþróunarsjóður, Klak) oraz katalogów Íslandsstofa i klastrów (np. VELTEK) z imiennymi kontaktami; starszy oficjalny dokument jest dozwolony, `basis` podaje jego datę.
 - **Konflikt ze ścieżką `IS`:** Sidekick Health i Kara Connect są też na liście `IS`. Jedna firma dostaje w danym okresie tylko jedną ofertę: nie pisz w `UX medtech IS` do firmy, która w ostatnich 30 dniach dostała mail z `IS`, i odwrotnie. Gdy firma jest priorytetem A w `IS` (asystent AI), zostaw ją ścieżce `IS`.
@@ -117,14 +134,14 @@ Anna mieszka w Reykjavíku i od IX 2025 projektuje dla klinicystów w Fobos – 
 - **Na co się powoływać:** Copa City, Islands of Winds, EVE Online (uwaga: w CCP rola marketingowo-wizualna, nie UX gry), kursy Game UI/UX.
 - **Język:** angielski; polski dla polskich studiów piszących po polsku.
 - **Załącznik:** CV w wersji Games (`attachments/Anna_Temczuk_CV_Games.pdf`), dokładane automatycznie.
-- **Segmenty:** `gaming PL`, `gaming IS`, `gaming zdalnie`.
+- **Segmenty:** `gaming PL`, `gaming IS`, `gaming zdalnie`, `gaming Skandynawia`.
 
 ### `PR` – stała współpraca B2B z agencjami i software house'ami (UX i Brand Design)
 
 - **Kogo szukać (zawężone 15.12.2026):** wyłącznie agencje i software house'y, które stale podzlecają UX/brand na zewnątrz (podwykonawcy, sieć freelancerów, projekty dla klientów bez własnego designera w zespole). Bez startupów na jeden projekt i bez firm „przed rebrandingiem”.
 - **Zakres:** stała, powtarzalna współpraca B2B przy projektach klientów – UX (audyt, research, makiety, design system) albo Brand Design (identyfikacja, key visual).
 - **Załącznik:** brak. Link do portfolio w treści.
-- **Segmenty:** `projekt UX`, `projekt brand`.
+- **Segmenty:** `projekt UX`, `projekt brand`, `projekt Skandynawia`.
 
 ### `PSY` – consulting digital marketing dla branży psychologicznej – WYŁĄCZONA
 

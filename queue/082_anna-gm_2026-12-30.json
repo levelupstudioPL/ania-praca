@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-30",
+  "lang": "en",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "GM65",
+      "email": "olli.rundgren@psyongames.com",
+      "name": "Olli Rundgren",
+      "company": "Psyon Games",
+      "subject": "FULL ADHD, the HPV game, and a designer with a psychology degree",
+      "body": "Dear Olli,\n\nFULL ADHD lets the player feel concentration and impulsivity as resources to manage, inside a visual novel made with psychiatrists. As a game UX/UI designer with a master's in social psychology, I found that a thoughtful way to explain a condition.\n\nOn Copa City I designed player UI, onboarding and tutorials, iterating after playtests. At Fobos, a mental-health platform using VR, I design for clinicians and work on business development; I brought doxy.me, the telemedicine platform, to Fobos. My CV is attached.\n\nYou are looking for partners for the HPV game. Would a permanent role joining UX and partnerships be of use? Could we talk for 15 minutes next week?\n\nBest regards,",
+      "fu1": "Dear Olli,\n\none more thought: your HPV project joins a game, a training simulation and an AI companion for people with varying literacy. Making those three feel like one experience is a UX question I would like to discuss. Would 15 minutes next week suit you?\n\nBest regards,",
+      "coverLetter": "Dear Olli,\n\nI am writing to ask about a permanent role at Psyon Games that joins game UX/UI design with partnership work.\n\nIn FULL ADHD, branching stories about Eddie meet resource management, so that concentration and impulsivity become something the player has to handle. The game was made with psychiatrists and the Finnish ADHD association. In your presentation on the HPV project you describe an awareness game, a training simulation for health extension workers and an AI companion designed for low bandwidth and varying literacy, and you invite partners to join its development and to open new therapy areas together. This is a rare place where psychology, games and health meet, and all three are part of my background.\n\nAt Triple Espresso I worked as UX/UI Designer and UX Researcher on Copa City, a football management game: player UI, prototypes, onboarding, tutorials, HUD and tooltips, refined through player research and playtests. At Parity Games, on Islands of Winds, I designed gameplay and puzzle systems and the heroine's psychological journey.\n\nSince September 2025 I have been at Fobos, a mental-health platform using VR. I design workflows for clinicians and support the coordination of clinical studies. I also work on business development and brought doxy.me, the telemedicine platform, to Fobos. I would gladly use the same skills to help Psyon Games reach health partners.\n\nI hold a master's degree in social psychology applied to IT from SWPS University in Warsaw, specialising in human-computer interaction, and completed the Game UI/UX course at ELVTR.\n\nI work remotely from Reykjavík and Warsaw, as an employee or B2B through my Icelandic company. My CV is attached. Could we have a 15-minute call next week?\n\nBest regards,",
+      "source": "https://dcvmn.org/wp-content/uploads/2026/01/D3-S17-1-Entrepreneurs-Club-Psyon-Games.pdf",
+      "basis": "Psyon Games (Jyväskylä/Helsinki, 9 osób na stronie zespołu): gry zdrowotne; FULL ADHD – visual novel z zarządzaniem zasobami, powstała z psychiatrami (App Store); projekt HPV: gra, symulacja szkoleniowa, towarzysz AI, firma szuka partnerów (prezentacja firmy na dcvmn.org, folder 2026/01, imienny adres CEO); brak otwartej rekrutacji, tryb zdalny niepotwierdzony – mail pyta.",
+      "segment": "gaming Skandynawia",
+      "verified": true,
+      "letter": "attachments/letters/GM65/Anna_Temczuk_Cover_Letter.pdf"
+    },
+    {
+      "id": "GM66",
+      "email": "jussi@nitrogames.com",
+      "name": "Jussi Tähtinen",
+      "company": "Nitro Games Oyj",
+      "subject": "UI for Nitro's next PC and mobile games",
+      "body": "Dear Jussi,\n\nVersion 1.3.0 of Boltgun Boom added a HUD Customizer, so players can move the main buttons to suit their hands. Your Q3 report also mentions new games in development for PC, mobile and iGaming – three quite different interfaces.\n\nI am a game UX/UI designer. On Copa City I designed player UI, HUD, onboarding, tutorials and tooltips, iterating after player research and playtests. I also have a business side: at Fobos, a VR mental-health platform, I work on business development and brought doxy.me on board. My CV is attached.\n\nDo you need a permanent UX/UI designer, in-house or B2B, for the coming projects? I work remotely from Reykjavík and Warsaw. Could we talk for 15 minutes next week?\n\nBest regards,",
+      "fu1": "Dear Jussi,\n\na short follow-up: when Nitro develops for other publishers, does the UX/UI work stay with your team or do you bring in external designers? Either way, 15 minutes next week would be enough to see if I fit.\n\nBest regards,",
+      "coverLetter": "Dear Jussi,\n\nI am writing to ask about permanent work as a UX/UI designer at Nitro Games, in-house or as a long-term B2B contractor.\n\nYour interim report for January–September 2026 describes a broad pipeline: Warhammer 40,000: Boltgun Boom released on mobile with ratings of 4.7 out of 5, new games in development for PC, mobile and iGaming, and a follow-up agreement with a European developer and publisher. In July you also announced a development agreement worth about EUR 2.1 million for a mobile shooter. I noticed that Boltgun Boom gained a HUD Customizer in version 1.3.0. Letting players arrange their own controls shows attention to how people actually hold and use a phone.\n\nAt Triple Espresso I worked as UX/UI Designer and UX Researcher on Copa City, a football management game. I designed player UI, mock-ups, prototypes and navigation, along with onboarding, tutorials, HUD and tooltips, and we iterated on player research and playtests. At Parity Games I worked on gameplay systems and QA for Islands of Winds, and at CCP Games I created key art, campaign banners and in-client marketing materials for EVE Online.\n\nI also understand the commercial side of a studio that works with partners. At Fobos, a mental-health platform using VR, I combine product design with business development, and I brought doxy.me, a telemedicine platform, to the company.\n\nI work in Figma, know Unreal Engine workflows, and take care of component libraries, handoff and design QA. I hold a master's degree in social psychology applied to IT (SWPS University, HCI).\n\nI work remotely from Reykjavík and Warsaw, as an employee or B2B through my Icelandic company. My CV is attached. Could we have a 15-minute call next week?\n\nBest regards,",
+      "source": "https://www.inderes.dk/en/releases/nitro-games-oyj-interim-report-january-september-2026",
+      "basis": "Nitro Games (Kotka/Helsinki, 40 osób na koniec Q1 2026): raport Q1–Q3 2026 z 26.10.2026 – nowe gry na PC, mobile i iGaming, Boltgun Boom 4,7/5, imienny adres CEO; umowa ok. 2,1 mln EUR (Cision, 8.07.2026); HUD Customizer w wersji 1.3.0 (App Store); zespół mniejszy niż rok wcześniej, rekrutacja i tryb zdalny niepotwierdzone – mail pyta.",
+      "segment": "gaming Skandynawia",
+      "verified": true,
+      "letter": "attachments/letters/GM66/Anna_Temczuk_Cover_Letter.pdf"
+    }
+  ]
+}
