@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-29",
+  "lang": "pl",
+  "account": "anna",
+  "leads": [
+    {
+      "id": "PR59",
+      "email": "dawid@riotters.com",
+      "name": "Dawid Legierski",
+      "company": "Riotters",
+      "verified": true,
+      "lang": "en",
+      "subject": "External UX/UI and brand designer for Riotters projects",
+      "body": "Dear Dawid,\n\nRiotters describes itself as a team of designers and developers working in brand, web and UX/UI, and on Clutch UX/UI makes up half of your work, for clients such as Medallia, Deel and Sedai. In your 50pros interview you mention often acting as an extension of client teams.\n\nI am a UX/UI and brand designer. For Walksee / RoadScor I designed dashboards, onboarding paths, hi-fi prototypes and a UI kit, and for Impersonato AI a product dashboard, public website and visual language. Portfolio: behance.net/ahna_aine\n\nDo you work with external UX/UI or brand designers on an ongoing basis? If so, could we talk for 15 minutes next week about long-term B2B cooperation?\n\nBest regards,",
+      "fu1": "Dear Dawid,\n\na short follow-up: do your projects often need one visual language across product and marketing? I did both for Impersonato AI, and created marketing visuals for EVE Online at CCP Games. Would 15 minutes next week work?\n\nBest regards,",
+      "coverLetter": "Dear Dawid,\n\nI am writing to propose long-term B2B cooperation as an external UX/UI and brand designer on Riotters' client projects.\n\nIn PARP's IT/ICT sector report, Riotters presents itself as a team of designers and developers with expertise in brand, web and UX/UI design, visual identity and web development, working with international brands. On Clutch, UX/UI design accounts for half of your services, alongside video, branding and graphic design, with clients such as Medallia, Deel and Sedai. In your interview with 50pros you say that Riotters often works as an extension of its clients' teams. A studio that plugs into client teams needs designers who can join a project quickly and follow an existing system, and this is how I work.\n\nFor Walksee / RoadScor, in a contract through my company, I created platform architecture concepts, dashboards, onboarding paths and user flows, followed by mock-ups, hi-fi prototypes and the RoadScor UI kit, working with product and engineering. For Impersonato AI I designed the product dashboard, the public website and the visual language of an AI product. At Fobos I turn clinicians' feedback into high-fidelity UI, components and handoff. On the brand side, as a freelancer under Aine Visions I have created web and UI concepts, visual identities and illustrations since 2016, at Akademias I worked on identities, visual systems and web interface concepts, and at CCP Games I produced key art, campaign banners and email templates for EVE Online.\n\nI work in Figma and Adobe Creative Cloud with design systems, component libraries and interaction states, and I take care of developer handoff and design QA. I hold a master's degree in social psychology applied to IT (SWPS University, HCI). I work remotely from Reykjavík and Warsaw and invoice B2B through my Icelandic company, InnSaei ehf.\n\nPortfolio: behance.net/ahna_aine. Could we talk for 15 minutes next week about how ongoing cooperation might look?\n\nBest regards,",
+      "source": "https://power.parp.gov.pl/storage/publications/pdf/3_RAPORT_IT_2023_PARP_14_08_2023.pdf",
+      "segment": "projekt UX",
+      "basis": "Riotters (Szczecin, 10–49 osób): brand, web, UX/UI (raport PARP „IT/ICT sector in Poland” z 14.08.2023 – imienny adres dawid@), na Clutch UX/UI 50% usług, klienci Medallia, Deel, Sedai; Dawid Legierski – CEO/Owner (wywiad 50pros.com z 19.12.2024: firma często działa jako przedłużenie zespołów klienta); adres z dokumentu z 2023 r.",
+      "letter": "attachments/letters/PR59/Anna_Temczuk_Cover_Letter.pdf"
+    },
+    {
+      "id": "PR60",
+      "email": "grzegorz.witkowski@scalosoft.com",
+      "name": "Grzegorz Witkowski",
+      "company": "Scalo",
+      "verified": true,
+      "subject": "UI/UX w projektach Scalo – stała współpraca B2B",
+      "body": "Dzień dobry Panie Grzegorzu,\n\nna stronie Scalo widzę usługę UI/UX consulting: audyty UX z WCAG 2.1, badania z użytkownikami, makiety, prototypy oraz style guide i design system. W katalogu PARP opisują się Państwo jako dostawca oprogramowania na zamówienie i outsourcingu dla partnerów z Wielkiej Brytanii, USA, Izraela i Polski.\n\nJestem projektantką UX/UI. Dla Walksee / RoadScor przygotowałam dashboardy, ścieżki onboardingu, prototypy hi-fi i UI kit, a w Fobos przekładam uwagi klinicystów na high-fidelity UI, komponenty i handoff. Portfolio: behance.net/ahna_aine\n\nCzy współpracują Państwo na stałe z zewnętrznymi projektantami UX/UI przy projektach klientów? Jeśli tak, czy możemy porozmawiać 15 minut w przyszłym tygodniu o stałej współpracy B2B, albo kto się tym u Państwa zajmuje?\n\nPozdrawiam,",
+      "fu1": "Dzień dobry Panie Grzegorzu,\n\njeszcze jedno: style guide i design system, które Państwo oferują, to moja codzienna praca w Figmie – biblioteki komponentów, stany interakcji i design QA. Czy 15 minut w przyszłym tygodniu byłoby możliwe?\n\nPozdrawiam,",
+      "coverLetter": "Dzień dobry Panie Grzegorzu,\n\npiszę z propozycją stałej współpracy B2B jako zewnętrzna projektantka UX/UI przy projektach, które Scalo realizuje dla klientów.\n\nW raporcie PARP „IT/ICT sector in Poland” Scalo przedstawia się jako firma z ponad 15-letnim doświadczeniem, ponad 600 programistami i czterema centrami delivery, która tworzy oprogramowanie na zamówienie i świadczy usługi outsourcingu dla partnerów z Wielkiej Brytanii, USA, Izraela i Polski. Na stronie Scalo widzę osobną usługę UI/UX consulting: audyty UX, w tym zgodności z WCAG 2.1, badania z użytkownikami, makiety i prototypy, a także style guide i design system. Skoro projektowanie jest częścią Państwa oferty dla klientów, zapotrzebowanie na projektantów zmienia się zapewne razem z portfelem projektów – i w tym miejscu mogę pomóc.\n\nDla Walksee / RoadScor, w kontrakcie przez moją spółkę, przygotowałam koncepcje architektury platformy, dashboardy, ścieżki onboardingu i user flow, a potem makiety, prototypy hi-fi i UI kit RoadScor, pracując z produktem i inżynierią. Dla Impersonato AI zaprojektowałam dashboard produktu, stronę publiczną i język wizualny produktu AI. W Fobos projektuję workflowy dla klinicystów, onboarding i zarządzanie sesjami na platformie zdrowia psychicznego i przekładam uwagi klinicystów na high-fidelity UI, komponenty i handoff.\n\nPracuję w Figmie z design systemami, bibliotekami komponentów, responsywnymi dashboardami i stanami interakcji; zajmuję się architekturą informacji, prototypowaniem, developer handoffem i design QA. Jestem magistrą psychologii społecznej stosowanej w IT (Uniwersytet SWPS, specjalizacja Human-Computer Interaction). Pracuję zdalnie z Reykjavíku i Warszawy i rozliczam się B2B przez moją islandzką spółkę InnSaei ehf.\n\nPortfolio: behance.net/ahna_aine. Czy możemy porozmawiać 15 minut w przyszłym tygodniu o tym, jak mogłaby wyglądać stała współpraca?\n\nPozdrawiam,",
+      "source": "https://power.parp.gov.pl/storage/publications/pdf/3_RAPORT_IT_2023_PARP_14_08_2023.pdf",
+      "segment": "projekt UX",
+      "basis": "Scalo (Wrocław, 600+ programistów, outsourcing i software na zamówienie – raport PARP „IT/ICT sector in Poland” z 14.08.2023, imienny adres; rola Grzegorza Witkowskiego niepodana), usługa UI/UX consulting: audyty UX z WCAG 2.1, badania, makiety, prototypy, style guide i design system (scalosoft.com); adres z dokumentu z 2023 r.",
+      "letter": "attachments/letters/PR60/Anna_Temczuk_List_motywacyjny.pdf"
+    }
+  ]
+}
