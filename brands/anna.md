@@ -50,6 +50,8 @@ Maile są pisane w pierwszej osobie, jako Anna. To nie jest sprzedaż – to kon
 - W każdym pierwszym mailu `UX`, `GM` i `PR` jedno krótkie zdanie o business development z przykładem doxy.me, w liście motywacyjnym jeden akapit. Projektowanie zostaje na pierwszym miejscu; BD jest drugim atutem, zwłaszcza przy firmach wchodzących na nowe rynki, szukających partnerów albo rekrutujących do partnerships.
 - Dozwolone sformułowania: „I also work on business development at Fobos and brought doxy.me, the telemedicine platform, on board" / „zajmuję się też business developmentem – pozyskałam dla Fobosa doxy.me".
 - Nie dopisujemy: rodzaju umowy (klient, partner, inwestor), wartości, dat, wyników ani innych firm pozyskanych przez Annę. Nie piszemy, że prowadzi zespół sprzedaży.
+- **Prezentacja „Anna w Fobos"** (dodana 29.12.2026, 6 slajdów, wersje EN i PL): od fal z 30.12.2026 aplikacja sama dokłada ją do pierwszego maila w `UX`, `GM` i `PR`, w języku leada. W mailu i liście jedna krótka wzmianka, np. „My CV and a short presentation of my work at Fobos are attached"; w `PR` (bez CV) „A short presentation is attached". Nie w `IS`.
+- Z fobos.tech (29.12.2026) wolno też podać: Anna jest tam wskazana jako Therapist Success Specialist, kontakt dla terapeutów przygotowujących pierwszą sesję, oraz jest współautorką badania wykonalności z West Virginia University (Gandy, Evans, Temczuk, Dziwniel; zgłoszone na IVRHA 2027). Badanie mierzyło zainteresowanie i wykonalność, nie skuteczność kliniczną. Liczby platformy (terapeuci, sesje) to dane Fobos, nie wyniki Anny – w mailach ich nie podajemy.
 - Można pytać także o rolę łączącą product design z partnerships / business development.
 
 ## Czego nie pisać
@@ -140,7 +142,7 @@ Anna mieszka w Reykjavíku i od IX 2025 projektuje dla klinicystów w Fobos – 
 
 - **Kogo szukać (zawężone 15.12.2026):** wyłącznie agencje i software house'y, które stale podzlecają UX/brand na zewnątrz (podwykonawcy, sieć freelancerów, projekty dla klientów bez własnego designera w zespole). Bez startupów na jeden projekt i bez firm „przed rebrandingiem”.
 - **Zakres:** stała, powtarzalna współpraca B2B przy projektach klientów – UX (audyt, research, makiety, design system) albo Brand Design (identyfikacja, key visual).
-- **Załącznik:** brak. Link do portfolio w treści.
+- **Załącznik:** bez CV; list motywacyjny i prezentacja „Anna w Fobos" dokładane automatycznie. Link do portfolio w treści.
 - **Segmenty:** `projekt UX`, `projekt brand`, `projekt Skandynawia`.
 
 ### `PSY` – consulting digital marketing dla branży psychologicznej – WYŁĄCZONA

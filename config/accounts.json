@@ -49,6 +49,18 @@
             "GM": "Game UX/UI Designer"
           }
         }
+      },
+      "presentation": {
+        "prefixes": [
+          "UX",
+          "GM",
+          "PR"
+        ],
+        "from": "2026-12-30",
+        "files": {
+          "en": "attachments/Anna_Temczuk_Fobos_Presentation.pdf",
+          "pl": "attachments/Anna_Temczuk_Fobos_Prezentacja.pdf"
+        }
       }
     }
   }

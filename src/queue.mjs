@@ -97,6 +97,7 @@ export function loadWaves(cfg, root = projectRoot()) {
       lead.email = normEmail(lead.email);
       lead.accountKey = accountForLead(cfg, lead, wave);
       lead.lang = lead.lang || wave.lang || "pl";
+      lead.waveDate = wave.date;
       // Domyślnie adres jest zweryfikowany; `verified: false` = wzorzec do akceptacji w panelu.
       lead.verified = lead.verified !== false;
     }
@@ -116,7 +117,20 @@ export function attachmentForLead(cfg, lead, root = projectRoot()) {
   return { path: abs, filename: path.basename(abs), exists: fs.existsSync(abs) };
 }
 
-/** Wszystkie załączniki pierwszego maila: CV wg prefiksu + indywidualny list motywacyjny (`lead.letter`). */
+/** Prezentacja dokładana do pierwszego maila (config: accounts.<konto>.presentation = { prefixes, from, files: { en, pl } }). */
+export function presentationForLead(cfg, lead, root = projectRoot()) {
+  const rule = cfg.accounts[lead.accountKey]?.presentation;
+  if (!rule) return null;
+  const letters = String(lead.id).toUpperCase().replace(/[^A-Z].*$/, "");
+  if (!(rule.prefixes || []).includes(letters)) return null;
+  if (rule.from && String(lead.waveDate || "") < rule.from) return null;
+  const rel = rule.files?.[lead.lang] || rule.files?.en;
+  if (!rel) return null;
+  const abs = path.join(root, rel);
+  return { path: abs, filename: path.basename(abs), exists: fs.existsSync(abs) };
+}
+
+/** Wszystkie załączniki pierwszego maila: CV wg prefiksu + list motywacyjny (`lead.letter`) + prezentacja. */
 export function attachmentsForLead(cfg, lead, root = projectRoot()) {
   const out = [];
   const cv = attachmentForLead(cfg, lead, root);
@@ -125,5 +139,7 @@ export function attachmentsForLead(cfg, lead, root = projectRoot()) {
     const abs = path.join(root, lead.letter);
     out.push({ path: abs, filename: path.basename(abs), exists: fs.existsSync(abs) });
   }
+  const deck = presentationForLead(cfg, lead, root);
+  if (deck) out.push(deck);
   return out;
 }

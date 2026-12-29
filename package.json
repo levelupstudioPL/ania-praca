@@ -7,7 +7,8 @@
   "scripts": {
     "test": "node --test test/*.test.mjs",
     "validate": "node src/validate.mjs",
-    "letters": "node scripts/letters.mjs"
+    "letters": "node scripts/letters.mjs",
+    "presentation": "node scripts/presentation.mjs"
   },
   "engines": {
     "node": ">=20"

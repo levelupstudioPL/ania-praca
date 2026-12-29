@@ -5,7 +5,7 @@ import path from "node:path";
 import { tempProject, lead, fakeMail, at } from "./_helpers.mjs";
 import { memoryStore } from "../src/store.mjs";
 import { runSend, runInbox } from "../src/run.mjs";
-import { loadConfig, loadWaves, accountForLead } from "../src/queue.mjs";
+import { loadConfig, loadWaves, accountForLead, attachmentsForLead } from "../src/queue.mjs";
 import { overview, action, previewLead } from "../src/api.mjs";
 
 const noSleep = async () => {};
@@ -357,4 +357,16 @@ test("list motywacyjny leada idzie razem z CV; brak pliku listu blokuje leada", 
   await runDay(store, root, mail, "2026-11-25", 2);
   assert.deepEqual(sent, [{ to: "a@a.test", files: ["cv.pdf", "List.pdf"] }]);
   assert.match((await store.get("state/001.json")).FO2.lastError, /brak załącznika List\.pdf/);
+});
+
+test("prezentacja: tylko wskazane ścieżki, od daty fali, w języku leada", () => {
+  const root = tempProject({
+    "001.json": wave("2026-11-23", [lead("FO1", "a@a.test")]),
+    "002.json": wave("2026-11-24", [lead("FO2", "b@b.test", { lang: "en" }), lead("FO3", "c@c.test", { lang: "pl" }), lead("F1", "d@d.test")]),
+  });
+  const cfg = loadConfig(root);
+  cfg.accounts.fobos.presentation = { prefixes: ["FO"], from: "2026-11-24", files: { en: "attachments/deck_en.pdf", pl: "attachments/deck_pl.pdf" } };
+  const { waves } = loadWaves(cfg, root);
+  const files = Object.fromEntries(waves.flatMap((w) => w.leads).map((l) => [l.id, attachmentsForLead(cfg, l, root).map((x) => x.filename)]));
+  assert.deepEqual(files, { FO1: [], FO2: ["deck_en.pdf"], FO3: ["deck_pl.pdf"], F1: [] });
 });
