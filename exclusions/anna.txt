@@ -676,3 +676,23 @@ velvet
 velvet.ee
 panton
 panton.nl
+laerdal medical
+laerdal.com
+orla dtx
+orladtx.com
+mindforce game lab
+mindforcegamelab.com
+audicin
+audicin.com
+northplay
+northplay.co
+campfire cabal
+campfirecabal.com
+arctic hazard
+arctichazard.com
+redandblue
+redandblue.fi
+wonderfour
+wonderfour.se
+netlife design
+netlife.com
